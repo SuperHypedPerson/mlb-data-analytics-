@@ -1,0 +1,765 @@
+{
+ "_about": "Farm ranks and top prospects: MLB Pipeline in-season rankings, 16 Aug 2026. Draft order: Baseball America's 21 Dec 2026 projection from lottery odds; there has been no 2027 lottery. 2026 pools: mlb.com. cbtPenaltyRisk marks clubs expected to have their first pick moved back 10 spots.",
+ "teams": [
+  {
+   "abbr": "ATH",
+   "name": "Athletics",
+   "division": "AL West",
+   "color": "#003831",
+   "farmRank": 14,
+   "draftSlot": 3,
+   "cbtPenaltyRisk": false,
+   "pool2026": 13840300,
+   "topProspects": [
+    {
+     "name": "Leo De Vries",
+     "position": "SS"
+    },
+    {
+     "name": "Drew Burress",
+     "position": "OF"
+    },
+    {
+     "name": "Jamie Arnold",
+     "position": "LHP"
+    }
+   ]
+  },
+  {
+   "abbr": "ATL",
+   "name": "Atlanta Braves",
+   "division": "NL East",
+   "color": "#CE1141",
+   "farmRank": 21,
+   "draftSlot": 26,
+   "cbtPenaltyRisk": false,
+   "pool2026": 15870800,
+   "topProspects": [
+    {
+     "name": "Eric Hartman",
+     "position": "OF"
+    },
+    {
+     "name": "Cam Caminiti",
+     "position": "LHP"
+    },
+    {
+     "name": "Tate Southisene",
+     "position": "SS"
+    }
+   ]
+  },
+  {
+   "abbr": "AZ",
+   "name": "Arizona Diamondbacks",
+   "division": "NL West",
+   "color": "#A71930",
+   "farmRank": 25,
+   "draftSlot": 18,
+   "cbtPenaltyRisk": false,
+   "pool2026": 13603100,
+   "topProspects": [
+    {
+     "name": "Demetrio Crisantes",
+     "position": "2B"
+    }
+   ]
+  },
+  {
+   "abbr": "BAL",
+   "name": "Baltimore Orioles",
+   "division": "AL East",
+   "color": "#DF4601",
+   "farmRank": 7,
+   "draftSlot": 14,
+   "cbtPenaltyRisk": false,
+   "pool2026": 13114000,
+   "topProspects": [
+    {
+     "name": "Eric Booth Jr.",
+     "position": "OF"
+    },
+    {
+     "name": "Anthony Eyanson",
+     "position": "RHP"
+    },
+    {
+     "name": "Joseph Dzierwa",
+     "position": "LHP"
+    },
+    {
+     "name": "Caden Hunter",
+     "position": "LHP"
+    }
+   ]
+  },
+  {
+   "abbr": "BOS",
+   "name": "Boston Red Sox",
+   "division": "AL East",
+   "color": "#BD3039",
+   "farmRank": 24,
+   "draftSlot": 20,
+   "cbtPenaltyRisk": false,
+   "pool2026": 8219200,
+   "topProspects": [
+    {
+     "name": "Franklin Arias",
+     "position": "SS"
+    },
+    {
+     "name": "Justin Gonzales",
+     "position": "OF"
+    }
+   ]
+  },
+  {
+   "abbr": "CHC",
+   "name": "Chicago Cubs",
+   "division": "NL Central",
+   "color": "#0E3386",
+   "farmRank": 28,
+   "draftSlot": 22,
+   "cbtPenaltyRisk": false,
+   "pool2026": 9644100,
+   "topProspects": [
+    {
+     "name": "Josiah Hartshorn",
+     "position": "OF"
+    },
+    {
+     "name": "Owen Ayers",
+     "position": "C"
+    }
+   ]
+  },
+  {
+   "abbr": "CIN",
+   "name": "Cincinnati Reds",
+   "division": "NL Central",
+   "color": "#C6011F",
+   "farmRank": 23,
+   "draftSlot": 6,
+   "cbtPenaltyRisk": false,
+   "pool2026": 10758500,
+   "topProspects": [
+    {
+     "name": "Alfredo Duno",
+     "position": "C"
+    },
+    {
+     "name": "Steele Hall",
+     "position": "SS"
+    }
+   ]
+  },
+  {
+   "abbr": "CLE",
+   "name": "Cleveland Guardians",
+   "division": "AL Central",
+   "color": "#C8102E",
+   "farmRank": 12,
+   "draftSlot": 27,
+   "cbtPenaltyRisk": false,
+   "pool2026": 9303700,
+   "topProspects": [
+    {
+     "name": "Angel Genao",
+     "position": "SS"
+    },
+    {
+     "name": "Ralphy Velazquez",
+     "position": "1B"
+    },
+    {
+     "name": "Braylon Doughty",
+     "position": "RHP"
+    },
+    {
+     "name": "Juneiker Caceres",
+     "position": "OF"
+    }
+   ]
+  },
+  {
+   "abbr": "COL",
+   "name": "Colorado Rockies",
+   "division": "NL West",
+   "color": "#4B3A8C",
+   "farmRank": 16,
+   "draftSlot": 1,
+   "cbtPenaltyRisk": false,
+   "pool2026": 15557600,
+   "topProspects": [
+    {
+     "name": "Ethan Holliday",
+     "position": "SS"
+    },
+    {
+     "name": "Roldy Brito",
+     "position": "OF"
+    },
+    {
+     "name": "Charlie Condon",
+     "position": "1B"
+    },
+    {
+     "name": "Tyler Bell",
+     "position": "SS"
+    }
+   ]
+  },
+  {
+   "abbr": "CWS",
+   "name": "Chicago White Sox",
+   "division": "AL Central",
+   "color": "#4B5158",
+   "farmRank": 15,
+   "draftSlot": 23,
+   "cbtPenaltyRisk": false,
+   "pool2026": 20489500,
+   "topProspects": [
+    {
+     "name": "Roch Cholowsky",
+     "position": "SS"
+    },
+    {
+     "name": "Caleb Bonemer",
+     "position": "3B"
+    },
+    {
+     "name": "Billy Carlson",
+     "position": "SS"
+    }
+   ]
+  },
+  {
+   "abbr": "DET",
+   "name": "Detroit Tigers",
+   "division": "AL Central",
+   "color": "#1F3D66",
+   "farmRank": 8,
+   "draftSlot": 7,
+   "cbtPenaltyRisk": false,
+   "pool2026": 9165100,
+   "topProspects": [
+    {
+     "name": "Max Clark",
+     "position": "OF"
+    },
+    {
+     "name": "Zyhir Hope",
+     "position": "OF"
+    },
+    {
+     "name": "Bryce Rainer",
+     "position": "SS"
+    },
+    {
+     "name": "River Ryan",
+     "position": "RHP"
+    },
+    {
+     "name": "Josue Briceño",
+     "position": "C"
+    }
+   ]
+  },
+  {
+   "abbr": "HOU",
+   "name": "Houston Astros",
+   "division": "AL West",
+   "color": "#EB6E1F",
+   "farmRank": 29,
+   "draftSlot": 19,
+   "cbtPenaltyRisk": false,
+   "pool2026": 13712700,
+   "topProspects": [
+    {
+     "name": "Kevin Alvarez",
+     "position": "OF"
+    },
+    {
+     "name": "Xavier Neyens",
+     "position": "3B"
+    }
+   ]
+  },
+  {
+   "abbr": "KC",
+   "name": "Kansas City Royals",
+   "division": "AL Central",
+   "color": "#1F5FA8",
+   "farmRank": 19,
+   "draftSlot": 4,
+   "cbtPenaltyRisk": false,
+   "pool2026": 15954000,
+   "topProspects": [
+    {
+     "name": "Kendry Chourio",
+     "position": "RHP"
+    },
+    {
+     "name": "Josh Hammond",
+     "position": "SS"
+    },
+    {
+     "name": "Angeibel Gomez",
+     "position": "OF"
+    }
+   ]
+  },
+  {
+   "abbr": "LAA",
+   "name": "Los Angeles Angels",
+   "division": "AL West",
+   "color": "#BA0021",
+   "farmRank": 17,
+   "draftSlot": 2,
+   "cbtPenaltyRisk": false,
+   "pool2026": 11755400,
+   "topProspects": [
+    {
+     "name": "Arjun Nimmala",
+     "position": "SS"
+    },
+    {
+     "name": "Tyler Bremner",
+     "position": "RHP"
+    }
+   ]
+  },
+  {
+   "abbr": "LAD",
+   "name": "Los Angeles Dodgers",
+   "division": "NL West",
+   "color": "#005A9C",
+   "farmRank": 1,
+   "draftSlot": 28,
+   "cbtPenaltyRisk": true,
+   "pool2026": 3951900,
+   "topProspects": [
+    {
+     "name": "Josue De Paula",
+     "position": "OF"
+    },
+    {
+     "name": "Mike Sirota",
+     "position": "OF"
+    },
+    {
+     "name": "Eduardo Quintero",
+     "position": "OF"
+    },
+    {
+     "name": "Emil Morales",
+     "position": "SS"
+    },
+    {
+     "name": "Christian Zazueta",
+     "position": "RHP"
+    },
+    {
+     "name": "Charles Davalan",
+     "position": "OF"
+    }
+   ]
+  },
+  {
+   "abbr": "MIA",
+   "name": "Miami Marlins",
+   "division": "NL East",
+   "color": "#00A3E0",
+   "farmRank": 10,
+   "draftSlot": 15,
+   "cbtPenaltyRisk": false,
+   "pool2026": 11960100,
+   "topProspects": [
+    {
+     "name": "Thomas White",
+     "position": "LHP"
+    },
+    {
+     "name": "Robby Snelling",
+     "position": "LHP"
+    },
+    {
+     "name": "Aiva Arquette",
+     "position": "SS"
+    },
+    {
+     "name": "Jacob Lombard",
+     "position": "SS"
+    },
+    {
+     "name": "Karson Milbrandt",
+     "position": "RHP"
+    },
+    {
+     "name": "Cam Cannarella",
+     "position": "OF"
+    }
+   ]
+  },
+  {
+   "abbr": "MIL",
+   "name": "Milwaukee Brewers",
+   "division": "NL Central",
+   "color": "#D9A21B",
+   "farmRank": 3,
+   "draftSlot": 30,
+   "cbtPenaltyRisk": false,
+   "pool2026": 8042900,
+   "topProspects": [
+    {
+     "name": "Jesús Made",
+     "position": "SS"
+    },
+    {
+     "name": "Luis Peña",
+     "position": "SS"
+    },
+    {
+     "name": "Josh Adamczewski",
+     "position": "OF"
+    },
+    {
+     "name": "Luis Lara",
+     "position": "OF"
+    },
+    {
+     "name": "Brady Ebel",
+     "position": "SS"
+    }
+   ]
+  },
+  {
+   "abbr": "MIN",
+   "name": "Minnesota Twins",
+   "division": "AL Central",
+   "color": "#1F3F77",
+   "farmRank": 11,
+   "draftSlot": 11,
+   "cbtPenaltyRisk": false,
+   "pool2026": 16929600,
+   "topProspects": [
+    {
+     "name": "Walker Jenkins",
+     "position": "OF"
+    },
+    {
+     "name": "Vahn Lackey",
+     "position": "C"
+    },
+    {
+     "name": "Kaelen Culpepper",
+     "position": "SS"
+    },
+    {
+     "name": "Marek Houston",
+     "position": "SS"
+    }
+   ]
+  },
+  {
+   "abbr": "NYM",
+   "name": "New York Mets",
+   "division": "NL East",
+   "color": "#FF5910",
+   "farmRank": 18,
+   "draftSlot": 5,
+   "cbtPenaltyRisk": true,
+   "pool2026": 6730900,
+   "topProspects": [
+    {
+     "name": "Jefferson Rojas",
+     "position": "3B"
+    }
+   ]
+  },
+  {
+   "abbr": "NYY",
+   "name": "New York Yankees",
+   "division": "AL East",
+   "color": "#2A3F63",
+   "farmRank": 27,
+   "draftSlot": 25,
+   "cbtPenaltyRisk": true,
+   "pool2026": 7342800,
+   "topProspects": [
+    {
+     "name": "George Lombard Jr.",
+     "position": "SS"
+    },
+    {
+     "name": "Dax Kilby",
+     "position": "SS"
+    }
+   ]
+  },
+  {
+   "abbr": "PHI",
+   "name": "Philadelphia Phillies",
+   "division": "NL East",
+   "color": "#E81828",
+   "farmRank": 26,
+   "draftSlot": 21,
+   "cbtPenaltyRisk": true,
+   "pool2026": 7773000,
+   "topProspects": [
+    {
+     "name": "Gage Wood",
+     "position": "RHP"
+    },
+    {
+     "name": "Aidan Miller",
+     "position": "RHP"
+    },
+    {
+     "name": "Francisco Renteria",
+     "position": "OF"
+    }
+   ]
+  },
+  {
+   "abbr": "PIT",
+   "name": "Pittsburgh Pirates",
+   "division": "NL Central",
+   "color": "#FDB827",
+   "farmRank": 13,
+   "draftSlot": 17,
+   "cbtPenaltyRisk": false,
+   "pool2026": 16233300,
+   "topProspects": [
+    {
+     "name": "Seth Hernandez",
+     "position": "RHP"
+    },
+    {
+     "name": "Edward Florentino",
+     "position": "OF"
+    },
+    {
+     "name": "Derek Curiel",
+     "position": "OF"
+    },
+    {
+     "name": "Murf Gray",
+     "position": "OF"
+    }
+   ]
+  },
+  {
+   "abbr": "SD",
+   "name": "San Diego Padres",
+   "division": "NL West",
+   "color": "#5C4632",
+   "farmRank": 30,
+   "draftSlot": 24,
+   "cbtPenaltyRisk": false,
+   "pool2026": 9479000,
+   "topProspects": [
+    {
+     "name": "Ethan Salas",
+     "position": "C"
+    }
+   ]
+  },
+  {
+   "abbr": "SEA",
+   "name": "Seattle Mariners",
+   "division": "AL West",
+   "color": "#0C6B6B",
+   "farmRank": 9,
+   "draftSlot": 8,
+   "cbtPenaltyRisk": false,
+   "pool2026": 8218200,
+   "topProspects": [
+    {
+     "name": "Kade Anderson",
+     "position": "LHP"
+    },
+    {
+     "name": "Ryan Sloan",
+     "position": "RHP"
+    },
+    {
+     "name": "Michael Arroyo",
+     "position": "OF"
+    },
+    {
+     "name": "Felnin Celesten",
+     "position": "SS"
+    },
+    {
+     "name": "Lazaro Montes",
+     "position": "OF"
+    },
+    {
+     "name": "Jonny Farmelo",
+     "position": "OF"
+    }
+   ]
+  },
+  {
+   "abbr": "SF",
+   "name": "San Francisco Giants",
+   "division": "NL West",
+   "color": "#FD5A1E",
+   "farmRank": 5,
+   "draftSlot": 10,
+   "cbtPenaltyRisk": false,
+   "pool2026": 17350600,
+   "topProspects": [
+    {
+     "name": "Josuar Gonzalez",
+     "position": "SS"
+    },
+    {
+     "name": "Luis Hernández",
+     "position": "SS"
+    },
+    {
+     "name": "Jackson Flora",
+     "position": "RHP"
+    },
+    {
+     "name": "Jhonny Level",
+     "position": "SS"
+    },
+    {
+     "name": "Ramon Marquez",
+     "position": "RHP"
+    }
+   ]
+  },
+  {
+   "abbr": "STL",
+   "name": "St. Louis Cardinals",
+   "division": "NL Central",
+   "color": "#C41E3A",
+   "farmRank": 4,
+   "draftSlot": 12,
+   "cbtPenaltyRisk": false,
+   "pool2026": 16612300,
+   "topProspects": [
+    {
+     "name": "Rainiel Rodriguez",
+     "position": "C"
+    },
+    {
+     "name": "Liam Doyle",
+     "position": "LHP"
+    },
+    {
+     "name": "Joshua Báez",
+     "position": "OF"
+    }
+   ]
+  },
+  {
+   "abbr": "TB",
+   "name": "Tampa Bay Rays",
+   "division": "AL East",
+   "color": "#3F7FBF",
+   "farmRank": 2,
+   "draftSlot": 29,
+   "cbtPenaltyRisk": false,
+   "pool2026": 19009300,
+   "topProspects": [
+    {
+     "name": "Grady Emerson",
+     "position": "SS"
+    },
+    {
+     "name": "Theo Gillen",
+     "position": "OF"
+    },
+    {
+     "name": "Caden Bodine",
+     "position": "C"
+    },
+    {
+     "name": "Nathan Flewelling",
+     "position": "C"
+    },
+    {
+     "name": "Cooper Flemming",
+     "position": "2B"
+    }
+   ]
+  },
+  {
+   "abbr": "TEX",
+   "name": "Texas Rangers",
+   "division": "AL West",
+   "color": "#1B4AA8",
+   "farmRank": 20,
+   "draftSlot": 16,
+   "cbtPenaltyRisk": false,
+   "pool2026": 10219200,
+   "topProspects": [
+    {
+     "name": "Sebastian Walcott",
+     "position": "SS"
+    },
+    {
+     "name": "Caden Scarborough",
+     "position": "RHP"
+    },
+    {
+     "name": "Gio Rojas",
+     "position": "LHP"
+    }
+   ]
+  },
+  {
+   "abbr": "TOR",
+   "name": "Toronto Blue Jays",
+   "division": "AL East",
+   "color": "#134A8E",
+   "farmRank": 22,
+   "draftSlot": 13,
+   "cbtPenaltyRisk": true,
+   "pool2026": 5543100,
+   "topProspects": [
+    {
+     "name": "JoJo Parker",
+     "position": "SS"
+    },
+    {
+     "name": "Nolan Perry",
+     "position": "RHP"
+    }
+   ]
+  },
+  {
+   "abbr": "WSH",
+   "name": "Washington Nationals",
+   "division": "NL East",
+   "color": "#AB0003",
+   "farmRank": 6,
+   "draftSlot": 9,
+   "cbtPenaltyRisk": false,
+   "pool2026": 12278300,
+   "topProspects": [
+    {
+     "name": "Eli Willits",
+     "position": "SS"
+    },
+    {
+     "name": "Travis Sykora",
+     "position": "RHP"
+    },
+    {
+     "name": "Jarlin Susana",
+     "position": "RHP"
+    },
+    {
+     "name": "Seaver King",
+     "position": "SS"
+    }
+   ]
+  }
+ ]
+}

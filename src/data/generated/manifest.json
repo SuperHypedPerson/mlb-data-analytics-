@@ -1,0 +1,54 @@
+{
+ "steps": {
+  "draft": {
+   "status": "skipped",
+   "reason": "no draft class could be downloaded",
+   "triedAt": "2026-12-22T14:17:16+00:00"
+  },
+  "ncaa": {
+   "status": "ok",
+   "at": "2026-12-22T14:24:34+00:00",
+   "source": "SportsDataverse NCAA box scores, 2026 season",
+   "rows": 10718,
+   "exported": 240,
+   "removedAsDrafted": 2
+  },
+  "statcast": {
+   "status": "ok",
+   "at": "2026-12-22T14:17:21+00:00",
+   "source": "SportsDataverse game feeds (600 sampled games)",
+   "rows": 175797,
+   "exported": 603
+  },
+  "teams": {
+   "status": "ok",
+   "at": "2026-12-22T14:18:54+00:00",
+   "source": "SportsDataverse mirror of statsapi.mlb.com",
+   "rows": 896,
+   "exported": 30,
+   "usedDraftHistory": false
+  },
+  "milb": {
+   "status": "skipped",
+   "reason": "statsapi.mlb.com already failed in this run",
+   "triedAt": "2026-12-22T14:19:03+00:00"
+  },
+  "amateur": {
+   "status": "ok",
+   "at": "2026-12-22T14:19:03+00:00",
+   "source": "data_pipeline/drop_in",
+   "rows": 0,
+   "exported": 0,
+   "problems": 0
+  },
+  "discovery": {
+   "status": "skipped",
+   "at": "2026-12-22T14:19:03+00:00",
+   "source": "GitHub releases",
+   "rows": 0,
+   "exported": 0,
+   "reason": "the GitHub releases API could not be read",
+   "triedAt": "2026-12-22T14:24:38+00:00"
+  }
+ }
+}

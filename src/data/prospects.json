@@ -1,0 +1,5597 @@
+[
+ {
+  "id": "demo-cade-merrowin",
+  "name": "Cade Merrowin",
+  "source": "demo",
+  "draftYear": 2027,
+  "classYear": "JR",
+  "level": "NCAA_D1",
+  "kind": "hitter",
+  "position": "SS",
+  "school": "Vanderbilt",
+  "conference": "SEC",
+  "bats": "L",
+  "throws": "R",
+  "age": 21,
+  "heightIn": 74,
+  "weightLbs": 198,
+  "lines": [
+   {
+    "level": "NCAA_D1",
+    "label": "2026",
+    "n": 256,
+    "stats": {
+     "avg": 0.365,
+     "obp": 0.495,
+     "slg": 0.719,
+     "iso": 0.354,
+     "kPct": 10.2,
+     "bbPct": 17.5
+    },
+    "conference": "SEC",
+    "school": "Vanderbilt",
+    "extra": {
+     "hr": 20,
+     "sb": 15
+    }
+   },
+   {
+    "level": "CAPE_COD",
+    "label": "Summer 2026",
+    "n": 125,
+    "stats": {
+     "avg": 0.288,
+     "obp": 0.407,
+     "slg": 0.452,
+     "iso": 0.164,
+     "kPct": 14.1,
+     "bbPct": 14.1
+    },
+    "extra": {
+     "hr": 5,
+     "sb": 8
+    }
+   }
+  ],
+  "tracking": {
+   "contactPct": 83.2,
+   "zContactPct": 90.5,
+   "whiffPct": 18.7,
+   "chasePct": 22.8,
+   "ev90": 103.3,
+   "maxEv": 108.5,
+   "batSpeed": 71.4,
+   "barrelPct": 24.2,
+   "pullAirPct": 16.5,
+   "hrFb": 10.5,
+   "sprintSpeed": 28.6,
+   "sixty": 6.63,
+   "homeToFirst": 4.24,
+   "infVelo": 88.8,
+   "attackAngle": 12.9
+  },
+  "scoutGrades": {
+   "field": {
+    "p": 55,
+    "f": 60
+   }
+  },
+  "industryRank": 1,
+  "askMultiplier": 0.97,
+  "medical": {
+   "effort": 3,
+   "injuries": []
+  },
+  "makeup": "Team captain. Runs infield meetings and studies opposing pitchers.",
+  "report": "The most complete player in the class. Average or better at everything, with enough range to stay at shortstop and a swing that finds the gaps to all fields.",
+  "perspectives": {
+   "scout": 65,
+   "crosschecker": 65
+  }
+ },
+ {
+  "id": "demo-tobias-renngard",
+  "name": "Tobias Renngard",
+  "source": "demo",
+  "draftYear": 2027,
+  "classYear": "JR",
+  "level": "NCAA_D1",
+  "kind": "hitter",
+  "position": "CF",
+  "school": "LSU",
+  "conference": "SEC",
+  "bats": "R",
+  "throws": "R",
+  "age": 21.3,
+  "heightIn": 73,
+  "weightLbs": 205,
+  "lines": [
+   {
+    "level": "NCAA_D1",
+    "label": "2026",
+    "n": 249,
+    "stats": {
+     "avg": 0.333,
+     "obp": 0.452,
+     "slg": 0.667,
+     "iso": 0.334,
+     "kPct": 12,
+     "bbPct": 15.2
+    },
+    "conference": "SEC",
+    "school": "LSU",
+    "extra": {
+     "hr": 18,
+     "sb": 21
+    }
+   },
+   {
+    "level": "CAPE_COD",
+    "label": "Summer 2026",
+    "n": 139,
+    "stats": {
+     "avg": 0.273,
+     "obp": 0.388,
+     "slg": 0.445,
+     "iso": 0.172,
+     "kPct": 18,
+     "bbPct": 13.3
+    },
+    "extra": {
+     "hr": 5,
+     "sb": 12
+    }
+   }
+  ],
+  "tracking": {
+   "contactPct": 78.6,
+   "zContactPct": 87.1,
+   "whiffPct": 21.6,
+   "chasePct": 24.7,
+   "ev90": 105.5,
+   "maxEv": 110.2,
+   "batSpeed": 72.5,
+   "barrelPct": 24.5,
+   "pullAirPct": 16.7,
+   "hrFb": 11.2,
+   "sprintSpeed": 29.3,
+   "sixty": 6.51,
+   "homeToFirst": 4.12,
+   "ofVelo": 91.6,
+   "attackAngle": 11.7
+  },
+  "scoutGrades": {
+   "field": {
+    "p": 55,
+    "f": 60
+   }
+  },
+  "industryRank": 4,
+  "askMultiplier": 1,
+  "medical": {
+   "effort": 3,
+   "injuries": []
+  },
+  "makeup": "High motor. Plays through contact.",
+  "report": "Power and speed in center field. Chase against spin is the only thing between this bat and an All-Star outcome.",
+  "perspectives": {
+   "scout": 60,
+   "crosschecker": 55
+  }
+ },
+ {
+  "id": "demo-holden-vassarette",
+  "name": "Holden Vassarette",
+  "source": "demo",
+  "draftYear": 2027,
+  "classYear": "JR",
+  "level": "NCAA_D1",
+  "kind": "hitter",
+  "position": "1B",
+  "school": "Florida",
+  "conference": "SEC",
+  "bats": "L",
+  "throws": "L",
+  "age": 21.4,
+  "heightIn": 77,
+  "weightLbs": 238,
+  "lines": [
+   {
+    "level": "NCAA_D1",
+    "label": "2026",
+    "n": 251,
+    "stats": {
+     "avg": 0.357,
+     "obp": 0.505,
+     "slg": 0.779,
+     "iso": 0.422,
+     "kPct": 12.5,
+     "bbPct": 20.3
+    },
+    "conference": "SEC",
+    "school": "Florida",
+    "extra": {
+     "hr": 23,
+     "sb": 0
+    }
+   }
+  ],
+  "tracking": {
+   "contactPct": 77.5,
+   "zContactPct": 85.6,
+   "whiffPct": 23,
+   "chasePct": 18.9,
+   "ev90": 108.4,
+   "maxEv": 113.3,
+   "batSpeed": 75.5,
+   "barrelPct": 31.8,
+   "pullAirPct": 22.4,
+   "hrFb": 16.6,
+   "sprintSpeed": 24.9,
+   "sixty": 7.23,
+   "homeToFirst": 4.72,
+   "infVelo": 82.6,
+   "attackAngle": 11
+  },
+  "scoutGrades": {
+   "field": {
+    "p": 45,
+    "f": 50
+   }
+  },
+  "industryRank": 11,
+  "askMultiplier": 0.95,
+  "medical": {
+   "effort": 3,
+   "injuries": []
+  },
+  "report": "Left-handed thump. Best exit velocities in the class and a patient eye. The bat has to carry all of it.",
+  "perspectives": {
+   "scout": 50,
+   "crosschecker": 50
+  }
+ },
+ {
+  "id": "demo-dax-okonjo-reyes",
+  "name": "Dax Okonjo-Reyes",
+  "source": "demo",
+  "draftYear": 2027,
+  "classYear": "JR",
+  "level": "NCAA_D1",
+  "kind": "hitter",
+  "position": "3B",
+  "school": "North Carolina",
+  "conference": "ACC",
+  "bats": "R",
+  "throws": "R",
+  "age": 20.7,
+  "heightIn": 74,
+  "weightLbs": 215,
+  "lines": [
+   {
+    "level": "NCAA_D1",
+    "label": "2026",
+    "n": 276,
+    "stats": {
+     "avg": 0.339,
+     "obp": 0.472,
+     "slg": 0.662,
+     "iso": 0.322,
+     "kPct": 10.6,
+     "bbPct": 17.3
+    },
+    "conference": "ACC",
+    "school": "North Carolina",
+    "extra": {
+     "hr": 20,
+     "sb": 5
+    }
+   },
+   {
+    "level": "CAPE_COD",
+    "label": "Summer 2026",
+    "n": 138,
+    "stats": {
+     "avg": 0.283,
+     "obp": 0.416,
+     "slg": 0.448,
+     "iso": 0.165,
+     "kPct": 17.3,
+     "bbPct": 16
+    },
+    "extra": {
+     "hr": 5,
+     "sb": 2
+    }
+   }
+  ],
+  "tracking": {
+   "contactPct": 79.2,
+   "zContactPct": 87.1,
+   "whiffPct": 21.6,
+   "chasePct": 22.6,
+   "ev90": 104.6,
+   "maxEv": 109.7,
+   "batSpeed": 72.3,
+   "barrelPct": 23.8,
+   "pullAirPct": 16.7,
+   "hrFb": 11.7,
+   "sprintSpeed": 26.9,
+   "sixty": 6.92,
+   "homeToFirst": 4.45,
+   "infVelo": 89.9,
+   "attackAngle": 9.6
+  },
+  "scoutGrades": {
+   "field": {
+    "p": 50,
+    "f": 55
+   }
+  },
+  "industryRank": 9,
+  "askMultiplier": 1,
+  "medical": {
+   "effort": 3,
+   "injuries": []
+  },
+  "report": "Young for the class, with a strong arm at third and loud contact to the pull side. Hit five homers with wood on the Cape.",
+  "perspectives": {
+   "scout": 55,
+   "crosschecker": 55
+  }
+ },
+ {
+  "id": "demo-ellison-quade",
+  "name": "Ellison Quade",
+  "source": "demo",
+  "draftYear": 2027,
+  "classYear": "JR",
+  "level": "NCAA_D1",
+  "kind": "hitter",
+  "position": "C",
+  "school": "Georgia Tech",
+  "conference": "ACC",
+  "bats": "S",
+  "throws": "R",
+  "age": 21.1,
+  "heightIn": 73,
+  "weightLbs": 212,
+  "lines": [
+   {
+    "level": "NCAA_D1",
+    "label": "2026",
+    "n": 267,
+    "stats": {
+     "avg": 0.336,
+     "obp": 0.47,
+     "slg": 0.639,
+     "iso": 0.303,
+     "kPct": 11.9,
+     "bbPct": 17.5
+    },
+    "conference": "ACC",
+    "school": "Georgia Tech",
+    "extra": {
+     "hr": 18,
+     "sb": 0
+    }
+   }
+  ],
+  "tracking": {
+   "contactPct": 80.8,
+   "zContactPct": 88,
+   "whiffPct": 20.7,
+   "chasePct": 19.6,
+   "ev90": 102.1,
+   "maxEv": 107.7,
+   "batSpeed": 71,
+   "barrelPct": 19.7,
+   "pullAirPct": 12.3,
+   "hrFb": 7.7,
+   "sprintSpeed": 26,
+   "sixty": 7.06,
+   "homeToFirst": 4.58,
+   "popTime": 1.94,
+   "attackAngle": 8.4
+  },
+  "scoutGrades": {
+   "field": {
+    "p": 45,
+    "f": 50
+   },
+   "arm": {
+    "p": 50,
+    "f": 55
+   },
+   "receiving": {
+    "p": 50,
+    "f": 55
+   },
+   "gameCalling": {
+    "p": 50,
+    "f": 60
+   }
+  },
+  "industryRank": 7,
+  "askMultiplier": 1,
+  "medical": {
+   "effort": 3,
+   "injuries": []
+  },
+  "makeup": "Calls his own game, which is rare in college.",
+  "report": "Switch-hitting catcher who controls the zone from both sides. Solid receiver who should stay behind the plate.",
+  "perspectives": {
+   "scout": 55,
+   "crosschecker": 60
+  }
+ },
+ {
+  "id": "demo-marcus-thibideaux",
+  "name": "Marcus Thibideaux",
+  "source": "demo",
+  "draftYear": 2027,
+  "classYear": "JR",
+  "level": "NCAA_D1",
+  "kind": "hitter",
+  "position": "COF",
+  "school": "Texas A&M",
+  "conference": "SEC",
+  "bats": "R",
+  "throws": "R",
+  "age": 21.5,
+  "heightIn": 75,
+  "weightLbs": 225,
+  "lines": [
+   {
+    "level": "NCAA_D1",
+    "label": "2026",
+    "n": 272,
+    "stats": {
+     "avg": 0.304,
+     "obp": 0.422,
+     "slg": 0.619,
+     "iso": 0.315,
+     "kPct": 18.5,
+     "bbPct": 14.4
+    },
+    "conference": "SEC",
+    "school": "Texas A&M",
+    "extra": {
+     "hr": 19,
+     "sb": 7
+    }
+   }
+  ],
+  "tracking": {
+   "contactPct": 75.2,
+   "zContactPct": 83.7,
+   "whiffPct": 25.1,
+   "chasePct": 23.4,
+   "ev90": 107.5,
+   "maxEv": 112.8,
+   "batSpeed": 74.5,
+   "barrelPct": 28.1,
+   "pullAirPct": 19.8,
+   "hrFb": 14.5,
+   "sprintSpeed": 27.3,
+   "sixty": 6.83,
+   "homeToFirst": 4.41,
+   "ofVelo": 93.2,
+   "attackAngle": 13.5
+  },
+  "scoutGrades": {
+   "field": {
+    "p": 40,
+    "f": 50
+   }
+  },
+  "industryRank": 18,
+  "askMultiplier": 0.95,
+  "medical": {
+   "effort": 3,
+   "injuries": []
+  },
+  "report": "Right-field profile with a big arm and bigger raw power. Strikeouts climbed in conference play.",
+  "perspectives": {
+   "scout": 55,
+   "crosschecker": 60
+  }
+ },
+ {
+  "id": "demo-nico-valdespino",
+  "name": "Nico Valdespino",
+  "source": "demo",
+  "draftYear": 2027,
+  "classYear": "JR",
+  "level": "NCAA_D1",
+  "kind": "hitter",
+  "position": "2B",
+  "school": "Miami (FL)",
+  "conference": "ACC",
+  "bats": "L",
+  "throws": "R",
+  "age": 21.2,
+  "heightIn": 70,
+  "weightLbs": 178,
+  "lines": [
+   {
+    "level": "NCAA_D1",
+    "label": "2026",
+    "n": 275,
+    "stats": {
+     "avg": 0.368,
+     "obp": 0.509,
+     "slg": 0.609,
+     "iso": 0.24,
+     "kPct": 6.5,
+     "bbPct": 19.4
+    },
+    "conference": "ACC",
+    "school": "Miami (FL)",
+    "extra": {
+     "hr": 15,
+     "sb": 18
+    }
+   }
+  ],
+  "tracking": {
+   "contactPct": 85.6,
+   "zContactPct": 93,
+   "whiffPct": 15.7,
+   "chasePct": 18.3,
+   "ev90": 98.4,
+   "maxEv": 103.1,
+   "batSpeed": 66.9,
+   "barrelPct": 14.8,
+   "pullAirPct": 8.6,
+   "hrFb": 2.4,
+   "sprintSpeed": 28.7,
+   "sixty": 6.59,
+   "homeToFirst": 4.22,
+   "infVelo": 81.6,
+   "attackAngle": 7.6
+  },
+  "scoutGrades": {
+   "field": {
+    "p": 50,
+    "f": 55
+   }
+  },
+  "industryRank": 21,
+  "askMultiplier": 0.95,
+  "medical": {
+   "effort": 3,
+   "injuries": []
+  },
+  "makeup": "First one in the cage every day.",
+  "report": "Rarely swings and misses and rarely chases. The model loves the bat-to-ball. Scouts ask how much damage there will be.",
+  "perspectives": {
+   "scout": 45,
+   "crosschecker": 50
+  }
+ },
+ {
+  "id": "demo-beckett-straughn",
+  "name": "Beckett Straughn",
+  "source": "demo",
+  "draftYear": 2027,
+  "classYear": "JR",
+  "level": "NCAA_D1",
+  "kind": "hitter",
+  "position": "CF",
+  "school": "Coastal Carolina",
+  "conference": "Sun Belt",
+  "bats": "L",
+  "throws": "L",
+  "age": 21.6,
+  "heightIn": 71,
+  "weightLbs": 182,
+  "lines": [
+   {
+    "level": "NCAA_D1",
+    "label": "2026",
+    "n": 268,
+    "stats": {
+     "avg": 0.35,
+     "obp": 0.47,
+     "slg": 0.535,
+     "iso": 0.185,
+     "kPct": 6.7,
+     "bbPct": 15.7
+    },
+    "conference": "Sun Belt",
+    "school": "Coastal Carolina",
+    "extra": {
+     "hr": 11,
+     "sb": 27
+    }
+   }
+  ],
+  "tracking": {
+   "contactPct": 82.9,
+   "zContactPct": 89.2,
+   "whiffPct": 18.1,
+   "chasePct": 20,
+   "ev90": 99.2,
+   "maxEv": 105,
+   "batSpeed": 67.9,
+   "barrelPct": 14.6,
+   "pullAirPct": 8.2,
+   "hrFb": 3.5,
+   "sprintSpeed": 30,
+   "sixty": 6.42,
+   "homeToFirst": 4.04,
+   "ofVelo": 87.3,
+   "attackAngle": 7.1
+  },
+  "scoutGrades": {
+   "field": {
+    "p": 60,
+    "f": 65
+   }
+  },
+  "industryRank": 30,
+  "askMultiplier": 0.9,
+  "medical": {
+   "effort": 3,
+   "injuries": []
+  },
+  "report": "Top-of-the-scale runner who covers both gaps and bunts for hits. Mid-major schedule, but the contact rates hold up.",
+  "perspectives": {
+   "scout": 55,
+   "crosschecker": 55
+  }
+ },
+ {
+  "id": "demo-grayson-pellew",
+  "name": "Grayson Pellew",
+  "source": "demo",
+  "draftYear": 2027,
+  "classYear": "JR",
+  "level": "NCAA_D1",
+  "kind": "hitter",
+  "position": "SS",
+  "school": "UC Santa Barbara",
+  "conference": "Big West",
+  "bats": "R",
+  "throws": "R",
+  "age": 20.9,
+  "heightIn": 73,
+  "weightLbs": 188,
+  "lines": [
+   {
+    "level": "NCAA_D1",
+    "label": "2026",
+    "n": 274,
+    "stats": {
+     "avg": 0.322,
+     "obp": 0.429,
+     "slg": 0.53,
+     "iso": 0.208,
+     "kPct": 12.4,
+     "bbPct": 13.2
+    },
+    "conference": "Big West",
+    "school": "UC Santa Barbara",
+    "extra": {
+     "hr": 13,
+     "sb": 14
+    }
+   }
+  ],
+  "tracking": {
+   "contactPct": 77.5,
+   "zContactPct": 86.2,
+   "whiffPct": 23.1,
+   "chasePct": 25.4,
+   "ev90": 99.7,
+   "maxEv": 105.4,
+   "batSpeed": 68.5,
+   "barrelPct": 15.6,
+   "pullAirPct": 9,
+   "hrFb": 3.7,
+   "sprintSpeed": 28.4,
+   "sixty": 6.73,
+   "homeToFirst": 4.3,
+   "infVelo": 88,
+   "attackAngle": 7.9
+  },
+  "scoutGrades": {
+   "field": {
+    "p": 55,
+    "f": 60
+   }
+  },
+  "industryRank": 38,
+  "askMultiplier": 0.95,
+  "medical": {
+   "effort": 3,
+   "injuries": []
+  },
+  "report": "Smooth defender with a quick first step. Added strength this fall, and the doubles followed.",
+  "perspectives": {
+   "scout": 50,
+   "crosschecker": 55
+  }
+ },
+ {
+  "id": "demo-wyatt-dunmorrow",
+  "name": "Wyatt Dunmorrow",
+  "source": "demo",
+  "draftYear": 2027,
+  "classYear": "JR",
+  "level": "NCAA_D1",
+  "kind": "hitter",
+  "position": "C",
+  "school": "Dallas Baptist",
+  "conference": "CUSA",
+  "bats": "R",
+  "throws": "R",
+  "age": 21.7,
+  "heightIn": 72,
+  "weightLbs": 208,
+  "lines": [
+   {
+    "level": "NCAA_D1",
+    "label": "2026",
+    "n": 288,
+    "stats": {
+     "avg": 0.274,
+     "obp": 0.375,
+     "slg": 0.413,
+     "iso": 0.139,
+     "kPct": 19.3,
+     "bbPct": 11.4
+    },
+    "conference": "CUSA",
+    "school": "Dallas Baptist",
+    "extra": {
+     "hr": 9,
+     "sb": 0
+    }
+   }
+  ],
+  "tracking": {
+   "contactPct": 72.4,
+   "zContactPct": 80.9,
+   "whiffPct": 28.4,
+   "chasePct": 27.1,
+   "ev90": 101.5,
+   "maxEv": 106.4,
+   "batSpeed": 69.8,
+   "barrelPct": 17,
+   "pullAirPct": 9.6,
+   "hrFb": 4.2,
+   "sprintSpeed": 25.5,
+   "sixty": 7.11,
+   "homeToFirst": 4.62,
+   "popTime": 1.87,
+   "attackAngle": 8
+  },
+  "scoutGrades": {
+   "field": {
+    "p": 55,
+    "f": 60
+   },
+   "arm": {
+    "p": 60,
+    "f": 65
+   },
+   "receiving": {
+    "p": 60,
+    "f": 65
+   },
+   "gameCalling": {
+    "p": 55,
+    "f": 60
+   }
+  },
+  "industryRank": 47,
+  "askMultiplier": 0.9,
+  "medical": {
+   "effort": 3,
+   "injuries": []
+  },
+  "report": "Best throwing catcher in the class. Steals strikes at the bottom of the zone. The bat is a tick light.",
+  "perspectives": {
+   "scout": 50,
+   "crosschecker": 50
+  }
+ },
+ {
+  "id": "demo-isaac-brannigan-cole",
+  "name": "Isaac Brannigan-Cole",
+  "source": "demo",
+  "draftYear": 2027,
+  "classYear": "JR",
+  "level": "NCAA_D1",
+  "kind": "hitter",
+  "position": "COF",
+  "school": "Oregon State",
+  "conference": "Independent",
+  "bats": "L",
+  "throws": "R",
+  "age": 21,
+  "heightIn": 74,
+  "weightLbs": 210,
+  "lines": [
+   {
+    "level": "NCAA_D1",
+    "label": "2026",
+    "n": 255,
+    "stats": {
+     "avg": 0.364,
+     "obp": 0.508,
+     "slg": 0.705,
+     "iso": 0.34,
+     "kPct": 9.5,
+     "bbPct": 19.8
+    },
+    "conference": "Independent",
+    "school": "Oregon State",
+    "extra": {
+     "hr": 19,
+     "sb": 4
+    }
+   },
+   {
+    "level": "CAPE_COD",
+    "label": "Summer 2026",
+    "n": 133,
+    "stats": {
+     "avg": 0.277,
+     "obp": 0.421,
+     "slg": 0.44,
+     "iso": 0.163,
+     "kPct": 15.1,
+     "bbPct": 17.5
+    },
+    "extra": {
+     "hr": 5,
+     "sb": 2
+    }
+   }
+  ],
+  "tracking": {
+   "contactPct": 80.9,
+   "zContactPct": 88.6,
+   "whiffPct": 19.8,
+   "chasePct": 20.6,
+   "ev90": 103.3,
+   "maxEv": 108.1,
+   "batSpeed": 71.2,
+   "barrelPct": 22.5,
+   "pullAirPct": 15.8,
+   "hrFb": 9.8,
+   "sprintSpeed": 26.9,
+   "sixty": 6.91,
+   "homeToFirst": 4.44,
+   "ofVelo": 89.6,
+   "attackAngle": 8.9
+  },
+  "scoutGrades": {
+   "field": {
+    "p": 45,
+    "f": 50
+   }
+  },
+  "industryRank": 15,
+  "askMultiplier": 1,
+  "medical": {
+   "effort": 3,
+   "injuries": []
+  },
+  "report": "Polished left-handed bat with more walks than strikeouts. Fits in left field.",
+  "perspectives": {
+   "scout": 50,
+   "crosschecker": 45
+  }
+ },
+ {
+  "id": "demo-rhett-culloway",
+  "name": "Rhett Culloway",
+  "source": "demo",
+  "draftYear": 2027,
+  "classYear": "SR",
+  "level": "NCAA_D1",
+  "kind": "hitter",
+  "position": "3B",
+  "school": "Oklahoma State",
+  "conference": "Big 12",
+  "bats": "R",
+  "throws": "R",
+  "age": 22.6,
+  "heightIn": 73,
+  "weightLbs": 218,
+  "lines": [
+   {
+    "level": "NCAA_D1",
+    "label": "2026",
+    "n": 264,
+    "stats": {
+     "avg": 0.334,
+     "obp": 0.46,
+     "slg": 0.67,
+     "iso": 0.336,
+     "kPct": 13.4,
+     "bbPct": 16.3
+    },
+    "conference": "Big 12",
+    "school": "Oklahoma State",
+    "extra": {
+     "hr": 20,
+     "sb": 0
+    }
+   }
+  ],
+  "tracking": {
+   "contactPct": 79,
+   "zContactPct": 87.7,
+   "whiffPct": 21.3,
+   "chasePct": 20.9,
+   "ev90": 103.7,
+   "maxEv": 109.4,
+   "batSpeed": 72.2,
+   "barrelPct": 24.9,
+   "pullAirPct": 17.3,
+   "hrFb": 11.1,
+   "sprintSpeed": 25.8,
+   "sixty": 7.05,
+   "homeToFirst": 4.56,
+   "infVelo": 86.4,
+   "attackAngle": 10
+  },
+  "scoutGrades": {
+   "field": {
+    "p": 45,
+    "f": 50
+   }
+  },
+  "industryRank": 75,
+  "askMultiplier": 0.3,
+  "medical": {
+   "effort": 3,
+   "injuries": []
+  },
+  "report": "Productive four-year starter with real pull power. Out of eligibility, so the price is right.",
+  "perspectives": {
+   "scout": 50,
+   "crosschecker": 50
+  }
+ },
+ {
+  "id": "demo-emerson-tacke",
+  "name": "Emerson Tacke",
+  "source": "demo",
+  "draftYear": 2027,
+  "classYear": "SR",
+  "level": "NCAA_D1",
+  "kind": "hitter",
+  "position": "C",
+  "school": "Kentucky",
+  "conference": "SEC",
+  "bats": "L",
+  "throws": "R",
+  "age": 22.4,
+  "heightIn": 72,
+  "weightLbs": 205,
+  "lines": [
+   {
+    "level": "NCAA_D1",
+    "label": "2026",
+    "n": 265,
+    "stats": {
+     "avg": 0.314,
+     "obp": 0.426,
+     "slg": 0.532,
+     "iso": 0.218,
+     "kPct": 17.4,
+     "bbPct": 13.8
+    },
+    "conference": "SEC",
+    "school": "Kentucky",
+    "extra": {
+     "hr": 13,
+     "sb": 0
+    }
+   }
+  ],
+  "tracking": {
+   "contactPct": 76.7,
+   "zContactPct": 85.5,
+   "whiffPct": 23.5,
+   "chasePct": 21.6,
+   "ev90": 99.9,
+   "maxEv": 104.9,
+   "batSpeed": 68.6,
+   "barrelPct": 15.6,
+   "pullAirPct": 9,
+   "hrFb": 3.4,
+   "sprintSpeed": 25.5,
+   "sixty": 7.14,
+   "homeToFirst": 4.64,
+   "popTime": 1.96,
+   "attackAngle": 7.9
+  },
+  "scoutGrades": {
+   "field": {
+    "p": 45,
+    "f": 50
+   },
+   "arm": {
+    "p": 45,
+    "f": 50
+   },
+   "receiving": {
+    "p": 45,
+    "f": 55
+   },
+   "gameCalling": {
+    "p": 55,
+    "f": 60
+   }
+  },
+  "industryRank": 118,
+  "askMultiplier": 0.18,
+  "medical": {
+   "effort": 3,
+   "injuries": []
+  },
+  "makeup": "Pitchers ask to throw to him.",
+  "report": "Trusted receiver and game manager with a left-handed bat. Backup floor.",
+  "perspectives": {
+   "scout": 50,
+   "crosschecker": 50
+  }
+ },
+ {
+  "id": "demo-lorenzo-achterberg",
+  "name": "Lorenzo Achterberg",
+  "source": "demo",
+  "draftYear": 2027,
+  "classYear": "SR",
+  "level": "NCAA_D1",
+  "kind": "pitcher",
+  "position": "SP",
+  "school": "Wake Forest",
+  "conference": "ACC",
+  "bats": "R",
+  "throws": "R",
+  "age": 22.5,
+  "heightIn": 75,
+  "weightLbs": 215,
+  "lines": [
+   {
+    "level": "NCAA_D1",
+    "label": "2026",
+    "n": 91,
+    "stats": {
+     "era": 3.1,
+     "fip": 4.68,
+     "whip": 1.06,
+     "kPct": 27.2,
+     "bbPct": 4.9
+    },
+    "conference": "ACC",
+    "school": "Wake Forest",
+    "extra": {
+     "so": 100
+    }
+   }
+  ],
+  "tracking": {
+   "fbVeloAvg": 93.5,
+   "fbVeloMax": 96.3,
+   "ivb": 15.9,
+   "spinRate": 2291,
+   "hbAbs": 8.2,
+   "spinEff": 90,
+   "vaa": -4.7,
+   "extension": 6.4,
+   "zonePct": 53.6,
+   "strikePct": 66.9,
+   "fpsPct": 64.4,
+   "whiffPct": 27.8,
+   "cswPct": 30.4,
+   "releaseHeight": 5.9,
+   "spinAxis": 213
+  },
+  "arsenal": [
+   {
+    "type": "4-Seam",
+    "velo": 93.5,
+    "ivb": 15.9,
+    "hb": 8.2,
+    "spin": 2291,
+    "usage": 54,
+    "whiff": 22,
+    "present": 45,
+    "future": 50
+   },
+   {
+    "type": "Slider",
+    "velo": 83.8,
+    "ivb": 2.2,
+    "hb": -3.9,
+    "spin": 2460,
+    "usage": 17,
+    "whiff": 36,
+    "present": 45,
+    "future": 55
+   },
+   {
+    "type": "Changeup",
+    "velo": 84.5,
+    "ivb": 7,
+    "hb": 13.8,
+    "spin": 1800,
+    "usage": 19,
+    "whiff": 35,
+    "present": 50,
+    "future": 55
+   },
+   {
+    "type": "Curveball",
+    "velo": 78.3,
+    "ivb": -9.8,
+    "hb": -8.7,
+    "spin": 2540,
+    "usage": 10,
+    "whiff": 28,
+    "present": 40,
+    "future": 45
+   }
+  ],
+  "scoutGrades": {
+   "deception": {
+    "p": 50,
+    "f": 55
+   }
+  },
+  "industryRank": 64,
+  "askMultiplier": 0.35,
+  "medical": {
+   "effort": 3,
+   "pitchCounts": [
+    98,
+    101,
+    96
+   ],
+   "injuries": []
+  },
+  "report": "Strike-thrower with four pitches and a plan. Back-end starter who could move fast and sign for savings.",
+  "perspectives": {
+   "scout": 50,
+   "crosschecker": 45
+  }
+ },
+ {
+  "id": "demo-dashiell-morrowby",
+  "name": "Dashiell Morrowby",
+  "source": "demo",
+  "draftYear": 2027,
+  "classYear": "SR",
+  "level": "NCAA_D1",
+  "kind": "pitcher",
+  "position": "RP",
+  "school": "Tennessee",
+  "conference": "SEC",
+  "bats": "R",
+  "throws": "R",
+  "age": 22.7,
+  "heightIn": 74,
+  "weightLbs": 220,
+  "lines": [
+   {
+    "level": "NCAA_D1",
+    "label": "2026",
+    "n": 35,
+    "stats": {
+     "era": 3.06,
+     "fip": 4.74,
+     "whip": 1.26,
+     "kPct": 33.7,
+     "bbPct": 7
+    },
+    "conference": "SEC",
+    "school": "Tennessee",
+    "extra": {
+     "so": 50
+    }
+   }
+  ],
+  "tracking": {
+   "fbVeloAvg": 96.5,
+   "fbVeloMax": 99.9,
+   "ivb": 17.7,
+   "spinRate": 2409,
+   "hbAbs": 10.3,
+   "spinEff": 96,
+   "vaa": -4.4,
+   "extension": 6.7,
+   "zonePct": 47.9,
+   "strikePct": 62.6,
+   "fpsPct": 58.5,
+   "whiffPct": 33.2,
+   "cswPct": 34.6,
+   "releaseHeight": 5.7,
+   "spinAxis": 212
+  },
+  "arsenal": [
+   {
+    "type": "4-Seam",
+    "velo": 96.5,
+    "ivb": 17.7,
+    "hb": 10.3,
+    "spin": 2409,
+    "usage": 58,
+    "whiff": 27,
+    "present": 55,
+    "future": 60
+   },
+   {
+    "type": "Slider",
+    "velo": 87.4,
+    "ivb": 1.6,
+    "hb": -5.7,
+    "spin": 2610,
+    "usage": 42,
+    "whiff": 41,
+    "present": 55,
+    "future": 60
+   }
+  ],
+  "scoutGrades": {
+   "deception": {
+    "p": 40,
+    "f": 45
+   }
+  },
+  "industryRank": 88,
+  "askMultiplier": 0.25,
+  "medical": {
+   "effort": 5,
+   "injuries": []
+  },
+  "report": "Two-pitch closer. Fastball touches 99 and the slider finishes hitters.",
+  "perspectives": {
+   "scout": 50,
+   "crosschecker": 50
+  }
+ },
+ {
+  "id": "demo-quincy-abernather",
+  "name": "Quincy Abernather",
+  "source": "demo",
+  "draftYear": 2027,
+  "classYear": "SR",
+  "level": "NCAA_D2",
+  "kind": "hitter",
+  "position": "COF",
+  "school": "Tampa",
+  "state": "FL",
+  "bats": "R",
+  "throws": "R",
+  "age": 22.3,
+  "heightIn": 73,
+  "weightLbs": 208,
+  "lines": [
+   {
+    "level": "NCAA_D2",
+    "label": "2026",
+    "n": 272,
+    "stats": {
+     "avg": 0.381,
+     "obp": 0.494,
+     "slg": 0.698,
+     "iso": 0.317,
+     "kPct": 7.1,
+     "bbPct": 15.4
+    },
+    "state": "FL",
+    "extra": {
+     "hr": 19,
+     "sb": 7
+    }
+   }
+  ],
+  "tracking": {
+   "contactPct": 79.3,
+   "zContactPct": 86.8,
+   "whiffPct": 21.4,
+   "chasePct": 23.7,
+   "ev90": 104.1,
+   "maxEv": 109,
+   "batSpeed": 71.6,
+   "barrelPct": 23.6,
+   "pullAirPct": 15.2,
+   "hrFb": 9.6,
+   "sprintSpeed": 27.2,
+   "sixty": 6.89,
+   "homeToFirst": 4.38,
+   "ofVelo": 89,
+   "attackAngle": 11.2
+  },
+  "scoutGrades": {
+   "field": {
+    "p": 40,
+    "f": 50
+   }
+  },
+  "industryRank": 155,
+  "askMultiplier": 0.2,
+  "medical": {
+   "effort": 3,
+   "injuries": []
+  },
+  "report": "Led Division II in slugging. Exit velocities say the power travels.",
+  "perspectives": {
+   "scout": 45,
+   "crosschecker": 45
+  }
+ },
+ {
+  "id": "demo-jonah-kestervane",
+  "name": "Jonah Kestervane",
+  "source": "demo",
+  "draftYear": 2027,
+  "classYear": "JR",
+  "level": "NCAA_D1",
+  "kind": "pitcher",
+  "position": "SP",
+  "school": "Arkansas",
+  "conference": "SEC",
+  "bats": "R",
+  "throws": "R",
+  "age": 21.2,
+  "heightIn": 76,
+  "weightLbs": 222,
+  "lines": [
+   {
+    "level": "NCAA_D1",
+    "label": "2026",
+    "n": 86,
+    "stats": {
+     "era": 2.58,
+     "fip": 4.06,
+     "whip": 0.98,
+     "kPct": 35,
+     "bbPct": 4.8
+    },
+    "conference": "SEC",
+    "school": "Arkansas",
+    "extra": {
+     "so": 120
+    }
+   }
+  ],
+  "tracking": {
+   "fbVeloAvg": 96.7,
+   "fbVeloMax": 99.7,
+   "ivb": 17.5,
+   "spinRate": 2386,
+   "hbAbs": 10.3,
+   "spinEff": 95,
+   "vaa": -4.6,
+   "extension": 6.6,
+   "zonePct": 51.4,
+   "strikePct": 64.5,
+   "fpsPct": 60.8,
+   "whiffPct": 31.5,
+   "cswPct": 33.2,
+   "releaseHeight": 5.7,
+   "spinAxis": 203
+  },
+  "arsenal": [
+   {
+    "type": "4-Seam",
+    "velo": 96.7,
+    "ivb": 17.5,
+    "hb": 10.3,
+    "spin": 2386,
+    "usage": 54,
+    "whiff": 30,
+    "present": 60,
+    "future": 65
+   },
+   {
+    "type": "Slider",
+    "velo": 87.6,
+    "ivb": 1.5,
+    "hb": -5.7,
+    "spin": 2590,
+    "usage": 21,
+    "whiff": 44,
+    "present": 60,
+    "future": 65
+   },
+   {
+    "type": "Changeup",
+    "velo": 87.6,
+    "ivb": 7.3,
+    "hb": 12.9,
+    "spin": 1810,
+    "usage": 15,
+    "whiff": 35,
+    "present": 50,
+    "future": 55
+   },
+   {
+    "type": "Curveball",
+    "velo": 81.2,
+    "ivb": -10.8,
+    "hb": -7.6,
+    "spin": 2590,
+    "usage": 10,
+    "whiff": 31,
+    "present": 45,
+    "future": 50
+   }
+  ],
+  "scoutGrades": {
+   "deception": {
+    "p": 45,
+    "f": 50
+   }
+  },
+  "industryRank": 2,
+  "askMultiplier": 0.98,
+  "medical": {
+   "effort": 3,
+   "pitchCounts": [
+    102,
+    99,
+    104
+   ],
+   "injuries": []
+  },
+  "makeup": "Same delivery in the first inning and the seventh.",
+  "report": "Front-of-the-rotation look. Holds 96 into the seventh with a slider that misses bats against both sides.",
+  "perspectives": {
+   "scout": 55,
+   "crosschecker": 60
+  }
+ },
+ {
+  "id": "demo-theo-lindqvist-barr",
+  "name": "Theo Lindqvist-Barr",
+  "source": "demo",
+  "draftYear": 2027,
+  "classYear": "JR",
+  "level": "NCAA_D1",
+  "kind": "pitcher",
+  "position": "SP",
+  "school": "Stanford",
+  "conference": "ACC",
+  "bats": "L",
+  "throws": "L",
+  "age": 21,
+  "heightIn": 77,
+  "weightLbs": 210,
+  "lines": [
+   {
+    "level": "NCAA_D1",
+    "label": "2026",
+    "n": 86,
+    "stats": {
+     "era": 2.81,
+     "fip": 4.3,
+     "whip": 0.91,
+     "kPct": 31.3,
+     "bbPct": 4.4
+    },
+    "conference": "ACC",
+    "school": "Stanford",
+    "extra": {
+     "so": 105
+    }
+   }
+  ],
+  "tracking": {
+   "fbVeloAvg": 94.4,
+   "fbVeloMax": 96.7,
+   "ivb": 16.2,
+   "spinRate": 2336,
+   "hbAbs": 8.8,
+   "spinEff": 91,
+   "vaa": -4.3,
+   "extension": 6.8,
+   "zonePct": 53.4,
+   "strikePct": 66.5,
+   "fpsPct": 64.1,
+   "whiffPct": 28.8,
+   "cswPct": 31.4,
+   "releaseHeight": 5.7,
+   "spinAxis": 154
+  },
+  "arsenal": [
+   {
+    "type": "4-Seam",
+    "velo": 94.4,
+    "ivb": 16.2,
+    "hb": -8.8,
+    "spin": 2336,
+    "usage": 54,
+    "whiff": 25,
+    "present": 50,
+    "future": 55
+   },
+   {
+    "type": "Changeup",
+    "velo": 85.1,
+    "ivb": 7.7,
+    "hb": -13.7,
+    "spin": 1830,
+    "usage": 21,
+    "whiff": 40,
+    "present": 55,
+    "future": 65
+   },
+   {
+    "type": "Slider",
+    "velo": 85.2,
+    "ivb": 0.9,
+    "hb": 5.8,
+    "spin": 2400,
+    "usage": 13,
+    "whiff": 36,
+    "present": 45,
+    "future": 55
+   },
+   {
+    "type": "Curveball",
+    "velo": 80.9,
+    "ivb": -11.8,
+    "hb": 8.2,
+    "spin": 2520,
+    "usage": 12,
+    "whiff": 32,
+    "present": 45,
+    "future": 50
+   }
+  ],
+  "scoutGrades": {
+   "deception": {
+    "p": 55,
+    "f": 60
+   }
+  },
+  "industryRank": 6,
+  "askMultiplier": 1,
+  "medical": {
+   "effort": 2,
+   "injuries": []
+  },
+  "report": "Tall lefty with the best changeup in the class. Fills the zone from a high slot that hitters do not see often.",
+  "perspectives": {
+   "scout": 55,
+   "crosschecker": 55
+  }
+ },
+ {
+  "id": "demo-maddox-fairweather",
+  "name": "Maddox Fairweather",
+  "source": "demo",
+  "draftYear": 2027,
+  "classYear": "JR",
+  "level": "NCAA_D1",
+  "kind": "pitcher",
+  "position": "SP",
+  "school": "Texas",
+  "conference": "SEC",
+  "bats": "R",
+  "throws": "R",
+  "age": 21.6,
+  "heightIn": 75,
+  "weightLbs": 208,
+  "lines": [
+   {
+    "level": "NCAA_D1",
+    "label": "2026",
+    "n": 83,
+    "stats": {
+     "era": 3.25,
+     "fip": 4.56,
+     "whip": 1.25,
+     "kPct": 33.4,
+     "bbPct": 9.3
+    },
+    "conference": "SEC",
+    "school": "Texas",
+    "extra": {
+     "so": 118
+    }
+   }
+  ],
+  "tracking": {
+   "fbVeloAvg": 96.8,
+   "fbVeloMax": 99.6,
+   "ivb": 19.5,
+   "spinRate": 2516,
+   "hbAbs": 12.7,
+   "spinEff": 99,
+   "vaa": -4.3,
+   "extension": 6.9,
+   "zonePct": 46.2,
+   "strikePct": 60.4,
+   "fpsPct": 55.8,
+   "whiffPct": 35.6,
+   "cswPct": 35.2,
+   "releaseHeight": 5.7,
+   "spinAxis": 212
+  },
+  "arsenal": [
+   {
+    "type": "4-Seam",
+    "velo": 96.8,
+    "ivb": 19.5,
+    "hb": 12.7,
+    "spin": 2516,
+    "usage": 54,
+    "whiff": 30,
+    "present": 60,
+    "future": 65
+   },
+   {
+    "type": "Sweeper",
+    "velo": 85,
+    "ivb": 1.5,
+    "hb": -14.9,
+    "spin": 2720,
+    "usage": 25,
+    "whiff": 44,
+    "present": 60,
+    "future": 65
+   },
+   {
+    "type": "Cutter",
+    "velo": 92.2,
+    "ivb": 9,
+    "hb": -2.2,
+    "spin": 2350,
+    "usage": 15,
+    "whiff": 27,
+    "present": 45,
+    "future": 55
+   },
+   {
+    "type": "Changeup",
+    "velo": 88.5,
+    "ivb": 6.4,
+    "hb": 14.9,
+    "spin": 1740,
+    "usage": 6,
+    "whiff": 25,
+    "present": 35,
+    "future": 40
+   }
+  ],
+  "scoutGrades": {
+   "deception": {
+    "p": 45,
+    "f": 50
+   }
+  },
+  "industryRank": 13,
+  "askMultiplier": 1,
+  "medical": {
+   "effort": 5,
+   "veloDelta": 2.6,
+   "injuries": [
+    {
+     "year": 2025,
+     "what": "Forearm strain, missed five weeks",
+     "severity": 1
+    }
+   ]
+  },
+  "report": "A pitching lab favorite. Fastball rides 20 inches and the sweeper moves a foot and a half. Walks come in bunches.",
+  "perspectives": {
+   "scout": 45,
+   "crosschecker": 50
+  }
+ },
+ {
+  "id": "demo-silas-pendergraft",
+  "name": "Silas Pendergraft",
+  "source": "demo",
+  "draftYear": 2027,
+  "classYear": "JR",
+  "level": "NCAA_D1",
+  "kind": "pitcher",
+  "position": "SP",
+  "school": "Clemson",
+  "conference": "ACC",
+  "bats": "R",
+  "throws": "R",
+  "age": 21.3,
+  "heightIn": 74,
+  "weightLbs": 205,
+  "lines": [
+   {
+    "level": "NCAA_D1",
+    "label": "2026",
+    "n": 86,
+    "stats": {
+     "era": 3.63,
+     "fip": 4.67,
+     "whip": 1.18,
+     "kPct": 27.9,
+     "bbPct": 6
+    },
+    "conference": "ACC",
+    "school": "Clemson",
+    "extra": {
+     "so": 100
+    }
+   }
+  ],
+  "tracking": {
+   "fbVeloAvg": 94.7,
+   "fbVeloMax": 97.6,
+   "ivb": 15.8,
+   "spinRate": 2310,
+   "hbAbs": 8.5,
+   "spinEff": 91,
+   "vaa": -4.6,
+   "extension": 6.6,
+   "zonePct": 52.1,
+   "strikePct": 65.2,
+   "fpsPct": 63.2,
+   "whiffPct": 28.9,
+   "cswPct": 31.4,
+   "releaseHeight": 5.7,
+   "spinAxis": 205
+  },
+  "arsenal": [
+   {
+    "type": "4-Seam",
+    "velo": 94.7,
+    "ivb": 15.8,
+    "hb": 8.5,
+    "spin": 2310,
+    "usage": 54,
+    "whiff": 25,
+    "present": 50,
+    "future": 55
+   },
+   {
+    "type": "Slider",
+    "velo": 86.1,
+    "ivb": 0.7,
+    "hb": -4.5,
+    "spin": 2520,
+    "usage": 18,
+    "whiff": 39,
+    "present": 50,
+    "future": 55
+   },
+   {
+    "type": "Curveball",
+    "velo": 79.8,
+    "ivb": -11.6,
+    "hb": -8,
+    "spin": 2580,
+    "usage": 14,
+    "whiff": 32,
+    "present": 45,
+    "future": 50
+   },
+   {
+    "type": "Changeup",
+    "velo": 86,
+    "ivb": 7.2,
+    "hb": 15.7,
+    "spin": 1720,
+    "usage": 14,
+    "whiff": 32,
+    "present": 45,
+    "future": 50
+   }
+  ],
+  "scoutGrades": {
+   "deception": {
+    "p": 45,
+    "f": 50
+   }
+  },
+  "industryRank": 17,
+  "askMultiplier": 1,
+  "medical": {
+   "effort": 3,
+   "pitchCounts": [
+    108,
+    104,
+    111
+   ],
+   "injuries": []
+  },
+  "report": "Four average-to-plus pitches and a clean arm. A safe bet to start.",
+  "perspectives": {
+   "scout": 50,
+   "crosschecker": 50
+  }
+ },
+ {
+  "id": "demo-emmett-rasmusk",
+  "name": "Emmett Rasmusk",
+  "source": "demo",
+  "draftYear": 2027,
+  "classYear": "JR",
+  "level": "NCAA_D1",
+  "kind": "pitcher",
+  "position": "SP",
+  "school": "Mississippi State",
+  "conference": "SEC",
+  "bats": "L",
+  "throws": "L",
+  "age": 21.1,
+  "heightIn": 72,
+  "weightLbs": 195,
+  "lines": [
+   {
+    "level": "NCAA_D1",
+    "label": "2026",
+    "n": 84,
+    "stats": {
+     "era": 3.52,
+     "fip": 4.11,
+     "whip": 0.94,
+     "kPct": 26.7,
+     "bbPct": 3.6
+    },
+    "conference": "SEC",
+    "school": "Mississippi State",
+    "extra": {
+     "so": 88
+    }
+   }
+  ],
+  "tracking": {
+   "fbVeloAvg": 92.2,
+   "fbVeloMax": 94.3,
+   "ivb": 15,
+   "spinRate": 2264,
+   "hbAbs": 7,
+   "spinEff": 88,
+   "vaa": -4.7,
+   "extension": 6.4,
+   "zonePct": 55.3,
+   "strikePct": 68.2,
+   "fpsPct": 66.2,
+   "whiffPct": 25,
+   "cswPct": 29,
+   "releaseHeight": 5.8,
+   "spinAxis": 147
+  },
+  "arsenal": [
+   {
+    "type": "4-Seam",
+    "velo": 92.2,
+    "ivb": 15,
+    "hb": -7,
+    "spin": 2264,
+    "usage": 54,
+    "whiff": 22,
+    "present": 45,
+    "future": 50
+   },
+   {
+    "type": "Changeup",
+    "velo": 82,
+    "ivb": 8.4,
+    "hb": -15.1,
+    "spin": 1850,
+    "usage": 21,
+    "whiff": 38,
+    "present": 55,
+    "future": 60
+   },
+   {
+    "type": "Curveball",
+    "velo": 76.9,
+    "ivb": -11.1,
+    "hb": 7,
+    "spin": 2560,
+    "usage": 14,
+    "whiff": 32,
+    "present": 45,
+    "future": 50
+   },
+   {
+    "type": "Slider",
+    "velo": 84.3,
+    "ivb": 2,
+    "hb": 5.1,
+    "spin": 2510,
+    "usage": 11,
+    "whiff": 32,
+    "present": 40,
+    "future": 50
+   }
+  ],
+  "scoutGrades": {
+   "deception": {
+    "p": 60,
+    "f": 65
+   }
+  },
+  "industryRank": 34,
+  "askMultiplier": 0.9,
+  "medical": {
+   "effort": 2,
+   "injuries": []
+  },
+  "report": "Works at 90 and gets outs anyway. Hides the ball, changes speeds, walks nobody.",
+  "perspectives": {
+   "scout": 50,
+   "crosschecker": 50
+  }
+ },
+ {
+  "id": "demo-cormac-oyelaran",
+  "name": "Cormac Oyelaran",
+  "source": "demo",
+  "draftYear": 2027,
+  "classYear": "JR",
+  "level": "NCAA_D1",
+  "kind": "pitcher",
+  "position": "SP",
+  "school": "UCLA",
+  "conference": "Big Ten",
+  "bats": "R",
+  "throws": "R",
+  "age": 20.8,
+  "heightIn": 78,
+  "weightLbs": 230,
+  "lines": [
+   {
+    "level": "NCAA_D1",
+    "label": "2026",
+    "n": 85,
+    "stats": {
+     "era": 4.19,
+     "fip": 5.03,
+     "whip": 1.29,
+     "kPct": 27.8,
+     "bbPct": 6.4
+    },
+    "conference": "Big Ten",
+    "school": "UCLA",
+    "extra": {
+     "so": 101
+    }
+   }
+  ],
+  "tracking": {
+   "fbVeloAvg": 95.8,
+   "fbVeloMax": 98.6,
+   "ivb": 16.1,
+   "spinRate": 2325,
+   "hbAbs": 8.9,
+   "spinEff": 91,
+   "vaa": -4.1,
+   "extension": 7.1,
+   "zonePct": 48.3,
+   "strikePct": 62.5,
+   "fpsPct": 58.3,
+   "whiffPct": 29.5,
+   "cswPct": 31.5,
+   "releaseHeight": 5.8,
+   "spinAxis": 212
+  },
+  "arsenal": [
+   {
+    "type": "4-Seam",
+    "velo": 95.8,
+    "ivb": 16.1,
+    "hb": 8.9,
+    "spin": 2325,
+    "usage": 54,
+    "whiff": 27,
+    "present": 55,
+    "future": 60
+   },
+   {
+    "type": "Slider",
+    "velo": 86.3,
+    "ivb": 1.9,
+    "hb": -4.1,
+    "spin": 2560,
+    "usage": 23,
+    "whiff": 39,
+    "present": 50,
+    "future": 60
+   },
+   {
+    "type": "Splitter",
+    "velo": 86.7,
+    "ivb": 3,
+    "hb": 10.2,
+    "spin": 1430,
+    "usage": 23,
+    "whiff": 41,
+    "present": 50,
+    "future": 60
+   }
+  ],
+  "scoutGrades": {
+   "deception": {
+    "p": 40,
+    "f": 50
+   }
+  },
+  "industryRank": 23,
+  "askMultiplier": 1,
+  "medical": {
+   "effort": 3,
+   "injuries": [
+    {
+     "year": 2024,
+     "what": "Elbow reconstruction",
+     "severity": 3
+    }
+   ]
+  },
+  "report": "Huge extension makes 95 look like 98. Healthy for a full year after surgery as a freshman.",
+  "perspectives": {
+   "scout": 60,
+   "crosschecker": 60
+  }
+ },
+ {
+  "id": "demo-peyton-vandergriff",
+  "name": "Peyton Vandergriff",
+  "source": "demo",
+  "draftYear": 2027,
+  "classYear": "JR",
+  "level": "NCAA_D1",
+  "kind": "pitcher",
+  "position": "SP",
+  "school": "East Carolina",
+  "conference": "American",
+  "bats": "R",
+  "throws": "R",
+  "age": 21.5,
+  "heightIn": 74,
+  "weightLbs": 200,
+  "lines": [
+   {
+    "level": "NCAA_D1",
+    "label": "2026",
+    "n": 83,
+    "stats": {
+     "era": 3.22,
+     "fip": 4.6,
+     "whip": 1.25,
+     "kPct": 27,
+     "bbPct": 6.2
+    },
+    "conference": "American",
+    "school": "East Carolina",
+    "extra": {
+     "so": 95
+    }
+   }
+  ],
+  "tracking": {
+   "fbVeloAvg": 94.3,
+   "fbVeloMax": 97.1,
+   "ivb": 16.7,
+   "spinRate": 2393,
+   "hbAbs": 9.8,
+   "spinEff": 95,
+   "vaa": -4.8,
+   "extension": 6.4,
+   "zonePct": 50.9,
+   "strikePct": 64.1,
+   "fpsPct": 61,
+   "whiffPct": 29.3,
+   "cswPct": 31.7,
+   "releaseHeight": 5.9,
+   "spinAxis": 212
+  },
+  "arsenal": [
+   {
+    "type": "4-Seam",
+    "velo": 94.3,
+    "ivb": 16.7,
+    "hb": 9.8,
+    "spin": 2393,
+    "usage": 53,
+    "whiff": 25,
+    "present": 50,
+    "future": 55
+   },
+   {
+    "type": "Curveball",
+    "velo": 78.7,
+    "ivb": -10.9,
+    "hb": -8.7,
+    "spin": 2630,
+    "usage": 22,
+    "whiff": 38,
+    "present": 55,
+    "future": 60
+   },
+   {
+    "type": "Slider",
+    "velo": 84.7,
+    "ivb": 2.7,
+    "hb": -5.8,
+    "spin": 2510,
+    "usage": 15,
+    "whiff": 35,
+    "present": 45,
+    "future": 50
+   },
+   {
+    "type": "Changeup",
+    "velo": 85.4,
+    "ivb": 7.1,
+    "hb": 15.6,
+    "spin": 1770,
+    "usage": 10,
+    "whiff": 28,
+    "present": 40,
+    "future": 45
+   }
+  ],
+  "scoutGrades": {
+   "deception": {
+    "p": 45,
+    "f": 50
+   }
+  },
+  "industryRank": 41,
+  "askMultiplier": 0.95,
+  "medical": {
+   "effort": 3,
+   "injuries": []
+  },
+  "report": "Hammer curveball with real depth. Missed bats at the best rate in the American.",
+  "perspectives": {
+   "scout": 50,
+   "crosschecker": 50
+  }
+ },
+ {
+  "id": "demo-reuben-castellaneta",
+  "name": "Reuben Castellaneta",
+  "source": "demo",
+  "draftYear": 2027,
+  "classYear": "JR",
+  "level": "NCAA_D1",
+  "kind": "pitcher",
+  "position": "RP",
+  "school": "Louisville",
+  "conference": "ACC",
+  "bats": "R",
+  "throws": "R",
+  "age": 21.4,
+  "heightIn": 75,
+  "weightLbs": 228,
+  "lines": [
+   {
+    "level": "NCAA_D1",
+    "label": "2026",
+    "n": 37,
+    "stats": {
+     "era": 3.47,
+     "fip": 4.26,
+     "whip": 1.19,
+     "kPct": 36.5,
+     "bbPct": 7.7
+    },
+    "conference": "ACC",
+    "school": "Louisville",
+    "extra": {
+     "so": 57
+    }
+   }
+  ],
+  "tracking": {
+   "fbVeloAvg": 98.5,
+   "fbVeloMax": 101.3,
+   "ivb": 17.1,
+   "spinRate": 2415,
+   "hbAbs": 9.8,
+   "spinEff": 95,
+   "vaa": -4.4,
+   "extension": 6.7,
+   "zonePct": 46.5,
+   "strikePct": 60.8,
+   "fpsPct": 56.3,
+   "whiffPct": 34.8,
+   "cswPct": 36.4,
+   "releaseHeight": 5.7,
+   "spinAxis": 207
+  },
+  "arsenal": [
+   {
+    "type": "4-Seam",
+    "velo": 98.5,
+    "ivb": 17.1,
+    "hb": 9.8,
+    "spin": 2415,
+    "usage": 58,
+    "whiff": 30,
+    "present": 60,
+    "future": 65
+   },
+   {
+    "type": "Slider",
+    "velo": 89.2,
+    "ivb": 2.9,
+    "hb": -4.3,
+    "spin": 2490,
+    "usage": 42,
+    "whiff": 45,
+    "present": 60,
+    "future": 65
+   }
+  ],
+  "scoutGrades": {
+   "deception": {
+    "p": 40,
+    "f": 45
+   }
+  },
+  "industryRank": 45,
+  "askMultiplier": 1,
+  "medical": {
+   "effort": 5,
+   "injuries": []
+  },
+  "report": "Has touched 101. Fastball and slider both miss bats, and he could pitch in a big-league bullpen first of anyone here.",
+  "perspectives": {
+   "scout": 55,
+   "crosschecker": 55
+  }
+ },
+ {
+  "id": "demo-anders-whitlowe",
+  "name": "Anders Whitlowe",
+  "source": "demo",
+  "draftYear": 2027,
+  "classYear": "JR",
+  "level": "NCAA_D1",
+  "kind": "pitcher",
+  "position": "RP",
+  "school": "South Alabama",
+  "conference": "Sun Belt",
+  "bats": "L",
+  "throws": "L",
+  "age": 21.8,
+  "heightIn": 73,
+  "weightLbs": 190,
+  "lines": [
+   {
+    "level": "NCAA_D1",
+    "label": "2026",
+    "n": 32,
+    "stats": {
+     "era": 3.95,
+     "fip": 4.52,
+     "whip": 1.25,
+     "kPct": 25,
+     "bbPct": 8.8
+    },
+    "conference": "Sun Belt",
+    "school": "South Alabama",
+    "extra": {
+     "so": 34
+    }
+   }
+  ],
+  "tracking": {
+   "fbVeloAvg": 93.9,
+   "fbVeloMax": 96.3,
+   "ivb": 17.8,
+   "spinRate": 2445,
+   "hbAbs": 10.7,
+   "spinEff": 97,
+   "vaa": -4.2,
+   "extension": 6.8,
+   "zonePct": 48.5,
+   "strikePct": 62.5,
+   "fpsPct": 59.1,
+   "whiffPct": 31.3,
+   "cswPct": 33.5,
+   "releaseHeight": 5.7,
+   "spinAxis": 156
+  },
+  "arsenal": [
+   {
+    "type": "4-Seam",
+    "velo": 93.9,
+    "ivb": 17.8,
+    "hb": -10.7,
+    "spin": 2445,
+    "usage": 58,
+    "whiff": 25,
+    "present": 50,
+    "future": 55
+   },
+   {
+    "type": "Sweeper",
+    "velo": 80.6,
+    "ivb": 1.6,
+    "hb": 14,
+    "spin": 2740,
+    "usage": 42,
+    "whiff": 41,
+    "present": 55,
+    "future": 60
+   }
+  ],
+  "scoutGrades": {
+   "deception": {
+    "p": 50,
+    "f": 60
+   }
+  },
+  "industryRank": 102,
+  "askMultiplier": 0.85,
+  "medical": {
+   "effort": 4,
+   "injuries": []
+  },
+  "report": "Low-slot lefty with a sweeper that starts behind left-handed hitters.",
+  "perspectives": {
+   "scout": 45,
+   "crosschecker": 40
+  }
+ },
+ {
+  "id": "demo-fitzgerald-amaro",
+  "name": "Fitzgerald Amaro",
+  "source": "demo",
+  "draftYear": 2027,
+  "classYear": "JR",
+  "level": "NCAA_D1",
+  "kind": "pitcher",
+  "position": "SWG",
+  "school": "Arizona",
+  "conference": "Big 12",
+  "bats": "R",
+  "throws": "R",
+  "age": 21.5,
+  "heightIn": 73,
+  "weightLbs": 198,
+  "lines": [
+   {
+    "level": "NCAA_D1",
+    "label": "2026",
+    "n": 55,
+    "stats": {
+     "era": 3.63,
+     "fip": 4.87,
+     "whip": 1.24,
+     "kPct": 28.6,
+     "bbPct": 7.1
+    },
+    "conference": "Big 12",
+    "school": "Arizona",
+    "extra": {
+     "so": 67
+    }
+   }
+  ],
+  "tracking": {
+   "fbVeloAvg": 94.9,
+   "fbVeloMax": 97.4,
+   "ivb": 16.1,
+   "spinRate": 2360,
+   "hbAbs": 8.6,
+   "spinEff": 93,
+   "vaa": -4.7,
+   "extension": 6.6,
+   "zonePct": 49.6,
+   "strikePct": 63.2,
+   "fpsPct": 60.6,
+   "whiffPct": 29.8,
+   "cswPct": 32,
+   "releaseHeight": 5.7,
+   "spinAxis": 203
+  },
+  "arsenal": [
+   {
+    "type": "4-Seam",
+    "velo": 94.9,
+    "ivb": 16.1,
+    "hb": 8.6,
+    "spin": 2360,
+    "usage": 54,
+    "whiff": 25,
+    "present": 50,
+    "future": 55
+   },
+   {
+    "type": "Cutter",
+    "velo": 90.3,
+    "ivb": 8.4,
+    "hb": -0.5,
+    "spin": 2470,
+    "usage": 19,
+    "whiff": 28,
+    "present": 50,
+    "future": 55
+   },
+   {
+    "type": "Curveball",
+    "velo": 80.7,
+    "ivb": -9.7,
+    "hb": -7.7,
+    "spin": 2600,
+    "usage": 16,
+    "whiff": 32,
+    "present": 45,
+    "future": 50
+   },
+   {
+    "type": "Changeup",
+    "velo": 86.9,
+    "ivb": 6.3,
+    "hb": 13.9,
+    "spin": 1730,
+    "usage": 11,
+    "whiff": 28,
+    "present": 40,
+    "future": 45
+   }
+  ],
+  "scoutGrades": {
+   "deception": {
+    "p": 45,
+    "f": 50
+   }
+  },
+  "industryRank": 95,
+  "askMultiplier": 0.9,
+  "medical": {
+   "effort": 3,
+   "injuries": []
+  },
+  "report": "Started, closed and pitched long relief in the same month. Velocity plays up in short stints.",
+  "perspectives": {
+   "scout": 50,
+   "crosschecker": 50
+  }
+ },
+ {
+  "id": "demo-terrell-jacoway",
+  "name": "Terrell Jacoway",
+  "source": "demo",
+  "draftYear": 2027,
+  "classYear": "SO",
+  "level": "JUCO",
+  "kind": "hitter",
+  "position": "CF",
+  "school": "Chipola College",
+  "state": "FL",
+  "commitment": "Alabama",
+  "bats": "R",
+  "throws": "R",
+  "age": 19.8,
+  "heightIn": 74,
+  "weightLbs": 190,
+  "lines": [
+   {
+    "level": "JUCO",
+    "label": "2026",
+    "n": 273,
+    "stats": {
+     "avg": 0.389,
+     "obp": 0.495,
+     "slg": 0.716,
+     "iso": 0.327,
+     "kPct": 11,
+     "bbPct": 14.4
+    },
+    "state": "FL",
+    "elite": true,
+    "extra": {
+     "hr": 20,
+     "sb": 25
+    }
+   }
+  ],
+  "tracking": {
+   "contactPct": 76.3,
+   "zContactPct": 83.7,
+   "whiffPct": 24.5,
+   "chasePct": 28.3,
+   "ev90": 103.4,
+   "maxEv": 108.9,
+   "batSpeed": 71.6,
+   "barrelPct": 19.8,
+   "pullAirPct": 13.2,
+   "hrFb": 7.6,
+   "sprintSpeed": 30.1,
+   "sixty": 6.46,
+   "homeToFirst": 4.07,
+   "ofVelo": 90.8,
+   "attackAngle": 11.5
+  },
+  "scoutGrades": {
+   "field": {
+    "p": 50,
+    "f": 60
+   }
+  },
+  "industryRank": 27,
+  "askMultiplier": 1.15,
+  "medical": {
+   "effort": 3,
+   "injuries": []
+  },
+  "report": "The biggest riser in junior college. Added 20 pounds and four ticks of exit velocity in a year.",
+  "perspectives": {
+   "scout": 60,
+   "crosschecker": 60
+  }
+ },
+ {
+  "id": "demo-bodhi-lancashire",
+  "name": "Bodhi Lancashire",
+  "source": "demo",
+  "draftYear": 2027,
+  "classYear": "SO",
+  "level": "JUCO",
+  "kind": "pitcher",
+  "position": "SP",
+  "school": "San Jacinto College",
+  "state": "TX",
+  "commitment": "Houston",
+  "bats": "R",
+  "throws": "R",
+  "age": 20,
+  "heightIn": 76,
+  "weightLbs": 215,
+  "lines": [
+   {
+    "level": "JUCO",
+    "label": "2026",
+    "n": 81,
+    "stats": {
+     "era": 3.47,
+     "fip": 4.1,
+     "whip": 1.2,
+     "kPct": 28.6,
+     "bbPct": 7.8
+    },
+    "state": "TX",
+    "elite": true,
+    "extra": {
+     "so": 97
+    }
+   }
+  ],
+  "tracking": {
+   "fbVeloAvg": 96.3,
+   "fbVeloMax": 98.6,
+   "ivb": 16.4,
+   "spinRate": 2326,
+   "hbAbs": 8.5,
+   "spinEff": 92,
+   "vaa": -4.4,
+   "extension": 6.7,
+   "zonePct": 46,
+   "strikePct": 60.1,
+   "fpsPct": 55.9,
+   "whiffPct": 27.9,
+   "cswPct": 31.5,
+   "releaseHeight": 5.8,
+   "spinAxis": 207
+  },
+  "arsenal": [
+   {
+    "type": "4-Seam",
+    "velo": 96.3,
+    "ivb": 16.4,
+    "hb": 8.5,
+    "spin": 2326,
+    "usage": 54,
+    "whiff": 27,
+    "present": 55,
+    "future": 60
+   },
+   {
+    "type": "Slider",
+    "velo": 87.2,
+    "ivb": 3.2,
+    "hb": -3.9,
+    "spin": 2540,
+    "usage": 32,
+    "whiff": 41,
+    "present": 50,
+    "future": 60
+   },
+   {
+    "type": "Changeup",
+    "velo": 87.2,
+    "ivb": 7.2,
+    "hb": 12.8,
+    "spin": 1740,
+    "usage": 14,
+    "whiff": 28,
+    "present": 35,
+    "future": 45
+   }
+  ],
+  "scoutGrades": {
+   "deception": {
+    "p": 35,
+    "f": 45
+   }
+  },
+  "industryRank": 36,
+  "askMultiplier": 1.1,
+  "medical": {
+   "effort": 4,
+   "veloDelta": 3.4,
+   "injuries": []
+  },
+  "report": "Jumped from 92 to 96 in a year. The slider caught up. The strikes are still catching up.",
+  "perspectives": {
+   "scout": 50,
+   "crosschecker": 55
+  }
+ },
+ {
+  "id": "demo-kingston-farrelly",
+  "name": "Kingston Farrelly",
+  "source": "demo",
+  "draftYear": 2027,
+  "classYear": "SO",
+  "level": "JUCO",
+  "kind": "hitter",
+  "position": "SS",
+  "school": "Walters State CC",
+  "state": "TN",
+  "commitment": "Tennessee",
+  "bats": "S",
+  "throws": "R",
+  "age": 20.3,
+  "heightIn": 71,
+  "weightLbs": 180,
+  "lines": [
+   {
+    "level": "JUCO",
+    "label": "2026",
+    "n": 271,
+    "stats": {
+     "avg": 0.404,
+     "obp": 0.514,
+     "slg": 0.617,
+     "iso": 0.213,
+     "kPct": 6.8,
+     "bbPct": 15.5
+    },
+    "state": "TN",
+    "elite": true,
+    "extra": {
+     "hr": 13,
+     "sb": 18
+    }
+   }
+  ],
+  "tracking": {
+   "contactPct": 79.4,
+   "zContactPct": 86.4,
+   "whiffPct": 21.2,
+   "chasePct": 24.8,
+   "ev90": 98.4,
+   "maxEv": 103.6,
+   "batSpeed": 67.2,
+   "barrelPct": 13.2,
+   "pullAirPct": 7.1,
+   "hrFb": 1.8,
+   "sprintSpeed": 28.9,
+   "sixty": 6.62,
+   "homeToFirst": 4.2,
+   "infVelo": 84.8,
+   "attackAngle": 5.9
+  },
+  "scoutGrades": {
+   "field": {
+    "p": 45,
+    "f": 55
+   }
+  },
+  "industryRank": 70,
+  "askMultiplier": 1.05,
+  "medical": {
+   "effort": 3,
+   "injuries": []
+  },
+  "report": "Switch-hitter who puts everything in play and can handle shortstop.",
+  "perspectives": {
+   "scout": 50,
+   "crosschecker": 50
+  }
+ },
+ {
+  "id": "demo-obadiah-schreyer",
+  "name": "Obadiah Schreyer",
+  "source": "demo",
+  "draftYear": 2027,
+  "classYear": "SO",
+  "level": "JUCO",
+  "kind": "pitcher",
+  "position": "SP",
+  "school": "Yavapai College",
+  "state": "AZ",
+  "commitment": "Arizona State",
+  "bats": "L",
+  "throws": "L",
+  "age": 20.4,
+  "heightIn": 74,
+  "weightLbs": 192,
+  "lines": [
+   {
+    "level": "JUCO",
+    "label": "2026",
+    "n": 90,
+    "stats": {
+     "era": 3.7,
+     "fip": 4.31,
+     "whip": 1.15,
+     "kPct": 27.3,
+     "bbPct": 6.8
+    },
+    "state": "AZ",
+    "extra": {
+     "so": 102
+    }
+   }
+  ],
+  "tracking": {
+   "fbVeloAvg": 92.8,
+   "fbVeloMax": 95.7,
+   "ivb": 16.3,
+   "spinRate": 2321,
+   "hbAbs": 8.6,
+   "spinEff": 91,
+   "vaa": -4.7,
+   "extension": 6.5,
+   "zonePct": 50.1,
+   "strikePct": 63.7,
+   "fpsPct": 60.4,
+   "whiffPct": 26.5,
+   "cswPct": 29.8,
+   "releaseHeight": 6,
+   "spinAxis": 163
+  },
+  "arsenal": [
+   {
+    "type": "4-Seam",
+    "velo": 92.8,
+    "ivb": 16.3,
+    "hb": -8.6,
+    "spin": 2321,
+    "usage": 54,
+    "whiff": 25,
+    "present": 50,
+    "future": 55
+   },
+   {
+    "type": "Curveball",
+    "velo": 76.8,
+    "ivb": -11.5,
+    "hb": 7.5,
+    "spin": 2580,
+    "usage": 24,
+    "whiff": 35,
+    "present": 45,
+    "future": 55
+   },
+   {
+    "type": "Changeup",
+    "velo": 83.5,
+    "ivb": 7.8,
+    "hb": -14.5,
+    "spin": 1730,
+    "usage": 22,
+    "whiff": 33,
+    "present": 45,
+    "future": 55
+   }
+  ],
+  "scoutGrades": {
+   "deception": {
+    "p": 50,
+    "f": 60
+   }
+  },
+  "industryRank": 84,
+  "askMultiplier": 1,
+  "medical": {
+   "effort": 3,
+   "injuries": []
+  },
+  "report": "Lefty with feel for a curveball and changeup. Velocity is still coming.",
+  "perspectives": {
+   "scout": 50,
+   "crosschecker": 50
+  }
+ },
+ {
+  "id": "demo-gideon-marchetti",
+  "name": "Gideon Marchetti",
+  "source": "demo",
+  "draftYear": 2027,
+  "classYear": "JR",
+  "level": "NCAA_D3",
+  "kind": "hitter",
+  "position": "1B",
+  "school": "Trinity (TX)",
+  "state": "TX",
+  "bats": "L",
+  "throws": "R",
+  "age": 21.4,
+  "heightIn": 76,
+  "weightLbs": 235,
+  "lines": [
+   {
+    "level": "NCAA_D3",
+    "label": "2026",
+    "n": 287,
+    "stats": {
+     "avg": 0.385,
+     "obp": 0.501,
+     "slg": 0.694,
+     "iso": 0.309,
+     "kPct": 6.9,
+     "bbPct": 15.9
+    },
+    "state": "TX",
+    "extra": {
+     "hr": 20,
+     "sb": 0
+    }
+   }
+  ],
+  "tracking": {
+   "contactPct": 73.3,
+   "zContactPct": 82.2,
+   "whiffPct": 27.1,
+   "chasePct": 23,
+   "ev90": 106.1,
+   "maxEv": 110.7,
+   "batSpeed": 73.8,
+   "barrelPct": 25.5,
+   "pullAirPct": 17.4,
+   "hrFb": 12,
+   "sprintSpeed": 24.7,
+   "sixty": 7.26,
+   "homeToFirst": 4.73,
+   "infVelo": 83.2,
+   "attackAngle": 10
+  },
+  "scoutGrades": {
+   "field": {
+    "p": 35,
+    "f": 40
+   }
+  },
+  "industryRank": 190,
+  "askMultiplier": 0.8,
+  "medical": {
+   "effort": 3,
+   "injuries": []
+  },
+  "report": "The exit velocities would lead most Power 4 lineups. Nobody knows how the bat handles 95.",
+  "perspectives": {
+   "scout": 35,
+   "crosschecker": 35
+  }
+ },
+ {
+  "id": "demo-jaxon-deveraux-hill",
+  "name": "Jaxon Deveraux-Hill",
+  "source": "demo",
+  "draftYear": 2027,
+  "classYear": "SR",
+  "level": "HS_PREP",
+  "kind": "hitter",
+  "position": "SS",
+  "school": "Palmetto Ridge HS",
+  "state": "FL",
+  "commitment": "Florida State",
+  "bats": "L",
+  "throws": "R",
+  "age": 17.6,
+  "heightIn": 75,
+  "weightLbs": 185,
+  "lines": [
+   {
+    "level": "HS_PREP",
+    "label": "2026",
+    "n": 120,
+    "stats": {
+     "avg": 0.446,
+     "obp": 0.561,
+     "slg": 0.848,
+     "iso": 0.402,
+     "kPct": 3,
+     "bbPct": 17.5
+    },
+    "state": "FL",
+    "extra": {
+     "hr": 11,
+     "sb": 8
+    }
+   },
+   {
+    "level": "SHOWCASE",
+    "label": "2026 circuit",
+    "n": 69,
+    "stats": {
+     "avg": 0.312,
+     "obp": 0.428,
+     "slg": 0.541,
+     "iso": 0.229,
+     "kPct": 12.5,
+     "bbPct": 14.2
+    },
+    "state": "FL",
+    "extra": {
+     "hr": 3,
+     "sb": 5
+    }
+   }
+  ],
+  "tracking": {
+   "contactPct": 75.6,
+   "zContactPct": 84.6,
+   "whiffPct": 25,
+   "chasePct": 30.2,
+   "ev90": 103.6,
+   "maxEv": 108.5,
+   "batSpeed": 71.1,
+   "barrelPct": 18.1,
+   "pullAirPct": 10.4,
+   "hrFb": 5.7,
+   "sprintSpeed": 29.1,
+   "sixty": 6.59,
+   "homeToFirst": 4.17,
+   "infVelo": 89.2,
+   "attackAngle": 10.3
+  },
+  "scoutGrades": {
+   "field": {
+    "p": 40,
+    "f": 55
+   }
+  },
+  "industryRank": 3,
+  "askMultiplier": 1.05,
+  "medical": {
+   "effort": 3,
+   "injuries": []
+  },
+  "makeup": "Coach's son. Handles showcase attention without changing his approach.",
+  "report": "The highest ceiling in the class. Won't turn 18 until after the draft, already hits balls 108 and glides at shortstop.",
+  "perspectives": {
+   "scout": 65,
+   "crosschecker": 60
+  }
+ },
+ {
+  "id": "demo-mateo-quintanilla",
+  "name": "Mateo Quintanilla",
+  "source": "demo",
+  "draftYear": 2027,
+  "classYear": "SR",
+  "level": "HS_PREP",
+  "kind": "hitter",
+  "position": "CF",
+  "school": "Rio Vista Prep",
+  "state": "TX",
+  "commitment": "Texas",
+  "bats": "R",
+  "throws": "R",
+  "age": 18,
+  "heightIn": 73,
+  "weightLbs": 188,
+  "lines": [
+   {
+    "level": "HS_PREP",
+    "label": "2026",
+    "n": 127,
+    "stats": {
+     "avg": 0.428,
+     "obp": 0.545,
+     "slg": 0.733,
+     "iso": 0.305,
+     "kPct": 5.7,
+     "bbPct": 17.3
+    },
+    "state": "TX",
+    "extra": {
+     "hr": 9,
+     "sb": 13
+    }
+   },
+   {
+    "level": "SHOWCASE",
+    "label": "2026 circuit",
+    "n": 78,
+    "stats": {
+     "avg": 0.311,
+     "obp": 0.431,
+     "slg": 0.482,
+     "iso": 0.171,
+     "kPct": 15.6,
+     "bbPct": 14.8
+    },
+    "state": "TX",
+    "extra": {
+     "hr": 3,
+     "sb": 8
+    }
+   }
+  ],
+  "tracking": {
+   "contactPct": 74.6,
+   "zContactPct": 82.7,
+   "whiffPct": 26.5,
+   "chasePct": 29.1,
+   "ev90": 101.6,
+   "maxEv": 107,
+   "batSpeed": 69.8,
+   "barrelPct": 14.5,
+   "pullAirPct": 8.3,
+   "hrFb": 3.8,
+   "sprintSpeed": 30.1,
+   "sixty": 6.38,
+   "homeToFirst": 4,
+   "ofVelo": 91.3,
+   "attackAngle": 8.6
+  },
+  "scoutGrades": {
+   "field": {
+    "p": 45,
+    "f": 60
+   }
+  },
+  "industryRank": 8,
+  "askMultiplier": 1.15,
+  "medical": {
+   "effort": 3,
+   "injuries": []
+  },
+  "report": "Runs a 6.35 and takes direct routes. Bat speed improved every month of the summer.",
+  "perspectives": {
+   "scout": 55,
+   "crosschecker": 55
+  }
+ },
+ {
+  "id": "demo-brooks-hallandale",
+  "name": "Brooks Hallandale",
+  "source": "demo",
+  "draftYear": 2027,
+  "classYear": "SR",
+  "level": "HS_PREP",
+  "kind": "hitter",
+  "position": "3B",
+  "school": "Canyon Oaks HS",
+  "state": "CA",
+  "commitment": "UCLA",
+  "bats": "R",
+  "throws": "R",
+  "age": 18.3,
+  "heightIn": 76,
+  "weightLbs": 212,
+  "lines": [
+   {
+    "level": "HS_PREP",
+    "label": "2026",
+    "n": 125,
+    "stats": {
+     "avg": 0.427,
+     "obp": 0.542,
+     "slg": 0.819,
+     "iso": 0.392,
+     "kPct": 7,
+     "bbPct": 16.9
+    },
+    "state": "CA",
+    "extra": {
+     "hr": 11,
+     "sb": 1
+    }
+   },
+   {
+    "level": "SHOWCASE",
+    "label": "2026 circuit",
+    "n": 75,
+    "stats": {
+     "avg": 0.295,
+     "obp": 0.424,
+     "slg": 0.515,
+     "iso": 0.22,
+     "kPct": 20.2,
+     "bbPct": 15.7
+    },
+    "state": "CA",
+    "extra": {
+     "hr": 4,
+     "sb": 1
+    }
+   }
+  ],
+  "tracking": {
+   "contactPct": 73.4,
+   "zContactPct": 81.4,
+   "whiffPct": 28.8,
+   "chasePct": 27.8,
+   "ev90": 105,
+   "maxEv": 110.4,
+   "batSpeed": 73,
+   "barrelPct": 20.8,
+   "pullAirPct": 13.5,
+   "hrFb": 8.5,
+   "sprintSpeed": 26.5,
+   "sixty": 6.93,
+   "homeToFirst": 4.49,
+   "infVelo": 89.7,
+   "attackAngle": 11.5
+  },
+  "scoutGrades": {
+   "field": {
+    "p": 35,
+    "f": 50
+   }
+  },
+  "industryRank": 14,
+  "askMultiplier": 1.2,
+  "medical": {
+   "effort": 3,
+   "injuries": []
+  },
+  "report": "Pro body already. Peak exit velocity of 110 at the summer showcases and an arm that touched 94 across the diamond.",
+  "perspectives": {
+   "scout": 55,
+   "crosschecker": 50
+  }
+ },
+ {
+  "id": "demo-donovan-eastlake",
+  "name": "Donovan Eastlake",
+  "source": "demo",
+  "draftYear": 2027,
+  "classYear": "SR",
+  "level": "HS_PREP",
+  "kind": "hitter",
+  "position": "COF",
+  "school": "Peachtree Central HS",
+  "state": "GA",
+  "commitment": "Georgia",
+  "bats": "L",
+  "throws": "L",
+  "age": 18.9,
+  "heightIn": 75,
+  "weightLbs": 210,
+  "lines": [
+   {
+    "level": "HS_PREP",
+    "label": "2026",
+    "n": 113,
+    "stats": {
+     "avg": 0.443,
+     "obp": 0.559,
+     "slg": 0.845,
+     "iso": 0.403,
+     "kPct": 10.1,
+     "bbPct": 17.6
+    },
+    "state": "GA",
+    "extra": {
+     "hr": 10,
+     "sb": 3
+    }
+   },
+   {
+    "level": "SHOWCASE",
+    "label": "2026 circuit",
+    "n": 71,
+    "stats": {
+     "avg": 0.323,
+     "obp": 0.456,
+     "slg": 0.579,
+     "iso": 0.256,
+     "kPct": 18.7,
+     "bbPct": 16.9
+    },
+    "state": "GA",
+    "extra": {
+     "hr": 4,
+     "sb": 2
+    }
+   }
+  ],
+  "tracking": {
+   "contactPct": 71.9,
+   "zContactPct": 80.2,
+   "whiffPct": 29,
+   "chasePct": 28.2,
+   "ev90": 104.5,
+   "maxEv": 109.7,
+   "batSpeed": 72.4,
+   "barrelPct": 19.4,
+   "pullAirPct": 12,
+   "hrFb": 8,
+   "sprintSpeed": 27.4,
+   "sixty": 6.83,
+   "homeToFirst": 4.39,
+   "ofVelo": 90.7,
+   "attackAngle": 11.4
+  },
+  "scoutGrades": {
+   "field": {
+    "p": 35,
+    "f": 50
+   }
+  },
+  "industryRank": 25,
+  "askMultiplier": 1.25,
+  "medical": {
+   "effort": 3,
+   "injuries": []
+  },
+  "report": "Hit .580 as a junior against ordinary pitching. He will be 19 on draft day, so the model takes some off.",
+  "perspectives": {
+   "scout": 45,
+   "crosschecker": 55
+  }
+ },
+ {
+  "id": "demo-elias-brightwater",
+  "name": "Elias Brightwater",
+  "source": "demo",
+  "draftYear": 2027,
+  "classYear": "SR",
+  "level": "HS_PREP",
+  "kind": "hitter",
+  "position": "C",
+  "school": "Cedar Hollow HS",
+  "state": "NC",
+  "commitment": "NC State",
+  "bats": "L",
+  "throws": "R",
+  "age": 18.1,
+  "heightIn": 73,
+  "weightLbs": 200,
+  "lines": [
+   {
+    "level": "HS_PREP",
+    "label": "2026",
+    "n": 110,
+    "stats": {
+     "avg": 0.41,
+     "obp": 0.527,
+     "slg": 0.727,
+     "iso": 0.317,
+     "kPct": 10.3,
+     "bbPct": 16.7
+    },
+    "state": "NC",
+    "extra": {
+     "hr": 8,
+     "sb": 1
+    }
+   },
+   {
+    "level": "SHOWCASE",
+    "label": "2026 circuit",
+    "n": 73,
+    "stats": {
+     "avg": 0.291,
+     "obp": 0.416,
+     "slg": 0.439,
+     "iso": 0.147,
+     "kPct": 18.8,
+     "bbPct": 15
+    },
+    "state": "NC",
+    "extra": {
+     "hr": 2,
+     "sb": 0
+    }
+   }
+  ],
+  "tracking": {
+   "contactPct": 72.7,
+   "zContactPct": 81.4,
+   "whiffPct": 28,
+   "chasePct": 27.2,
+   "ev90": 101.5,
+   "maxEv": 106.1,
+   "batSpeed": 69.5,
+   "barrelPct": 14.9,
+   "pullAirPct": 8,
+   "hrFb": 3.8,
+   "sprintSpeed": 26.8,
+   "sixty": 6.92,
+   "homeToFirst": 4.51,
+   "popTime": 1.95,
+   "attackAngle": 7.5
+  },
+  "scoutGrades": {
+   "field": {
+    "p": 35,
+    "f": 50
+   },
+   "arm": {
+    "p": 45,
+    "f": 60
+   },
+   "receiving": {
+    "p": 40,
+    "f": 55
+   },
+   "gameCalling": {
+    "p": 35,
+    "f": 50
+   }
+  },
+  "industryRank": 32,
+  "askMultiplier": 1.35,
+  "medical": {
+   "effort": 3,
+   "injuries": []
+  },
+  "makeup": "Straight-A student with a firm commitment.",
+  "report": "Left-handed hitting catcher with soft hands. The history of prep catchers is the main argument against.",
+  "perspectives": {
+   "scout": 50,
+   "crosschecker": 50
+  }
+ },
+ {
+  "id": "demo-rowan-castlebury",
+  "name": "Rowan Castlebury",
+  "source": "demo",
+  "draftYear": 2027,
+  "classYear": "SR",
+  "level": "HS_PREP",
+  "kind": "hitter",
+  "position": "SS",
+  "school": "North Prairie HS",
+  "state": "MN",
+  "commitment": "Minnesota",
+  "bats": "R",
+  "throws": "R",
+  "age": 17.9,
+  "heightIn": 74,
+  "weightLbs": 175,
+  "lines": [
+   {
+    "level": "HS_PREP",
+    "label": "2026",
+    "n": 113,
+    "stats": {
+     "avg": 0.418,
+     "obp": 0.524,
+     "slg": 0.694,
+     "iso": 0.277,
+     "kPct": 8.9,
+     "bbPct": 15.1
+    },
+    "state": "MN",
+    "extra": {
+     "hr": 7,
+     "sb": 7
+    }
+   },
+   {
+    "level": "SHOWCASE",
+    "label": "2026 circuit",
+    "n": 76,
+    "stats": {
+     "avg": 0.303,
+     "obp": 0.416,
+     "slg": 0.479,
+     "iso": 0.176,
+     "kPct": 18.7,
+     "bbPct": 13.6
+    },
+    "state": "MN",
+    "extra": {
+     "hr": 3,
+     "sb": 5
+    }
+   }
+  ],
+  "tracking": {
+   "contactPct": 72.6,
+   "zContactPct": 81.4,
+   "whiffPct": 28.9,
+   "chasePct": 30.5,
+   "ev90": 99.7,
+   "maxEv": 105.7,
+   "batSpeed": 68.8,
+   "barrelPct": 12.9,
+   "pullAirPct": 6.9,
+   "hrFb": 1.6,
+   "sprintSpeed": 28.7,
+   "sixty": 6.64,
+   "homeToFirst": 4.19,
+   "infVelo": 87.4,
+   "attackAngle": 6.3
+  },
+  "scoutGrades": {
+   "field": {
+    "p": 45,
+    "f": 60
+   }
+  },
+  "industryRank": 54,
+  "askMultiplier": 1.4,
+  "medical": {
+   "effort": 3,
+   "injuries": []
+  },
+  "report": "Three-sport athlete from a cold-weather state with few at-bats against good pitching. Lots of room to grow.",
+  "perspectives": {
+   "scout": 45,
+   "crosschecker": 50
+  }
+ },
+ {
+  "id": "demo-tyrese-vanterpool",
+  "name": "Tyrese Vanterpool",
+  "source": "demo",
+  "draftYear": 2027,
+  "classYear": "SR",
+  "level": "HS_PREP",
+  "kind": "hitter",
+  "position": "2B",
+  "school": "Bayou Academy",
+  "state": "LA",
+  "commitment": "LSU",
+  "bats": "L",
+  "throws": "R",
+  "age": 18.2,
+  "heightIn": 70,
+  "weightLbs": 175,
+  "lines": [
+   {
+    "level": "HS_PREP",
+    "label": "2026",
+    "n": 121,
+    "stats": {
+     "avg": 0.494,
+     "obp": 0.614,
+     "slg": 0.765,
+     "iso": 0.271,
+     "kPct": 3.1,
+     "bbPct": 20.1
+    },
+    "state": "LA",
+    "extra": {
+     "hr": 7,
+     "sb": 7
+    }
+   },
+   {
+    "level": "SHOWCASE",
+    "label": "2026 circuit",
+    "n": 71,
+    "stats": {
+     "avg": 0.319,
+     "obp": 0.462,
+     "slg": 0.441,
+     "iso": 0.122,
+     "kPct": 10,
+     "bbPct": 18.4
+    },
+    "state": "LA",
+    "extra": {
+     "hr": 2,
+     "sb": 4
+    }
+   }
+  ],
+  "tracking": {
+   "contactPct": 78.9,
+   "zContactPct": 86.8,
+   "whiffPct": 22.2,
+   "chasePct": 26,
+   "ev90": 97.4,
+   "maxEv": 103.1,
+   "batSpeed": 66.6,
+   "barrelPct": 9.3,
+   "pullAirPct": 4.4,
+   "hrFb": -0.4,
+   "sprintSpeed": 28.6,
+   "sixty": 6.66,
+   "homeToFirst": 4.2,
+   "infVelo": 82.8,
+   "attackAngle": 6.2
+  },
+  "scoutGrades": {
+   "field": {
+    "p": 35,
+    "f": 50
+   }
+  },
+  "industryRank": 58,
+  "askMultiplier": 1.8,
+  "medical": {
+   "effort": 3,
+   "injuries": []
+  },
+  "report": "Best pure bat-to-ball of the prep hitters. Expected to get to campus unless a club goes well over slot.",
+  "perspectives": {
+   "scout": 40,
+   "crosschecker": 40
+  }
+ },
+ {
+  "id": "demo-augustin-pelletreau",
+  "name": "Augustin Pelletreau",
+  "source": "demo",
+  "draftYear": 2027,
+  "classYear": "SR",
+  "level": "HS_PREP",
+  "kind": "hitter",
+  "position": "COF",
+  "school": "Granite State Prep",
+  "state": "NH",
+  "commitment": "Vanderbilt",
+  "bats": "R",
+  "throws": "R",
+  "age": 18.4,
+  "heightIn": 76,
+  "weightLbs": 205,
+  "lines": [
+   {
+    "level": "HS_PREP",
+    "label": "2026",
+    "n": 124,
+    "stats": {
+     "avg": 0.419,
+     "obp": 0.526,
+     "slg": 0.758,
+     "iso": 0.34,
+     "kPct": 12.2,
+     "bbPct": 15.3
+    },
+    "state": "NH",
+    "extra": {
+     "hr": 9,
+     "sb": 4
+    }
+   },
+   {
+    "level": "SHOWCASE",
+    "label": "2026 circuit",
+    "n": 73,
+    "stats": {
+     "avg": 0.286,
+     "obp": 0.394,
+     "slg": 0.472,
+     "iso": 0.187,
+     "kPct": 20.4,
+     "bbPct": 12.7
+    },
+    "state": "NH",
+    "extra": {
+     "hr": 3,
+     "sb": 2
+    }
+   }
+  ],
+  "tracking": {
+   "contactPct": 69.3,
+   "zContactPct": 78.2,
+   "whiffPct": 30.7,
+   "chasePct": 29.8,
+   "ev90": 103.1,
+   "maxEv": 109.3,
+   "batSpeed": 71.8,
+   "barrelPct": 18.9,
+   "pullAirPct": 11.9,
+   "hrFb": 6.2,
+   "sprintSpeed": 27.6,
+   "sixty": 6.82,
+   "homeToFirst": 4.34,
+   "ofVelo": 91.7,
+   "attackAngle": 10.7
+  },
+  "scoutGrades": {
+   "field": {
+    "p": 35,
+    "f": 50
+   }
+  },
+  "industryRank": 79,
+  "askMultiplier": 1.9,
+  "medical": {
+   "effort": 3,
+   "injuries": []
+  },
+  "report": "Big raw power, long levers and a strong commitment. A summer of wood-bat strikeouts gives some clubs pause.",
+  "perspectives": {
+   "scout": 45,
+   "crosschecker": 50
+  }
+ },
+ {
+  "id": "demo-lincoln-aldermoor",
+  "name": "Lincoln Aldermoor",
+  "source": "demo",
+  "draftYear": 2027,
+  "classYear": "SR",
+  "level": "HS_PREP",
+  "kind": "pitcher",
+  "position": "SP",
+  "school": "Magnolia Trace HS",
+  "state": "TX",
+  "commitment": "Texas A&M",
+  "bats": "R",
+  "throws": "R",
+  "age": 18.2,
+  "heightIn": 77,
+  "weightLbs": 215,
+  "lines": [
+   {
+    "level": "HS_PREP",
+    "label": "2026",
+    "n": 61,
+    "stats": {
+     "era": 1.42,
+     "fip": 2,
+     "whip": 0.9,
+     "kPct": 43.6,
+     "bbPct": 7.3
+    },
+    "state": "TX",
+    "extra": {
+     "so": 104
+    }
+   },
+   {
+    "level": "SHOWCASE",
+    "label": "2026 circuit",
+    "n": 16,
+    "stats": {
+     "era": 2.81,
+     "fip": 2.95,
+     "whip": 1.08,
+     "kPct": 34.2,
+     "bbPct": 9.7
+    },
+    "state": "TX",
+    "extra": {
+     "so": 22
+    }
+   }
+  ],
+  "tracking": {
+   "fbVeloAvg": 95.8,
+   "fbVeloMax": 98.4,
+   "ivb": 16.4,
+   "spinRate": 2376,
+   "hbAbs": 8.5,
+   "spinEff": 94,
+   "vaa": -4.5,
+   "extension": 6.7,
+   "zonePct": 45.2,
+   "strikePct": 59.7,
+   "fpsPct": 54.6,
+   "whiffPct": 27.4,
+   "cswPct": 30.3,
+   "releaseHeight": 5.7,
+   "spinAxis": 216
+  },
+  "arsenal": [
+   {
+    "type": "4-Seam",
+    "velo": 95.8,
+    "ivb": 16.4,
+    "hb": 8.5,
+    "spin": 2376,
+    "usage": 54,
+    "whiff": 27,
+    "present": 50,
+    "future": 60
+   },
+   {
+    "type": "Slider",
+    "velo": 86.7,
+    "ivb": 1.7,
+    "hb": -4.4,
+    "spin": 2540,
+    "usage": 21,
+    "whiff": 41,
+    "present": 45,
+    "future": 60
+   },
+   {
+    "type": "Curveball",
+    "velo": 80.9,
+    "ivb": -10.1,
+    "hb": -8.6,
+    "spin": 2580,
+    "usage": 14,
+    "whiff": 32,
+    "present": 35,
+    "future": 50
+   },
+   {
+    "type": "Changeup",
+    "velo": 87.6,
+    "ivb": 7.5,
+    "hb": 13.9,
+    "spin": 1730,
+    "usage": 11,
+    "whiff": 29,
+    "present": 35,
+    "future": 50
+   }
+  ],
+  "scoutGrades": {
+   "deception": {
+    "p": 35,
+    "f": 50
+   }
+  },
+  "industryRank": 5,
+  "askMultiplier": 1.1,
+  "medical": {
+   "effort": 3,
+   "veloDelta": 1.5,
+   "injuries": []
+  },
+  "makeup": "Runs his own throwing program.",
+  "report": "Sits 95 and has touched 99, with a slider that already plays. The best prep arm in several years.",
+  "perspectives": {
+   "scout": 55,
+   "crosschecker": 55
+  }
+ },
+ {
+  "id": "demo-santiago-bellacourt",
+  "name": "Santiago Bellacourt",
+  "source": "demo",
+  "draftYear": 2027,
+  "classYear": "SR",
+  "level": "HS_PREP",
+  "kind": "pitcher",
+  "position": "SP",
+  "school": "Coral Shores HS",
+  "state": "FL",
+  "commitment": "Miami (FL)",
+  "bats": "L",
+  "throws": "L",
+  "age": 17.7,
+  "heightIn": 75,
+  "weightLbs": 190,
+  "lines": [
+   {
+    "level": "HS_PREP",
+    "label": "2026",
+    "n": 63,
+    "stats": {
+     "era": 0.91,
+     "fip": 2.17,
+     "whip": 0.87,
+     "kPct": 36.1,
+     "bbPct": 7.7
+    },
+    "state": "FL",
+    "extra": {
+     "so": 88
+    }
+   },
+   {
+    "level": "SHOWCASE",
+    "label": "2026 circuit",
+    "n": 17,
+    "stats": {
+     "era": 2.47,
+     "fip": 3.21,
+     "whip": 1.13,
+     "kPct": 31.9,
+     "bbPct": 9.7
+    },
+    "state": "FL",
+    "extra": {
+     "so": 22
+    }
+   }
+  ],
+  "tracking": {
+   "fbVeloAvg": 93.9,
+   "fbVeloMax": 96.5,
+   "ivb": 16.4,
+   "spinRate": 2359,
+   "hbAbs": 8.9,
+   "spinEff": 92,
+   "vaa": -4.6,
+   "extension": 6.6,
+   "zonePct": 45.6,
+   "strikePct": 60.3,
+   "fpsPct": 55.1,
+   "whiffPct": 25.7,
+   "cswPct": 29.4,
+   "releaseHeight": 6,
+   "spinAxis": 154
+  },
+  "arsenal": [
+   {
+    "type": "4-Seam",
+    "velo": 93.9,
+    "ivb": 16.4,
+    "hb": -8.9,
+    "spin": 2359,
+    "usage": 54,
+    "whiff": 27,
+    "present": 50,
+    "future": 60
+   },
+   {
+    "type": "Curveball",
+    "velo": 78.3,
+    "ivb": -10.4,
+    "hb": 8.5,
+    "spin": 2670,
+    "usage": 27,
+    "whiff": 38,
+    "present": 45,
+    "future": 60
+   },
+   {
+    "type": "Changeup",
+    "velo": 84.8,
+    "ivb": 6.1,
+    "hb": -13.9,
+    "spin": 1790,
+    "usage": 19,
+    "whiff": 33,
+    "present": 40,
+    "future": 55
+   }
+  ],
+  "scoutGrades": {
+   "deception": {
+    "p": 40,
+    "f": 55
+   }
+  },
+  "industryRank": 12,
+  "askMultiplier": 1.2,
+  "medical": {
+   "effort": 2,
+   "injuries": []
+  },
+  "report": "Projectable lefty with a loose arm and a big curveball. Gained three ticks since last summer and there is more in there.",
+  "perspectives": {
+   "scout": 55,
+   "crosschecker": 50
+  }
+ },
+ {
+  "id": "demo-hudson-rookstool",
+  "name": "Hudson Rookstool",
+  "source": "demo",
+  "draftYear": 2027,
+  "classYear": "SR",
+  "level": "HS_PREP",
+  "kind": "pitcher",
+  "position": "SP",
+  "school": "Sierra Mesa HS",
+  "state": "CA",
+  "commitment": "Stanford",
+  "bats": "R",
+  "throws": "R",
+  "age": 18.5,
+  "heightIn": 74,
+  "weightLbs": 200,
+  "lines": [
+   {
+    "level": "HS_PREP",
+    "label": "2026",
+    "n": 56,
+    "stats": {
+     "era": 1.06,
+     "fip": 1.74,
+     "whip": 0.99,
+     "kPct": 42.5,
+     "bbPct": 9.3
+    },
+    "state": "CA",
+    "extra": {
+     "so": 95
+    }
+   },
+   {
+    "level": "SHOWCASE",
+    "label": "2026 circuit",
+    "n": 16,
+    "stats": {
+     "era": 2.84,
+     "fip": 3.05,
+     "whip": 1.29,
+     "kPct": 32.9,
+     "bbPct": 13.3
+    },
+    "state": "CA",
+    "extra": {
+     "so": 23
+    }
+   }
+  ],
+  "tracking": {
+   "fbVeloAvg": 93.9,
+   "fbVeloMax": 96.9,
+   "ivb": 17.7,
+   "spinRate": 2435,
+   "hbAbs": 10.7,
+   "spinEff": 98,
+   "vaa": -4.5,
+   "extension": 6.6,
+   "zonePct": 43.6,
+   "strikePct": 58.9,
+   "fpsPct": 53.8,
+   "whiffPct": 27.1,
+   "cswPct": 30.5,
+   "releaseHeight": 5.9,
+   "spinAxis": 206
+  },
+  "arsenal": [
+   {
+    "type": "4-Seam",
+    "velo": 93.9,
+    "ivb": 17.7,
+    "hb": 10.7,
+    "spin": 2435,
+    "usage": 54,
+    "whiff": 27,
+    "present": 50,
+    "future": 60
+   },
+   {
+    "type": "Sweeper",
+    "velo": 81,
+    "ivb": -0.4,
+    "hb": -14.9,
+    "spin": 2740,
+    "usage": 29,
+    "whiff": 40,
+    "present": 45,
+    "future": 60
+   },
+   {
+    "type": "Splitter",
+    "velo": 86.6,
+    "ivb": 3.4,
+    "hb": 10.2,
+    "spin": 1330,
+    "usage": 17,
+    "whiff": 36,
+    "present": 35,
+    "future": 50
+   }
+  ],
+  "scoutGrades": {
+   "deception": {
+    "p": 35,
+    "f": 50
+   }
+  },
+  "industryRank": 29,
+  "askMultiplier": 1.6,
+  "medical": {
+   "effort": 4,
+   "veloDelta": 3.1,
+   "pitchCounts": [
+    109,
+    112
+   ],
+   "injuries": []
+  },
+  "report": "Outlier ride at the top of the zone. The jump in velocity and two starts over 105 pitches are worth asking about.",
+  "perspectives": {
+   "scout": 45,
+   "crosschecker": 50
+  }
+ },
+ {
+  "id": "demo-callum-whitestaff",
+  "name": "Callum Whitestaff",
+  "source": "demo",
+  "draftYear": 2027,
+  "classYear": "SR",
+  "level": "HS_PREP",
+  "kind": "pitcher",
+  "position": "SP",
+  "school": "Shenandoah Valley HS",
+  "state": "VA",
+  "commitment": "Virginia",
+  "bats": "R",
+  "throws": "R",
+  "age": 18,
+  "heightIn": 78,
+  "weightLbs": 205,
+  "lines": [
+   {
+    "level": "HS_PREP",
+    "label": "2026",
+    "n": 57,
+    "stats": {
+     "era": 2.01,
+     "fip": 2.25,
+     "whip": 1.03,
+     "kPct": 33.4,
+     "bbPct": 6.9
+    },
+    "state": "VA",
+    "extra": {
+     "so": 77
+    }
+   },
+   {
+    "level": "SHOWCASE",
+    "label": "2026 circuit",
+    "n": 15,
+    "stats": {
+     "era": 2.74,
+     "fip": 3.22,
+     "whip": 1.34,
+     "kPct": 28.9,
+     "bbPct": 11.6
+    },
+    "state": "VA",
+    "extra": {
+     "so": 19
+    }
+   }
+  ],
+  "tracking": {
+   "fbVeloAvg": 93.5,
+   "fbVeloMax": 96.3,
+   "ivb": 15.3,
+   "spinRate": 2287,
+   "hbAbs": 7,
+   "spinEff": 88,
+   "vaa": -4,
+   "extension": 6.9,
+   "zonePct": 43.9,
+   "strikePct": 59,
+   "fpsPct": 54.1,
+   "whiffPct": 23.3,
+   "cswPct": 27.7,
+   "releaseHeight": 5.7,
+   "spinAxis": 208
+  },
+  "arsenal": [
+   {
+    "type": "4-Seam",
+    "velo": 93.5,
+    "ivb": 15.3,
+    "hb": 7,
+    "spin": 2287,
+    "usage": 54,
+    "whiff": 25,
+    "present": 45,
+    "future": 55
+   },
+   {
+    "type": "Slider",
+    "velo": 84.3,
+    "ivb": 2,
+    "hb": -5.6,
+    "spin": 2400,
+    "usage": 26,
+    "whiff": 36,
+    "present": 40,
+    "future": 55
+   },
+   {
+    "type": "Changeup",
+    "velo": 84.9,
+    "ivb": 6.9,
+    "hb": 14.7,
+    "spin": 1790,
+    "usage": 20,
+    "whiff": 31,
+    "present": 35,
+    "future": 50
+   }
+  ],
+  "scoutGrades": {
+   "deception": {
+    "p": 30,
+    "f": 45
+   }
+  },
+  "industryRank": 43,
+  "askMultiplier": 1.5,
+  "medical": {
+   "effort": 2,
+   "injuries": []
+  },
+  "report": "Six-foot-six with extension to match. Needs innings and a third pitch.",
+  "perspectives": {
+   "scout": 55,
+   "crosschecker": 50
+  }
+ },
+ {
+  "id": "demo-ezekiel-thornbury",
+  "name": "Ezekiel Thornbury",
+  "source": "demo",
+  "draftYear": 2027,
+  "classYear": "SR",
+  "level": "HS_PREP",
+  "kind": "pitcher",
+  "position": "SP",
+  "school": "Copper Basin HS",
+  "state": "AZ",
+  "commitment": "Arizona",
+  "bats": "R",
+  "throws": "R",
+  "age": 18.7,
+  "heightIn": 73,
+  "weightLbs": 188,
+  "lines": [
+   {
+    "level": "HS_PREP",
+    "label": "2026",
+    "n": 59,
+    "stats": {
+     "era": 1.21,
+     "fip": 2.06,
+     "whip": 1.13,
+     "kPct": 36.8,
+     "bbPct": 10.5
+    },
+    "state": "AZ",
+    "extra": {
+     "so": 90
+    }
+   },
+   {
+    "level": "SHOWCASE",
+    "label": "2026 circuit",
+    "n": 16,
+    "stats": {
+     "era": 3,
+     "fip": 3.17,
+     "whip": 1.38,
+     "kPct": 30.9,
+     "bbPct": 15.1
+    },
+    "state": "AZ",
+    "extra": {
+     "so": 22
+    }
+   }
+  ],
+  "tracking": {
+   "fbVeloAvg": 95.5,
+   "fbVeloMax": 97.7,
+   "ivb": 15.7,
+   "spinRate": 2314,
+   "hbAbs": 8.2,
+   "spinEff": 91,
+   "vaa": -4.9,
+   "extension": 6.3,
+   "zonePct": 42.5,
+   "strikePct": 57.4,
+   "fpsPct": 51.7,
+   "whiffPct": 26.1,
+   "cswPct": 30.3,
+   "releaseHeight": 5.9,
+   "spinAxis": 213
+  },
+  "arsenal": [
+   {
+    "type": "4-Seam",
+    "velo": 95.5,
+    "ivb": 15.7,
+    "hb": 8.2,
+    "spin": 2314,
+    "usage": 58,
+    "whiff": 27,
+    "present": 50,
+    "future": 60
+   },
+   {
+    "type": "Slider",
+    "velo": 85.8,
+    "ivb": 2.5,
+    "hb": -4.9,
+    "spin": 2550,
+    "usage": 42,
+    "whiff": 37,
+    "present": 40,
+    "future": 55
+   }
+  ],
+  "scoutGrades": {
+   "deception": {
+    "p": 25,
+    "f": 40
+   }
+  },
+  "industryRank": 66,
+  "askMultiplier": 1.4,
+  "medical": {
+   "effort": 6,
+   "veloDelta": 3.8,
+   "pitchCounts": [
+    106,
+    110,
+    118
+   ],
+   "injuries": [
+    {
+     "year": 2025,
+     "what": "Shoulder impingement",
+     "severity": 2
+    }
+   ]
+  },
+  "report": "Has hit 98 with a violent finish. Effort and workload point to the bullpen.",
+  "perspectives": {
+   "scout": 40,
+   "crosschecker": 35
+  }
+ },
+ {
+  "id": "demo-desmond-okafor-lyle",
+  "name": "Desmond Okafor-Lyle",
+  "source": "demo",
+  "draftYear": 2027,
+  "classYear": "SR",
+  "level": "SHOWCASE",
+  "kind": "pitcher",
+  "position": "SP",
+  "school": "Northeast Elite travel team",
+  "state": "NY",
+  "commitment": "Duke",
+  "bats": "L",
+  "throws": "L",
+  "age": 17.8,
+  "heightIn": 75,
+  "weightLbs": 185,
+  "lines": [
+   {
+    "level": "SHOWCASE",
+    "label": "2026 circuit",
+    "n": 40,
+    "stats": {
+     "era": 2.31,
+     "fip": 3.15,
+     "whip": 1.15,
+     "kPct": 29.9,
+     "bbPct": 8
+    },
+    "state": "NY",
+    "extra": {
+     "so": 50
+    }
+   }
+  ],
+  "tracking": {
+   "fbVeloAvg": 92.7,
+   "fbVeloMax": 95.1,
+   "ivb": 14.9,
+   "spinRate": 2284,
+   "hbAbs": 7.4,
+   "spinEff": 90,
+   "vaa": -4.7,
+   "extension": 6.5,
+   "zonePct": 47.4,
+   "strikePct": 60.8,
+   "fpsPct": 56.7,
+   "whiffPct": 22.6,
+   "cswPct": 27.1,
+   "releaseHeight": 6,
+   "spinAxis": 152
+  },
+  "arsenal": [
+   {
+    "type": "4-Seam",
+    "velo": 92.7,
+    "ivb": 14.9,
+    "hb": -7.4,
+    "spin": 2284,
+    "usage": 54,
+    "whiff": 22,
+    "present": 40,
+    "future": 50
+   },
+   {
+    "type": "Changeup",
+    "velo": 82.7,
+    "ivb": 6.5,
+    "hb": -13.1,
+    "spin": 1740,
+    "usage": 27,
+    "whiff": 35,
+    "present": 40,
+    "future": 55
+   },
+   {
+    "type": "Curveball",
+    "velo": 78.7,
+    "ivb": -11.4,
+    "hb": 6.8,
+    "spin": 2500,
+    "usage": 19,
+    "whiff": 31,
+    "present": 35,
+    "future": 50
+   }
+  ],
+  "scoutGrades": {
+   "deception": {
+    "p": 45,
+    "f": 60
+   }
+  },
+  "industryRank": 110,
+  "askMultiplier": 2.2,
+  "medical": {
+   "effort": 2,
+   "injuries": []
+  },
+  "report": "Skipped his school season to pitch on the national circuit. A strong student who will take a big number to sign.",
+  "perspectives": {
+   "scout": 50,
+   "crosschecker": 50
+  }
+ },
+ {
+  "id": "demo-sterling-hargreave",
+  "name": "Sterling Hargreave",
+  "source": "demo",
+  "draftYear": 2028,
+  "classYear": "SO",
+  "level": "NCAA_D1",
+  "kind": "pitcher",
+  "position": "SP",
+  "school": "Virginia",
+  "conference": "ACC",
+  "bats": "R",
+  "throws": "R",
+  "age": 20.1,
+  "heightIn": 76,
+  "weightLbs": 212,
+  "lines": [
+   {
+    "level": "NCAA_D1",
+    "label": "2026",
+    "n": 86,
+    "stats": {
+     "era": 2.96,
+     "fip": 4.49,
+     "whip": 1.1,
+     "kPct": 33,
+     "bbPct": 5.8
+    },
+    "conference": "ACC",
+    "school": "Virginia",
+    "extra": {
+     "so": 116
+    }
+   }
+  ],
+  "tracking": {
+   "fbVeloAvg": 95.9,
+   "fbVeloMax": 98.8,
+   "ivb": 16.8,
+   "spinRate": 2350,
+   "hbAbs": 9.6,
+   "spinEff": 93,
+   "vaa": -4.4,
+   "extension": 6.6,
+   "zonePct": 49.2,
+   "strikePct": 62.8,
+   "fpsPct": 59.4,
+   "whiffPct": 28.5,
+   "cswPct": 31.5,
+   "releaseHeight": 5.6,
+   "spinAxis": 213
+  },
+  "arsenal": [
+   {
+    "type": "4-Seam",
+    "velo": 95.9,
+    "ivb": 16.8,
+    "hb": 9.6,
+    "spin": 2350,
+    "usage": 54,
+    "whiff": 27,
+    "present": 55,
+    "future": 60
+   },
+   {
+    "type": "Slider",
+    "velo": 87,
+    "ivb": 2.3,
+    "hb": -6.3,
+    "spin": 2500,
+    "usage": 19,
+    "whiff": 41,
+    "present": 55,
+    "future": 60
+   },
+   {
+    "type": "Changeup",
+    "velo": 86.7,
+    "ivb": 6.2,
+    "hb": 14.2,
+    "spin": 1810,
+    "usage": 15,
+    "whiff": 33,
+    "present": 45,
+    "future": 55
+   },
+   {
+    "type": "Curveball",
+    "velo": 81.7,
+    "ivb": -10.3,
+    "hb": -7.8,
+    "spin": 2620,
+    "usage": 12,
+    "whiff": 31,
+    "present": 45,
+    "future": 50
+   }
+  ],
+  "scoutGrades": {
+   "deception": {
+    "p": 45,
+    "f": 50
+   }
+  },
+  "medical": {
+   "effort": 3,
+   "injuries": []
+  },
+  "report": "Took over Friday nights as a freshman. Early favorite to be the first college arm taken in 2028.",
+  "perspectives": {
+   "scout": 55,
+   "crosschecker": 55
+  }
+ },
+ {
+  "id": "demo-kai-montressor",
+  "name": "Kai Montressor",
+  "source": "demo",
+  "draftYear": 2028,
+  "classYear": "SO",
+  "level": "NCAA_D1",
+  "kind": "hitter",
+  "position": "COF",
+  "school": "Arizona State",
+  "conference": "Big 12",
+  "bats": "L",
+  "throws": "L",
+  "age": 19.9,
+  "heightIn": 75,
+  "weightLbs": 220,
+  "lines": [
+   {
+    "level": "NCAA_D1",
+    "label": "2026",
+    "n": 260,
+    "stats": {
+     "avg": 0.355,
+     "obp": 0.492,
+     "slg": 0.745,
+     "iso": 0.39,
+     "kPct": 9.8,
+     "bbPct": 18.5
+    },
+    "conference": "Big 12",
+    "school": "Arizona State",
+    "extra": {
+     "hr": 22,
+     "sb": 2
+    }
+   }
+  ],
+  "tracking": {
+   "contactPct": 78.2,
+   "zContactPct": 85.4,
+   "whiffPct": 24.3,
+   "chasePct": 23.6,
+   "ev90": 106,
+   "maxEv": 111.2,
+   "batSpeed": 73.6,
+   "barrelPct": 24.6,
+   "pullAirPct": 16.3,
+   "hrFb": 11.5,
+   "sprintSpeed": 26.5,
+   "sixty": 6.97,
+   "homeToFirst": 4.49,
+   "ofVelo": 89.8,
+   "attackAngle": 10.2
+  },
+  "scoutGrades": {
+   "field": {
+    "p": 40,
+    "f": 45
+   }
+  },
+  "medical": {
+   "effort": 3,
+   "injuries": []
+  },
+  "report": "Broke the school freshman home run record. Knows the strike zone as well as anyone his age.",
+  "perspectives": {
+   "scout": 55,
+   "crosschecker": 55
+  }
+ },
+ {
+  "id": "demo-felix-ardenholt",
+  "name": "Felix Ardenholt",
+  "source": "demo",
+  "draftYear": 2028,
+  "classYear": "SO",
+  "level": "NCAA_D1",
+  "kind": "hitter",
+  "position": "SS",
+  "school": "Auburn",
+  "conference": "SEC",
+  "bats": "R",
+  "throws": "R",
+  "age": 20,
+  "heightIn": 72,
+  "weightLbs": 185,
+  "lines": [
+   {
+    "level": "NCAA_D1",
+    "label": "2026",
+    "n": 261,
+    "stats": {
+     "avg": 0.33,
+     "obp": 0.451,
+     "slg": 0.571,
+     "iso": 0.241,
+     "kPct": 12.4,
+     "bbPct": 15.5
+    },
+    "conference": "SEC",
+    "school": "Auburn",
+    "extra": {
+     "hr": 14,
+     "sb": 16
+    }
+   }
+  ],
+  "tracking": {
+   "contactPct": 80.8,
+   "zContactPct": 88.4,
+   "whiffPct": 20.5,
+   "chasePct": 24.1,
+   "ev90": 99.9,
+   "maxEv": 105,
+   "batSpeed": 68.4,
+   "barrelPct": 15.4,
+   "pullAirPct": 8,
+   "hrFb": 3.3,
+   "sprintSpeed": 28.7,
+   "sixty": 6.64,
+   "homeToFirst": 4.21,
+   "infVelo": 86.7,
+   "attackAngle": 6.8
+  },
+  "scoutGrades": {
+   "field": {
+    "p": 55,
+    "f": 60
+   }
+  },
+  "medical": {
+   "effort": 3,
+   "injuries": []
+  },
+  "report": "Up-the-middle defender with a quiet swing. Hit .330 as a freshman in the SEC.",
+  "perspectives": {
+   "scout": 55,
+   "crosschecker": 60
+  }
+ },
+ {
+  "id": "demo-barrett-solomonsen",
+  "name": "Barrett Solomonsen",
+  "source": "demo",
+  "draftYear": 2028,
+  "classYear": "SO",
+  "level": "NCAA_D1",
+  "kind": "pitcher",
+  "position": "RP",
+  "school": "Florida Atlantic",
+  "conference": "American",
+  "bats": "R",
+  "throws": "R",
+  "age": 20.4,
+  "heightIn": 74,
+  "weightLbs": 210,
+  "lines": [
+   {
+    "level": "NCAA_D1",
+    "label": "2026",
+    "n": 34,
+    "stats": {
+     "era": 3.98,
+     "fip": 4.76,
+     "whip": 1.44,
+     "kPct": 26.9,
+     "bbPct": 8.7
+    },
+    "conference": "American",
+    "school": "Florida Atlantic",
+    "extra": {
+     "so": 41
+    }
+   }
+  ],
+  "tracking": {
+   "fbVeloAvg": 95.8,
+   "fbVeloMax": 98.9,
+   "ivb": 16.4,
+   "spinRate": 2369,
+   "hbAbs": 9.1,
+   "spinEff": 93,
+   "vaa": -4.7,
+   "extension": 6.5,
+   "zonePct": 44.7,
+   "strikePct": 59.6,
+   "fpsPct": 54.7,
+   "whiffPct": 31.7,
+   "cswPct": 33.5,
+   "releaseHeight": 6,
+   "spinAxis": 208
+  },
+  "arsenal": [
+   {
+    "type": "4-Seam",
+    "velo": 95.8,
+    "ivb": 16.4,
+    "hb": 9.1,
+    "spin": 2369,
+    "usage": 58,
+    "whiff": 27,
+    "present": 55,
+    "future": 60
+   },
+   {
+    "type": "Slider",
+    "velo": 87.8,
+    "ivb": 1.1,
+    "hb": -5.2,
+    "spin": 2520,
+    "usage": 42,
+    "whiff": 39,
+    "present": 50,
+    "future": 60
+   }
+  ],
+  "scoutGrades": {
+   "deception": {
+    "p": 40,
+    "f": 45
+   }
+  },
+  "medical": {
+   "effort": 4,
+   "injuries": []
+  },
+  "report": "Closer as a freshman. The staff wants to see whether he can start.",
+  "perspectives": {
+   "scout": 45,
+   "crosschecker": 45
+  }
+ },
+ {
+  "id": "demo-ignacio-treviso",
+  "name": "Ignacio Treviso",
+  "source": "demo",
+  "draftYear": 2028,
+  "classYear": "FR",
+  "level": "JUCO",
+  "kind": "hitter",
+  "position": "C",
+  "school": "Central Arizona College",
+  "state": "AZ",
+  "commitment": "Arizona State",
+  "bats": "R",
+  "throws": "R",
+  "age": 18.9,
+  "heightIn": 71,
+  "weightLbs": 195,
+  "lines": [
+   {
+    "level": "JUCO",
+    "label": "2026",
+    "n": 275,
+    "stats": {
+     "avg": 0.362,
+     "obp": 0.475,
+     "slg": 0.605,
+     "iso": 0.243,
+     "kPct": 13.5,
+     "bbPct": 14.9
+    },
+    "state": "AZ",
+    "elite": true,
+    "extra": {
+     "hr": 15,
+     "sb": 0
+    }
+   }
+  ],
+  "tracking": {
+   "contactPct": 72.9,
+   "zContactPct": 82.1,
+   "whiffPct": 28.5,
+   "chasePct": 28.2,
+   "ev90": 100.4,
+   "maxEv": 105.1,
+   "batSpeed": 68.5,
+   "barrelPct": 12.6,
+   "pullAirPct": 6.7,
+   "hrFb": 0.9,
+   "sprintSpeed": 26,
+   "sixty": 7.06,
+   "homeToFirst": 4.59,
+   "popTime": 1.92,
+   "attackAngle": 8.1
+  },
+  "scoutGrades": {
+   "field": {
+    "p": 45,
+    "f": 55
+   },
+   "arm": {
+    "p": 50,
+    "f": 60
+   },
+   "receiving": {
+    "p": 50,
+    "f": 60
+   },
+   "gameCalling": {
+    "p": 40,
+    "f": 50
+   }
+  },
+  "medical": {
+   "effort": 3,
+   "injuries": []
+  },
+  "report": "Pop times under 1.90 and quick feet. Learning to call games.",
+  "perspectives": {
+   "scout": 50,
+   "crosschecker": 50
+  }
+ },
+ {
+  "id": "demo-cassius-wetherington",
+  "name": "Cassius Wetherington",
+  "source": "demo",
+  "draftYear": 2028,
+  "classYear": "JR",
+  "level": "HS_PREP",
+  "kind": "hitter",
+  "position": "SS",
+  "school": "Live Oak Collegiate",
+  "state": "TX",
+  "commitment": "TCU",
+  "bats": "R",
+  "throws": "R",
+  "age": 17,
+  "heightIn": 74,
+  "weightLbs": 178,
+  "lines": [
+   {
+    "level": "HS_PREP",
+    "label": "2026",
+    "n": 121,
+    "stats": {
+     "avg": 0.463,
+     "obp": 0.579,
+     "slg": 0.788,
+     "iso": 0.325,
+     "kPct": 5.9,
+     "bbPct": 18.3
+    },
+    "state": "TX",
+    "extra": {
+     "hr": 9,
+     "sb": 7
+    }
+   },
+   {
+    "level": "SHOWCASE",
+    "label": "2026 circuit",
+    "n": 71,
+    "stats": {
+     "avg": 0.301,
+     "obp": 0.422,
+     "slg": 0.488,
+     "iso": 0.186,
+     "kPct": 15.1,
+     "bbPct": 14.8
+    },
+    "state": "TX",
+    "extra": {
+     "hr": 3,
+     "sb": 4
+    }
+   }
+  ],
+  "tracking": {
+   "contactPct": 75.3,
+   "zContactPct": 82.9,
+   "whiffPct": 26,
+   "chasePct": 29.3,
+   "ev90": 102.1,
+   "maxEv": 107.9,
+   "batSpeed": 70.8,
+   "barrelPct": 16.3,
+   "pullAirPct": 9.2,
+   "hrFb": 4.1,
+   "sprintSpeed": 28.6,
+   "sixty": 6.62,
+   "homeToFirst": 4.23,
+   "infVelo": 88.6,
+   "attackAngle": 10.7
+  },
+  "scoutGrades": {
+   "field": {
+    "p": 40,
+    "f": 55
+   }
+  },
+  "medical": {
+   "effort": 3,
+   "injuries": []
+  },
+  "report": "Played up a year all summer and looked like he belonged. The early name to know in the 2028 prep class.",
+  "perspectives": {
+   "scout": 55,
+   "crosschecker": 60
+  }
+ },
+ {
+  "id": "demo-leopold-vickersham",
+  "name": "Leopold Vickersham",
+  "source": "demo",
+  "draftYear": 2028,
+  "classYear": "JR",
+  "level": "HS_PREP",
+  "kind": "pitcher",
+  "position": "SP",
+  "school": "Blue Heron HS",
+  "state": "GA",
+  "commitment": "Georgia Tech",
+  "bats": "R",
+  "throws": "R",
+  "age": 17.2,
+  "heightIn": 76,
+  "weightLbs": 195,
+  "lines": [
+   {
+    "level": "HS_PREP",
+    "label": "2026",
+    "n": 55,
+    "stats": {
+     "era": 1.34,
+     "fip": 1.56,
+     "whip": 1.04,
+     "kPct": 38.3,
+     "bbPct": 7.9
+    },
+    "state": "GA",
+    "extra": {
+     "so": 85
+    }
+   },
+   {
+    "level": "SHOWCASE",
+    "label": "2026 circuit",
+    "n": 15,
+    "stats": {
+     "era": 2.25,
+     "fip": 3,
+     "whip": 1.21,
+     "kPct": 31.2,
+     "bbPct": 10.8
+    },
+    "state": "GA",
+    "extra": {
+     "so": 20
+    }
+   }
+  ],
+  "tracking": {
+   "fbVeloAvg": 95.1,
+   "fbVeloMax": 97.7,
+   "ivb": 16,
+   "spinRate": 2320,
+   "hbAbs": 8.7,
+   "spinEff": 91,
+   "vaa": -4.5,
+   "extension": 6.7,
+   "zonePct": 44.2,
+   "strikePct": 58.8,
+   "fpsPct": 53.1,
+   "whiffPct": 26.2,
+   "cswPct": 29.2,
+   "releaseHeight": 5.9,
+   "spinAxis": 206
+  },
+  "arsenal": [
+   {
+    "type": "4-Seam",
+    "velo": 95.1,
+    "ivb": 16,
+    "hb": 8.7,
+    "spin": 2320,
+    "usage": 54,
+    "whiff": 27,
+    "present": 50,
+    "future": 60
+   },
+   {
+    "type": "Slider",
+    "velo": 86.1,
+    "ivb": 2.4,
+    "hb": -5,
+    "spin": 2460,
+    "usage": 27,
+    "whiff": 39,
+    "present": 40,
+    "future": 55
+   },
+   {
+    "type": "Changeup",
+    "velo": 87.2,
+    "ivb": 7.4,
+    "hb": 13.9,
+    "spin": 1730,
+    "usage": 19,
+    "whiff": 31,
+    "present": 35,
+    "future": 50
+   }
+  ],
+  "scoutGrades": {
+   "deception": {
+    "p": 35,
+    "f": 50
+   }
+  },
+  "medical": {
+   "effort": 3,
+   "injuries": []
+  },
+  "report": "Already 93 to 95 with an easy finish.",
+  "perspectives": {
+   "scout": 55,
+   "crosschecker": 50
+  }
+ },
+ {
+  "id": "demo-amari-stonecipher",
+  "name": "Amari Stonecipher",
+  "source": "demo",
+  "draftYear": 2028,
+  "classYear": "JR",
+  "level": "HS_PREP",
+  "kind": "hitter",
+  "position": "CF",
+  "school": "Foothill Christian",
+  "state": "CA",
+  "commitment": "USC",
+  "bats": "L",
+  "throws": "L",
+  "age": 16.9,
+  "heightIn": 72,
+  "weightLbs": 170,
+  "lines": [
+   {
+    "level": "HS_PREP",
+    "label": "2026",
+    "n": 111,
+    "stats": {
+     "avg": 0.462,
+     "obp": 0.575,
+     "slg": 0.699,
+     "iso": 0.237,
+     "kPct": 6.6,
+     "bbPct": 17.7
+    },
+    "state": "CA",
+    "extra": {
+     "hr": 6,
+     "sb": 10
+    }
+   },
+   {
+    "level": "SHOWCASE",
+    "label": "2026 circuit",
+    "n": 67,
+    "stats": {
+     "avg": 0.326,
+     "obp": 0.442,
+     "slg": 0.462,
+     "iso": 0.136,
+     "kPct": 14.6,
+     "bbPct": 14.5
+    },
+    "state": "CA",
+    "extra": {
+     "hr": 2,
+     "sb": 6
+    }
+   }
+  ],
+  "tracking": {
+   "contactPct": 76.6,
+   "zContactPct": 84.2,
+   "whiffPct": 25.5,
+   "chasePct": 27.9,
+   "ev90": 97.1,
+   "maxEv": 102.7,
+   "batSpeed": 66.1,
+   "barrelPct": 8.5,
+   "pullAirPct": 3.6,
+   "hrFb": -2.1,
+   "sprintSpeed": 29.7,
+   "sixty": 6.5,
+   "homeToFirst": 4.09,
+   "ofVelo": 87.9,
+   "attackAngle": 7.1
+  },
+  "scoutGrades": {
+   "field": {
+    "p": 45,
+    "f": 60
+   }
+  },
+  "medical": {
+   "effort": 3,
+   "injuries": []
+  },
+  "report": "Leadoff type with plus speed and a flat swing. One of the youngest players in the class.",
+  "perspectives": {
+   "scout": 50,
+   "crosschecker": 50
+  }
+ },
+ {
+  "id": "demo-orion-balthazar",
+  "name": "Orion Balthazar",
+  "source": "demo",
+  "draftYear": 2029,
+  "classYear": "FR",
+  "level": "NCAA_D1",
+  "kind": "pitcher",
+  "position": "SP",
+  "school": "Oklahoma",
+  "conference": "SEC",
+  "bats": "R",
+  "throws": "R",
+  "age": 18.9,
+  "heightIn": 77,
+  "weightLbs": 218,
+  "lines": [
+   {
+    "level": "HS_PREP",
+    "label": "2026",
+    "n": 59,
+    "stats": {
+     "era": 1.31,
+     "fip": 1.74,
+     "whip": 0.96,
+     "kPct": 41.8,
+     "bbPct": 7
+    },
+    "state": "OK",
+    "extra": {
+     "so": 98
+    }
+   }
+  ],
+  "tracking": {
+   "fbVeloAvg": 96.1,
+   "fbVeloMax": 99,
+   "ivb": 16.5,
+   "spinRate": 2368,
+   "hbAbs": 8.6,
+   "spinEff": 93,
+   "vaa": -4.2,
+   "extension": 6.8,
+   "zonePct": 46.4,
+   "strikePct": 60.3,
+   "fpsPct": 55.3,
+   "whiffPct": 26.8,
+   "cswPct": 30.8,
+   "releaseHeight": 6,
+   "spinAxis": 203
+  },
+  "arsenal": [
+   {
+    "type": "4-Seam",
+    "velo": 96.1,
+    "ivb": 16.5,
+    "hb": 8.6,
+    "spin": 2368,
+    "usage": 54,
+    "whiff": 27,
+    "present": 55,
+    "future": 60
+   },
+   {
+    "type": "Slider",
+    "velo": 87.8,
+    "ivb": 2.1,
+    "hb": -5.8,
+    "spin": 2490,
+    "usage": 28,
+    "whiff": 39,
+    "present": 50,
+    "future": 60
+   },
+   {
+    "type": "Changeup",
+    "velo": 88.1,
+    "ivb": 8,
+    "hb": 14.9,
+    "spin": 1710,
+    "usage": 18,
+    "whiff": 31,
+    "present": 45,
+    "future": 50
+   }
+  ],
+  "scoutGrades": {
+   "deception": {
+    "p": 40,
+    "f": 45
+   }
+  },
+  "medical": {
+   "effort": 3,
+   "injuries": []
+  },
+  "report": "Turned down seven figures out of high school. Touched 98 in fall ball.",
+  "perspectives": {
+   "scout": 55,
+   "crosschecker": 60
+  }
+ },
+ {
+  "id": "demo-lucian-farnsby",
+  "name": "Lucian Farnsby",
+  "source": "demo",
+  "draftYear": 2029,
+  "classYear": "FR",
+  "level": "NCAA_D1",
+  "kind": "hitter",
+  "position": "3B",
+  "school": "Ole Miss",
+  "conference": "SEC",
+  "bats": "L",
+  "throws": "R",
+  "age": 19.2,
+  "heightIn": 74,
+  "weightLbs": 210,
+  "lines": [
+   {
+    "level": "HS_PREP",
+    "label": "2026",
+    "n": 110,
+    "stats": {
+     "avg": 0.449,
+     "obp": 0.57,
+     "slg": 0.822,
+     "iso": 0.374,
+     "kPct": 6.7,
+     "bbPct": 18.7
+    },
+    "state": "TN",
+    "extra": {
+     "hr": 9,
+     "sb": 0
+    }
+   }
+  ],
+  "tracking": {
+   "contactPct": 77.2,
+   "zContactPct": 84.7,
+   "whiffPct": 23.8,
+   "chasePct": 24.2,
+   "ev90": 102.8,
+   "maxEv": 108.8,
+   "batSpeed": 71.6,
+   "barrelPct": 20.4,
+   "pullAirPct": 12.1,
+   "hrFb": 7.9,
+   "sprintSpeed": 26.2,
+   "sixty": 7.01,
+   "homeToFirst": 4.53,
+   "infVelo": 87,
+   "attackAngle": 10.4
+  },
+  "scoutGrades": {
+   "field": {
+    "p": 45,
+    "f": 50
+   }
+  },
+  "medical": {
+   "effort": 3,
+   "injuries": []
+  },
+  "report": "Won the third-base job in his first week. Left-handed power with a good eye.",
+  "perspectives": {
+   "scout": 50,
+   "crosschecker": 50
+  }
+ },
+ {
+  "id": "demo-jericho-wainscott",
+  "name": "Jericho Wainscott",
+  "source": "demo",
+  "draftYear": 2029,
+  "classYear": "FR",
+  "level": "NCAA_D1",
+  "kind": "hitter",
+  "position": "2B",
+  "school": "Cal State Fullerton",
+  "conference": "Big West",
+  "bats": "S",
+  "throws": "R",
+  "age": 18.8,
+  "heightIn": 70,
+  "weightLbs": 172,
+  "lines": [
+   {
+    "level": "HS_PREP",
+    "label": "2026",
+    "n": 126,
+    "stats": {
+     "avg": 0.459,
+     "obp": 0.576,
+     "slg": 0.685,
+     "iso": 0.226,
+     "kPct": 3.3,
+     "bbPct": 18.3
+    },
+    "state": "CA",
+    "extra": {
+     "hr": 6,
+     "sb": 8
+    }
+   }
+  ],
+  "tracking": {
+   "contactPct": 80.1,
+   "zContactPct": 88.2,
+   "whiffPct": 20.6,
+   "chasePct": 23.8,
+   "ev90": 96.4,
+   "maxEv": 101.8,
+   "batSpeed": 65.1,
+   "barrelPct": 8.7,
+   "pullAirPct": 3.2,
+   "hrFb": -1.6,
+   "sprintSpeed": 28.9,
+   "sixty": 6.65,
+   "homeToFirst": 4.22,
+   "infVelo": 82.9,
+   "attackAngle": 6.8
+  },
+  "scoutGrades": {
+   "field": {
+    "p": 50,
+    "f": 55
+   }
+  },
+  "medical": {
+   "effort": 3,
+   "injuries": []
+  },
+  "report": "Switch-hitting table-setter who struck out nine times all fall.",
+  "perspectives": {
+   "scout": 50,
+   "crosschecker": 50
+  }
+ },
+ {
+  "id": "demo-zander-kowalchuk",
+  "name": "Zander Kowalchuk",
+  "source": "demo",
+  "draftYear": 2029,
+  "classYear": "SO",
+  "level": "HS_PREP",
+  "kind": "hitter",
+  "position": "1B",
+  "school": "Lakeshore Catholic",
+  "state": "OH",
+  "commitment": "Ohio State",
+  "bats": "L",
+  "throws": "L",
+  "age": 16.2,
+  "heightIn": 76,
+  "weightLbs": 220,
+  "lines": [
+   {
+    "level": "HS_PREP",
+    "label": "2026",
+    "n": 115,
+    "stats": {
+     "avg": 0.455,
+     "obp": 0.58,
+     "slg": 0.833,
+     "iso": 0.378,
+     "kPct": 6.8,
+     "bbPct": 19.5
+    },
+    "state": "OH",
+    "extra": {
+     "hr": 10,
+     "sb": 0
+    }
+   },
+   {
+    "level": "SHOWCASE",
+    "label": "2026 circuit",
+    "n": 77,
+    "stats": {
+     "avg": 0.308,
+     "obp": 0.434,
+     "slg": 0.533,
+     "iso": 0.225,
+     "kPct": 16.9,
+     "bbPct": 15.5
+    },
+    "state": "OH",
+    "extra": {
+     "hr": 4,
+     "sb": 0
+    }
+   }
+  ],
+  "tracking": {
+   "contactPct": 70.2,
+   "zContactPct": 79,
+   "whiffPct": 30.6,
+   "chasePct": 28.6,
+   "ev90": 104.7,
+   "maxEv": 110.1,
+   "batSpeed": 72.6,
+   "barrelPct": 19.8,
+   "pullAirPct": 11.7,
+   "hrFb": 7.3,
+   "sprintSpeed": 24.7,
+   "sixty": 7.22,
+   "homeToFirst": 4.73,
+   "infVelo": 83.5,
+   "attackAngle": 11.1
+  },
+  "scoutGrades": {
+   "field": {
+    "p": 30,
+    "f": 45
+   }
+  },
+  "medical": {
+   "effort": 3,
+   "injuries": []
+  },
+  "report": "Grown-man strength as a sophomore. Hit a ball 107 at a national event.",
+  "perspectives": {
+   "scout": 45,
+   "crosschecker": 45
+  }
+ },
+ {
+  "id": "demo-malakai-dressander",
+  "name": "Malakai Dressander",
+  "source": "demo",
+  "draftYear": 2029,
+  "classYear": "SO",
+  "level": "HS_PREP",
+  "kind": "hitter",
+  "position": "SS",
+  "school": "Silver Sage HS",
+  "state": "NV",
+  "commitment": "Arizona",
+  "bats": "R",
+  "throws": "R",
+  "age": 16,
+  "heightIn": 73,
+  "weightLbs": 165,
+  "lines": [
+   {
+    "level": "HS_PREP",
+    "label": "2026",
+    "n": 125,
+    "stats": {
+     "avg": 0.453,
+     "obp": 0.56,
+     "slg": 0.731,
+     "iso": 0.279,
+     "kPct": 9.6,
+     "bbPct": 16.4
+    },
+    "state": "NV",
+    "extra": {
+     "hr": 8,
+     "sb": 9
+    }
+   },
+   {
+    "level": "SHOWCASE",
+    "label": "2026 circuit",
+    "n": 71,
+    "stats": {
+     "avg": 0.297,
+     "obp": 0.41,
+     "slg": 0.443,
+     "iso": 0.146,
+     "kPct": 16.2,
+     "bbPct": 13.5
+    },
+    "state": "NV",
+    "extra": {
+     "hr": 2,
+     "sb": 5
+    }
+   }
+  ],
+  "tracking": {
+   "contactPct": 74.9,
+   "zContactPct": 82.5,
+   "whiffPct": 27.3,
+   "chasePct": 29.8,
+   "ev90": 101.6,
+   "maxEv": 105.9,
+   "batSpeed": 69.9,
+   "barrelPct": 13,
+   "pullAirPct": 6.6,
+   "hrFb": 1.8,
+   "sprintSpeed": 29,
+   "sixty": 6.55,
+   "homeToFirst": 4.14,
+   "infVelo": 87.9,
+   "attackAngle": 8.6
+  },
+  "scoutGrades": {
+   "field": {
+    "p": 45,
+    "f": 60
+   }
+  },
+  "medical": {
+   "effort": 3,
+   "injuries": []
+  },
+  "report": "Long, loose and still growing. Actions at shortstop are advanced for 16.",
+  "perspectives": {
+   "scout": 55,
+   "crosschecker": 55
+  }
+ },
+ {
+  "id": "demo-phineas-coltrane-webb",
+  "name": "Phineas Coltrane-Webb",
+  "source": "demo",
+  "draftYear": 2029,
+  "classYear": "SO",
+  "level": "SHOWCASE",
+  "kind": "pitcher",
+  "position": "SP",
+  "school": "Carolina Prospects travel team",
+  "state": "SC",
+  "commitment": "South Carolina",
+  "bats": "L",
+  "throws": "L",
+  "age": 16.4,
+  "heightIn": 75,
+  "weightLbs": 180,
+  "lines": [
+   {
+    "level": "SHOWCASE",
+    "label": "2026 circuit",
+    "n": 42,
+    "stats": {
+     "era": 1.8,
+     "fip": 2.84,
+     "whip": 1.15,
+     "kPct": 31.5,
+     "bbPct": 8.4
+    },
+    "state": "SC",
+    "extra": {
+     "so": 55
+    }
+   }
+  ],
+  "tracking": {
+   "fbVeloAvg": 93.5,
+   "fbVeloMax": 96.5,
+   "ivb": 15.7,
+   "spinRate": 2329,
+   "hbAbs": 8,
+   "spinEff": 91,
+   "vaa": -4.7,
+   "extension": 6.5,
+   "zonePct": 45.8,
+   "strikePct": 60.3,
+   "fpsPct": 55.5,
+   "whiffPct": 24.1,
+   "cswPct": 28.3,
+   "releaseHeight": 5.8,
+   "spinAxis": 145
+  },
+  "arsenal": [
+   {
+    "type": "4-Seam",
+    "velo": 93.5,
+    "ivb": 15.7,
+    "hb": -8,
+    "spin": 2329,
+    "usage": 54,
+    "whiff": 25,
+    "present": 45,
+    "future": 55
+   },
+   {
+    "type": "Curveball",
+    "velo": 78.8,
+    "ivb": -10.6,
+    "hb": 8.2,
+    "spin": 2620,
+    "usage": 26,
+    "whiff": 36,
+    "present": 40,
+    "future": 55
+   },
+   {
+    "type": "Changeup",
+    "velo": 84.1,
+    "ivb": 8.1,
+    "hb": -14.9,
+    "spin": 1770,
+    "usage": 20,
+    "whiff": 32,
+    "present": 35,
+    "future": 50
+   }
+  ],
+  "scoutGrades": {
+   "deception": {
+    "p": 40,
+    "f": 55
+   }
+  },
+  "medical": {
+   "effort": 2,
+   "injuries": []
+  },
+  "report": "Lefty already up to 92 with a repeatable delivery.",
+  "perspectives": {
+   "scout": 50,
+   "crosschecker": 50
+  }
+ }
+]

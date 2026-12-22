@@ -1,0 +1,361 @@
+{
+  "_about": "Single source of truth for translation and grading constants. Read by src/models/*.ts and data_pipeline/config.py so the app and the pipeline can never drift apart.",
+  "gapScaleSD": 5,
+  "agePointsPerYear": 3,
+  "ageCapPoints": 8,
+  "performanceWeight": 0.25,
+  "tiers": {
+    "P4": {
+      "tier": 1,
+      "label": "Power 4 / elite D1",
+      "multiplier": 1.0,
+      "spread": 1.0,
+      "statWeight": 0.6,
+      "n0Pa": 60,
+      "n0Ip": 15
+    },
+    "CAPE": {
+      "tier": 1,
+      "label": "Cape Cod (wood bat)",
+      "multiplier": 1.03,
+      "spread": 1.0,
+      "statWeight": 0.6,
+      "n0Pa": 60,
+      "n0Ip": 15
+    },
+    "MID": {
+      "tier": 2,
+      "label": "Mid-major D1",
+      "multiplier": 0.9,
+      "spread": 0.92,
+      "statWeight": 0.55,
+      "n0Pa": 60,
+      "n0Ip": 15
+    },
+    "JUCO_ELITE": {
+      "tier": 2,
+      "label": "Elite JUCO",
+      "multiplier": 0.87,
+      "spread": 0.88,
+      "statWeight": 0.5,
+      "n0Pa": 60,
+      "n0Ip": 15
+    },
+    "JUCO": {
+      "tier": 2,
+      "label": "Standard JUCO",
+      "multiplier": 0.79,
+      "spread": 0.8,
+      "statWeight": 0.4,
+      "n0Pa": 60,
+      "n0Ip": 15
+    },
+    "D2": {
+      "tier": 2,
+      "label": "NCAA D2",
+      "multiplier": 0.8,
+      "spread": 0.8,
+      "statWeight": 0.4,
+      "n0Pa": 60,
+      "n0Ip": 15
+    },
+    "D3": {
+      "tier": 2,
+      "label": "NCAA D3",
+      "multiplier": 0.7,
+      "spread": 0.7,
+      "statWeight": 0.3,
+      "n0Pa": 60,
+      "n0Ip": 15
+    },
+    "SHOWCASE": {
+      "tier": 3,
+      "label": "Showcase / national prep",
+      "multiplier": 0.84,
+      "spread": 0.8,
+      "statWeight": 0.35,
+      "n0Pa": 30,
+      "n0Ip": 8
+    },
+    "HS": {
+      "tier": 4,
+      "label": "High school varsity",
+      "multiplier": 0.62,
+      "spread": 0.6,
+      "statWeight": 0.15,
+      "n0Pa": 60,
+      "n0Ip": 20
+    }
+  },
+  "conferences": {
+    "SEC": {
+      "tier": "P4",
+      "adj": 0.03
+    },
+    "ACC": {
+      "tier": "P4",
+      "adj": 0.01
+    },
+    "Big 12": {
+      "tier": "P4",
+      "adj": 0.0
+    },
+    "Big Ten": {
+      "tier": "P4",
+      "adj": -0.02
+    },
+    "Sun Belt": {
+      "tier": "MID",
+      "adj": 0.03
+    },
+    "American": {
+      "tier": "MID",
+      "adj": 0.02
+    },
+    "Big West": {
+      "tier": "MID",
+      "adj": 0.02
+    },
+    "CUSA": {
+      "tier": "MID",
+      "adj": 0.01
+    },
+    "WCC": {
+      "tier": "MID",
+      "adj": 0.0
+    },
+    "Pac-12": {
+      "tier": "MID",
+      "adj": 0.03
+    },
+    "MVC": {
+      "tier": "MID",
+      "adj": 0.0
+    },
+    "ASUN": {
+      "tier": "MID",
+      "adj": 0.0
+    },
+    "Southland": {
+      "tier": "MID",
+      "adj": 0.0
+    },
+    "SoCon": {
+      "tier": "MID",
+      "adj": 0.0
+    },
+    "CAA": {
+      "tier": "MID",
+      "adj": 0.0
+    },
+    "Big East": {
+      "tier": "MID",
+      "adj": 0.0
+    },
+    "Mountain West": {
+      "tier": "MID",
+      "adj": 0.0
+    },
+    "Atlantic 10": {
+      "tier": "MID",
+      "adj": -0.01
+    },
+    "SWAC": {
+      "tier": "MID",
+      "adj": -0.07
+    },
+    "NEC": {
+      "tier": "MID",
+      "adj": -0.05
+    },
+    "MAAC": {
+      "tier": "MID",
+      "adj": -0.04
+    },
+    "Ivy League": {
+      "tier": "MID",
+      "adj": -0.03
+    },
+    "Patriot": {
+      "tier": "MID",
+      "adj": -0.04
+    }
+  },
+  "stateAdjustments": {
+    "CA": 0.05,
+    "TX": 0.05,
+    "FL": 0.05,
+    "GA": 0.05,
+    "AZ": 0.03,
+    "NC": 0.03,
+    "TN": 0.02,
+    "LA": 0.02,
+    "AL": 0.02,
+    "MS": 0.02,
+    "SC": 0.02,
+    "NV": 0.02,
+    "VA": 0.01,
+    "OK": 0.01,
+    "PR": 0.02,
+    "NY": -0.03,
+    "MA": -0.03,
+    "MI": -0.03,
+    "MN": -0.05,
+    "WI": -0.04,
+    "ND": -0.06,
+    "SD": -0.06,
+    "ME": -0.06,
+    "VT": -0.06,
+    "NH": -0.05,
+    "CT": -0.03,
+    "PA": -0.02,
+    "OH": -0.02,
+    "IA": -0.03,
+    "NE": -0.03,
+    "MT": -0.06,
+    "AK": -0.06,
+    "ID": -0.03,
+    "WY": -0.06
+  },
+  "referenceAges": {
+    "HS": {
+      "FR": 15.3,
+      "SO": 16.3,
+      "JR": 17.3,
+      "SR": 18.3
+    },
+    "JUCO": {
+      "FR": 19.2,
+      "SO": 20.2,
+      "JR": 21.2,
+      "SR": 22.2
+    },
+    "COLLEGE": {
+      "FR": 19.2,
+      "SO": 20.2,
+      "JR": 21.2,
+      "SR": 22.2
+    }
+  },
+  "stats": {
+    "hitter": {
+      "avg": {
+        "sign": 1,
+        "weight": 0.15,
+        "anchor": "contact",
+        "min": 0.12,
+        "max": 0.45
+      },
+      "obp": {
+        "sign": 1,
+        "weight": 0.2,
+        "anchor": "discipline",
+        "min": 0.18,
+        "max": 0.58
+      },
+      "slg": {
+        "sign": 1,
+        "weight": 0.2,
+        "anchor": "power",
+        "min": 0.15,
+        "max": 0.95
+      },
+      "iso": {
+        "sign": 1,
+        "weight": 0.15,
+        "anchor": "power",
+        "min": 0.02,
+        "max": 0.5
+      },
+      "kPct": {
+        "sign": -1,
+        "weight": 0.18,
+        "anchor": "contact",
+        "min": 3,
+        "max": 45
+      },
+      "bbPct": {
+        "sign": 1,
+        "weight": 0.12,
+        "anchor": "discipline",
+        "min": 1,
+        "max": 28
+      }
+    },
+    "pitcher": {
+      "era": {
+        "sign": -1,
+        "weight": 0.1,
+        "anchor": "stuff",
+        "min": 0.8,
+        "max": 12
+      },
+      "fip": {
+        "sign": -1,
+        "weight": 0.25,
+        "anchor": "stuff",
+        "min": 1.0,
+        "max": 11
+      },
+      "whip": {
+        "sign": -1,
+        "weight": 0.1,
+        "anchor": "command",
+        "min": 0.6,
+        "max": 2.6
+      },
+      "kPct": {
+        "sign": 1,
+        "weight": 0.3,
+        "anchor": "stuff",
+        "min": 5,
+        "max": 48
+      },
+      "bbPct": {
+        "sign": -1,
+        "weight": 0.25,
+        "anchor": "command",
+        "min": 1.5,
+        "max": 25
+      }
+    }
+  },
+  "anchors": {
+    "hitter": {
+      "contact": {
+        "contactPct": 0.4,
+        "zContactPct": 0.3,
+        "whiffPct": 0.3
+      },
+      "discipline": {
+        "chasePct": 0.6,
+        "contactPct": 0.4
+      },
+      "power": {
+        "ev90": 0.45,
+        "maxEv": 0.2,
+        "batSpeed": 0.2,
+        "barrelPct": 0.15
+      }
+    },
+    "pitcher": {
+      "stuff": {
+        "fbVeloAvg": 0.4,
+        "fbVeloMax": 0.1,
+        "ivb": 0.2,
+        "spinRate": 0.1,
+        "extension": 0.1,
+        "whiffPct": 0.1
+      },
+      "command": {
+        "zonePct": 0.4,
+        "strikePct": 0.35,
+        "fpsPct": 0.25
+      }
+    }
+  },
+  "schoolTierOverrides": {
+    "Oregon St.": "P4",
+    "Oregon State": "P4"
+  }
+}

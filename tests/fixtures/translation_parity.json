@@ -1,0 +1,619 @@
+[
+ {
+  "prospect": {
+   "id": "demo-cade-merrowin",
+   "kind": "hitter",
+   "lines": [
+    {
+     "level": "NCAA_D1",
+     "label": "2026",
+     "n": 256,
+     "stats": {
+      "avg": 0.365,
+      "obp": 0.495,
+      "slg": 0.719,
+      "iso": 0.354,
+      "kPct": 10.2,
+      "bbPct": 17.5
+     },
+     "conference": "SEC",
+     "school": "Vanderbilt",
+     "extra": {
+      "hr": 20,
+      "sb": 15
+     }
+    },
+    {
+     "level": "CAPE_COD",
+     "label": "Summer 2026",
+     "n": 125,
+     "stats": {
+      "avg": 0.288,
+      "obp": 0.407,
+      "slg": 0.452,
+      "iso": 0.164,
+      "kPct": 14.1,
+      "bbPct": 14.1
+     },
+     "extra": {
+      "hr": 5,
+      "sb": 8
+     }
+    }
+   ],
+   "tracking": {
+    "contactPct": 83.2,
+    "zContactPct": 90.5,
+    "whiffPct": 18.7,
+    "chasePct": 22.8,
+    "ev90": 103.3,
+    "maxEv": 108.5,
+    "batSpeed": 71.4,
+    "barrelPct": 24.2,
+    "pullAirPct": 16.5,
+    "hrFb": 10.5,
+    "sprintSpeed": 28.6,
+    "sixty": 6.63,
+    "homeToFirst": 4.24,
+    "infVelo": 88.8,
+    "attackAngle": 12.9
+   }
+  },
+  "rawScore": 62.822616645689955,
+  "d1eScore": 61.229744666992055
+ },
+ {
+  "prospect": {
+   "id": "demo-nico-valdespino",
+   "kind": "hitter",
+   "lines": [
+    {
+     "level": "NCAA_D1",
+     "label": "2026",
+     "n": 275,
+     "stats": {
+      "avg": 0.368,
+      "obp": 0.509,
+      "slg": 0.609,
+      "iso": 0.24,
+      "kPct": 6.5,
+      "bbPct": 19.4
+     },
+     "conference": "ACC",
+     "school": "Miami (FL)",
+     "extra": {
+      "hr": 15,
+      "sb": 18
+     }
+    }
+   ],
+   "tracking": {
+    "contactPct": 85.6,
+    "zContactPct": 93,
+    "whiffPct": 15.7,
+    "chasePct": 18.3,
+    "ev90": 98.4,
+    "maxEv": 103.1,
+    "batSpeed": 66.9,
+    "barrelPct": 14.8,
+    "pullAirPct": 8.6,
+    "hrFb": 2.4,
+    "sprintSpeed": 28.7,
+    "sixty": 6.59,
+    "homeToFirst": 4.22,
+    "infVelo": 81.6,
+    "attackAngle": 7.6
+   }
+  },
+  "rawScore": 66.55500683668258,
+  "d1eScore": 60.512793742717015
+ },
+ {
+  "prospect": {
+   "id": "demo-emerson-tacke",
+   "kind": "hitter",
+   "lines": [
+    {
+     "level": "NCAA_D1",
+     "label": "2026",
+     "n": 265,
+     "stats": {
+      "avg": 0.314,
+      "obp": 0.426,
+      "slg": 0.532,
+      "iso": 0.218,
+      "kPct": 17.4,
+      "bbPct": 13.8
+     },
+     "conference": "SEC",
+     "school": "Kentucky",
+     "extra": {
+      "hr": 13,
+      "sb": 0
+     }
+    }
+   ],
+   "tracking": {
+    "contactPct": 76.7,
+    "zContactPct": 85.5,
+    "whiffPct": 23.5,
+    "chasePct": 21.6,
+    "ev90": 99.9,
+    "maxEv": 104.9,
+    "batSpeed": 68.6,
+    "barrelPct": 15.6,
+    "pullAirPct": 9,
+    "hrFb": 3.4,
+    "sprintSpeed": 25.5,
+    "sixty": 7.14,
+    "homeToFirst": 4.64,
+    "popTime": 1.96,
+    "attackAngle": 7.9
+   }
+  },
+  "rawScore": 54.84466017355329,
+  "d1eScore": 52.66235288397522
+ },
+ {
+  "prospect": {
+   "id": "demo-maddox-fairweather",
+   "kind": "pitcher",
+   "lines": [
+    {
+     "level": "NCAA_D1",
+     "label": "2026",
+     "n": 83,
+     "stats": {
+      "era": 3.25,
+      "fip": 4.56,
+      "whip": 1.25,
+      "kPct": 33.4,
+      "bbPct": 9.3
+     },
+     "conference": "SEC",
+     "school": "Texas",
+     "extra": {
+      "so": 118
+     }
+    }
+   ],
+   "tracking": {
+    "fbVeloAvg": 96.8,
+    "fbVeloMax": 99.6,
+    "ivb": 19.5,
+    "spinRate": 2516,
+    "hbAbs": 12.7,
+    "spinEff": 99,
+    "vaa": -4.3,
+    "extension": 6.9,
+    "zonePct": 46.2,
+    "strikePct": 60.4,
+    "fpsPct": 55.8,
+    "whiffPct": 35.6,
+    "cswPct": 35.2,
+    "releaseHeight": 5.7,
+    "spinAxis": 212
+   }
+  },
+  "rawScore": 59.388853433544966,
+  "d1eScore": 60.39170423469593
+ },
+ {
+  "prospect": {
+   "id": "demo-anders-whitlowe",
+   "kind": "pitcher",
+   "lines": [
+    {
+     "level": "NCAA_D1",
+     "label": "2026",
+     "n": 32,
+     "stats": {
+      "era": 3.95,
+      "fip": 4.52,
+      "whip": 1.25,
+      "kPct": 25,
+      "bbPct": 8.8
+     },
+     "conference": "Sun Belt",
+     "school": "South Alabama",
+     "extra": {
+      "so": 34
+     }
+    }
+   ],
+   "tracking": {
+    "fbVeloAvg": 93.9,
+    "fbVeloMax": 96.3,
+    "ivb": 17.8,
+    "spinRate": 2445,
+    "hbAbs": 10.7,
+    "spinEff": 97,
+    "vaa": -4.2,
+    "extension": 6.8,
+    "zonePct": 48.5,
+    "strikePct": 62.5,
+    "fpsPct": 59.1,
+    "whiffPct": 31.3,
+    "cswPct": 33.5,
+    "releaseHeight": 5.7,
+    "spinAxis": 156
+   }
+  },
+  "rawScore": 55.22613587054046,
+  "d1eScore": 54.75921509178054
+ },
+ {
+  "prospect": {
+   "id": "demo-gideon-marchetti",
+   "kind": "hitter",
+   "lines": [
+    {
+     "level": "NCAA_D3",
+     "label": "2026",
+     "n": 287,
+     "stats": {
+      "avg": 0.385,
+      "obp": 0.501,
+      "slg": 0.694,
+      "iso": 0.309,
+      "kPct": 6.9,
+      "bbPct": 15.9
+     },
+     "state": "TX",
+     "extra": {
+      "hr": 20,
+      "sb": 0
+     }
+    }
+   ],
+   "tracking": {
+    "contactPct": 73.3,
+    "zContactPct": 82.2,
+    "whiffPct": 27.1,
+    "chasePct": 23,
+    "ev90": 106.1,
+    "maxEv": 110.7,
+    "batSpeed": 73.8,
+    "barrelPct": 25.5,
+    "pullAirPct": 17.4,
+    "hrFb": 12,
+    "sprintSpeed": 24.7,
+    "sixty": 7.26,
+    "homeToFirst": 4.73,
+    "infVelo": 83.2,
+    "attackAngle": 10
+   }
+  },
+  "rawScore": 68.24073144687789,
+  "d1eScore": 49.87793599368634
+ },
+ {
+  "prospect": {
+   "id": "demo-rowan-castlebury",
+   "kind": "hitter",
+   "lines": [
+    {
+     "level": "HS_PREP",
+     "label": "2026",
+     "n": 113,
+     "stats": {
+      "avg": 0.418,
+      "obp": 0.524,
+      "slg": 0.694,
+      "iso": 0.277,
+      "kPct": 8.9,
+      "bbPct": 15.1
+     },
+     "state": "MN",
+     "extra": {
+      "hr": 7,
+      "sb": 7
+     }
+    },
+    {
+     "level": "SHOWCASE",
+     "label": "2026 circuit",
+     "n": 76,
+     "stats": {
+      "avg": 0.303,
+      "obp": 0.416,
+      "slg": 0.479,
+      "iso": 0.176,
+      "kPct": 18.7,
+      "bbPct": 13.6
+     },
+     "state": "MN",
+     "extra": {
+      "hr": 3,
+      "sb": 5
+     }
+    }
+   ],
+   "tracking": {
+    "contactPct": 72.6,
+    "zContactPct": 81.4,
+    "whiffPct": 28.9,
+    "chasePct": 30.5,
+    "ev90": 99.7,
+    "maxEv": 105.7,
+    "batSpeed": 68.8,
+    "barrelPct": 12.9,
+    "pullAirPct": 6.9,
+    "hrFb": 1.6,
+    "sprintSpeed": 28.7,
+    "sixty": 6.64,
+    "homeToFirst": 4.19,
+    "infVelo": 87.4,
+    "attackAngle": 6.3
+   }
+  },
+  "rawScore": 60.47169209092463,
+  "d1eScore": 41.51643702588679
+ },
+ {
+  "prospect": {
+   "id": "demo-callum-whitestaff",
+   "kind": "pitcher",
+   "lines": [
+    {
+     "level": "HS_PREP",
+     "label": "2026",
+     "n": 57,
+     "stats": {
+      "era": 2.01,
+      "fip": 2.25,
+      "whip": 1.03,
+      "kPct": 33.4,
+      "bbPct": 6.9
+     },
+     "state": "VA",
+     "extra": {
+      "so": 77
+     }
+    },
+    {
+     "level": "SHOWCASE",
+     "label": "2026 circuit",
+     "n": 15,
+     "stats": {
+      "era": 2.74,
+      "fip": 3.22,
+      "whip": 1.34,
+      "kPct": 28.9,
+      "bbPct": 11.6
+     },
+     "state": "VA",
+     "extra": {
+      "so": 19
+     }
+    }
+   ],
+   "tracking": {
+    "fbVeloAvg": 93.5,
+    "fbVeloMax": 96.3,
+    "ivb": 15.3,
+    "spinRate": 2287,
+    "hbAbs": 7,
+    "spinEff": 88,
+    "vaa": -4,
+    "extension": 6.9,
+    "zonePct": 43.9,
+    "strikePct": 59,
+    "fpsPct": 54.1,
+    "whiffPct": 23.3,
+    "cswPct": 27.7,
+    "releaseHeight": 5.7,
+    "spinAxis": 208
+   }
+  },
+  "rawScore": 65.6193495481222,
+  "d1eScore": 48.165799565695124
+ },
+ {
+  "prospect": {
+   "id": "demo-barrett-solomonsen",
+   "kind": "pitcher",
+   "lines": [
+    {
+     "level": "NCAA_D1",
+     "label": "2026",
+     "n": 34,
+     "stats": {
+      "era": 3.98,
+      "fip": 4.76,
+      "whip": 1.44,
+      "kPct": 26.9,
+      "bbPct": 8.7
+     },
+     "conference": "American",
+     "school": "Florida Atlantic",
+     "extra": {
+      "so": 41
+     }
+    }
+   ],
+   "tracking": {
+    "fbVeloAvg": 95.8,
+    "fbVeloMax": 98.9,
+    "ivb": 16.4,
+    "spinRate": 2369,
+    "hbAbs": 9.1,
+    "spinEff": 93,
+    "vaa": -4.7,
+    "extension": 6.5,
+    "zonePct": 44.7,
+    "strikePct": 59.6,
+    "fpsPct": 54.7,
+    "whiffPct": 31.7,
+    "cswPct": 33.5,
+    "releaseHeight": 6,
+    "spinAxis": 208
+   }
+  },
+  "rawScore": 54.9684804482509,
+  "d1eScore": 53.68412607048882
+ },
+ {
+  "prospect": {
+   "id": "demo-lucian-farnsby",
+   "kind": "hitter",
+   "lines": [
+    {
+     "level": "HS_PREP",
+     "label": "2026",
+     "n": 110,
+     "stats": {
+      "avg": 0.449,
+      "obp": 0.57,
+      "slg": 0.822,
+      "iso": 0.374,
+      "kPct": 6.7,
+      "bbPct": 18.7
+     },
+     "state": "TN",
+     "extra": {
+      "hr": 9,
+      "sb": 0
+     }
+    }
+   ],
+   "tracking": {
+    "contactPct": 77.2,
+    "zContactPct": 84.7,
+    "whiffPct": 23.8,
+    "chasePct": 24.2,
+    "ev90": 102.8,
+    "maxEv": 108.8,
+    "batSpeed": 71.6,
+    "barrelPct": 20.4,
+    "pullAirPct": 12.1,
+    "hrFb": 7.9,
+    "sprintSpeed": 26.2,
+    "sixty": 7.01,
+    "homeToFirst": 4.53,
+    "infVelo": 87,
+    "attackAngle": 10.4
+   }
+  },
+  "rawScore": 77.17471626927893,
+  "d1eScore": 49.35356796759613
+ },
+ {
+  "prospect": {
+   "id": "ncaa-9681127",
+   "kind": "hitter",
+   "lines": [
+    {
+     "level": "NCAA_D1",
+     "label": "2026",
+     "conference": "Big 12",
+     "school": "Arizona St.",
+     "n": 291,
+     "stats": {
+      "avg": 0.4,
+      "obp": 0.5086,
+      "slg": 0.8596,
+      "iso": 0.4596,
+      "kPct": 9.2784,
+      "bbPct": 15.1203
+     },
+     "extra": {
+      "hr": 28,
+      "sb": 11
+     }
+    }
+   ],
+   "tracking": {}
+  },
+  "rawScore": 73.6391620804628,
+  "d1eScore": 69.59827967354607
+ },
+ {
+  "prospect": {
+   "id": "ncaa-11227627",
+   "kind": "pitcher",
+   "lines": [
+    {
+     "level": "NCAA_D1",
+     "label": "2026",
+     "conference": "SEC",
+     "school": "Texas",
+     "n": 52.3,
+     "stats": {
+      "era": 1.7197,
+      "fip": 3.0886,
+      "whip": 0.7261,
+      "kPct": 38.8889,
+      "bbPct": 6.5657
+     },
+     "extra": {
+      "so": 77,
+      "g": 23
+     }
+    }
+   ],
+   "tracking": {}
+  },
+  "rawScore": 70.69025185531355,
+  "d1eScore": 67.57875441356461
+ },
+ {
+  "prospect": {
+   "id": "ncaa-9699227",
+   "kind": "hitter",
+   "lines": [
+    {
+     "level": "NCAA_D1",
+     "label": "2026",
+     "conference": "ACC",
+     "school": "Florida St.",
+     "n": 122,
+     "stats": {
+      "avg": 0.3625,
+      "obp": 0.582,
+      "slg": 0.9125,
+      "iso": 0.55,
+      "kPct": 24.5902,
+      "bbPct": 28.6885
+     },
+     "extra": {
+      "hr": 13,
+      "sb": 3
+     }
+    }
+   ],
+   "tracking": {}
+  },
+  "rawScore": 74.6215056485018,
+  "d1eScore": 67.00452576438033
+ },
+ {
+  "prospect": {
+   "id": "ncaa-9689123",
+   "kind": "pitcher",
+   "lines": [
+    {
+     "level": "NCAA_D1",
+     "label": "2026",
+     "conference": "DI Independent",
+     "school": "Oregon St.",
+     "n": 63,
+     "stats": {
+      "era": 2,
+      "fip": 3.1431,
+      "whip": 0.9524,
+      "kPct": 41.7671,
+      "bbPct": 7.2289
+     },
+     "extra": {
+      "so": 104,
+      "g": 11
+     }
+    }
+   ],
+   "tracking": {}
+  },
+  "rawScore": 70.43109162300985,
+  "d1eScore": 66.5020355416618
+ }
+]

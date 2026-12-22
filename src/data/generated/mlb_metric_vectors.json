@@ -1,0 +1,8394 @@
+[
+ {
+  "id": 500743,
+  "name": "Miguel Rojas",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 101.5,
+   "maxEv": 108.2,
+   "barrelPct": 6.98,
+   "contactPct": 82.28,
+   "chasePct": 35.05
+  }
+ },
+ {
+  "id": 502671,
+  "name": "Paul Goldschmidt",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 101.08,
+   "maxEv": 106.2,
+   "barrelPct": 5.88,
+   "contactPct": 72.45,
+   "chasePct": 33.33
+  }
+ },
+ {
+  "id": 514888,
+  "name": "Jose Altuve",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 100.78,
+   "maxEv": 105.8,
+   "barrelPct": 4.84,
+   "contactPct": 78.89,
+   "chasePct": 33.14
+  }
+ },
+ {
+  "id": 518692,
+  "name": "Freddie Freeman",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 102.65,
+   "maxEv": 109.2,
+   "barrelPct": 4.26,
+   "contactPct": 77.87,
+   "chasePct": 35.11
+  }
+ },
+ {
+  "id": 521692,
+  "name": "Salvador Perez",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 105.14,
+   "maxEv": 111.3,
+   "barrelPct": 8.41,
+   "contactPct": 73.39,
+   "chasePct": 46.57
+  }
+ },
+ {
+  "id": 543760,
+  "name": "Marcus Semien",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 99.92,
+   "maxEv": 107.1,
+   "barrelPct": 3.85,
+   "contactPct": 78.65,
+   "chasePct": 25.71
+  }
+ },
+ {
+  "id": 543807,
+  "name": "George Springer",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 103.36,
+   "maxEv": 111.3,
+   "barrelPct": 3.06,
+   "contactPct": 81.3,
+   "chasePct": 22.91
+  }
+ },
+ {
+  "id": 543877,
+  "name": "Christian Vázquez",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 99.98,
+   "maxEv": 107.4,
+   "barrelPct": 0.0,
+   "contactPct": 77.91,
+   "chasePct": 35.96
+  }
+ },
+ {
+  "id": 545121,
+  "name": "Ildemaro Vargas",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 102.6,
+   "maxEv": 108.2,
+   "barrelPct": 0.99,
+   "contactPct": 90.16,
+   "chasePct": 36.27
+  }
+ },
+ {
+  "id": 545341,
+  "name": "Randal Grichuk",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 108.6,
+   "maxEv": 113.0,
+   "barrelPct": 14.63,
+   "contactPct": 79.12,
+   "chasePct": 35.23
+  }
+ },
+ {
+  "id": 545361,
+  "name": "Mike Trout",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 108.68,
+   "maxEv": 114.6,
+   "barrelPct": 15.53,
+   "contactPct": 79.53,
+   "chasePct": 19.87
+  }
+ },
+ {
+  "id": 547180,
+  "name": "Bryce Harper",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 103.6,
+   "maxEv": 110.3,
+   "barrelPct": 5.66,
+   "contactPct": 73.07,
+   "chasePct": 30.36
+  }
+ },
+ {
+  "id": 553869,
+  "name": "Elias Díaz",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 106.06,
+   "maxEv": 110.0,
+   "barrelPct": 11.11,
+   "contactPct": 71.77,
+   "chasePct": 39.52
+  }
+ },
+ {
+  "id": 553993,
+  "name": "Eugenio Suárez",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 105.54,
+   "maxEv": 111.1,
+   "barrelPct": 13.75,
+   "contactPct": 71.05,
+   "chasePct": 30.88
+  }
+ },
+ {
+  "id": 571448,
+  "name": "Nolan Arenado",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 100.9,
+   "maxEv": 106.5,
+   "barrelPct": 5.41,
+   "contactPct": 76.34,
+   "chasePct": 31.63
+  }
+ },
+ {
+  "id": 571970,
+  "name": "Max Muncy",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 105.28,
+   "maxEv": 110.1,
+   "barrelPct": 13.04,
+   "contactPct": 74.53,
+   "chasePct": 29.95
+  }
+ },
+ {
+  "id": 572233,
+  "name": "Christian Walker",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 105.48,
+   "maxEv": 112.2,
+   "barrelPct": 11.38,
+   "contactPct": 75.2,
+   "chasePct": 31.71
+  }
+ },
+ {
+  "id": 573262,
+  "name": "Mike Yastrzemski",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 103.4,
+   "maxEv": 107.0,
+   "barrelPct": 7.04,
+   "contactPct": 79.21,
+   "chasePct": 24.91
+  }
+ },
+ {
+  "id": 575929,
+  "name": "Willson Contreras",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 106.99,
+   "maxEv": 114.4,
+   "barrelPct": 9.72,
+   "contactPct": 70.0,
+   "chasePct": 33.59
+  }
+ },
+ {
+  "id": 592450,
+  "name": "Aaron Judge",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 106.91,
+   "maxEv": 109.6,
+   "barrelPct": 9.09,
+   "contactPct": 71.24,
+   "chasePct": 26.15
+  }
+ },
+ {
+  "id": 592518,
+  "name": "Manny Machado",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 106.02,
+   "maxEv": 111.7,
+   "barrelPct": 8.74,
+   "contactPct": 77.48,
+   "chasePct": 30.56
+  }
+ },
+ {
+  "id": 592626,
+  "name": "Joc Pederson",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 104.73,
+   "maxEv": 109.3,
+   "barrelPct": 9.09,
+   "contactPct": 70.04,
+   "chasePct": 31.18
+  }
+ },
+ {
+  "id": 592663,
+  "name": "J.T. Realmuto",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 102.91,
+   "maxEv": 111.2,
+   "barrelPct": 7.14,
+   "contactPct": 75.85,
+   "chasePct": 33.49
+  }
+ },
+ {
+  "id": 592885,
+  "name": "Christian Yelich",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 103.64,
+   "maxEv": 111.1,
+   "barrelPct": 8.7,
+   "contactPct": 72.15,
+   "chasePct": 27.66
+  }
+ },
+ {
+  "id": 593428,
+  "name": "Xander Bogaerts",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 103.79,
+   "maxEv": 109.9,
+   "barrelPct": 4.55,
+   "contactPct": 81.53,
+   "chasePct": 21.76
+  }
+ },
+ {
+  "id": 595978,
+  "name": "Austin Hedges",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 101.62,
+   "maxEv": 105.9,
+   "barrelPct": 6.9,
+   "contactPct": 74.15,
+   "chasePct": 19.77
+  }
+ },
+ {
+  "id": 596019,
+  "name": "Francisco Lindor",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 103.53,
+   "maxEv": 110.8,
+   "barrelPct": 9.0,
+   "contactPct": 83.76,
+   "chasePct": 28.12
+  }
+ },
+ {
+  "id": 596115,
+  "name": "Trevor Story",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 101.56,
+   "maxEv": 104.6,
+   "barrelPct": 2.13,
+   "contactPct": 70.22,
+   "chasePct": 48.12
+  }
+ },
+ {
+  "id": 605137,
+  "name": "Josh Bell",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 105.94,
+   "maxEv": 112.3,
+   "barrelPct": 7.87,
+   "contactPct": 76.68,
+   "chasePct": 27.97
+  }
+ },
+ {
+  "id": 605141,
+  "name": "Mookie Betts",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 102.66,
+   "maxEv": 107.1,
+   "barrelPct": 2.78,
+   "contactPct": 87.86,
+   "chasePct": 22.54
+  }
+ },
+ {
+  "id": 605170,
+  "name": "Victor Caratini",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 103.46,
+   "maxEv": 104.7,
+   "barrelPct": 5.45,
+   "contactPct": 79.83,
+   "chasePct": 29.32
+  }
+ },
+ {
+  "id": 606192,
+  "name": "Teoscar Hernández",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 103.92,
+   "maxEv": 110.3,
+   "barrelPct": 6.12,
+   "contactPct": 69.89,
+   "chasePct": 30.05
+  }
+ },
+ {
+  "id": 606466,
+  "name": "Ketel Marte",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 107.46,
+   "maxEv": 111.9,
+   "barrelPct": 7.38,
+   "contactPct": 80.9,
+   "chasePct": 32.4
+  }
+ },
+ {
+  "id": 607043,
+  "name": "Brandon Nimmo",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 105.74,
+   "maxEv": 109.4,
+   "barrelPct": 9.4,
+   "contactPct": 78.22,
+   "chasePct": 25.85
+  }
+ },
+ {
+  "id": 607208,
+  "name": "Trea Turner",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 103.91,
+   "maxEv": 109.1,
+   "barrelPct": 3.08,
+   "contactPct": 77.26,
+   "chasePct": 35.8
+  }
+ },
+ {
+  "id": 608070,
+  "name": "José Ramírez",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 104.0,
+   "maxEv": 107.6,
+   "barrelPct": 2.8,
+   "contactPct": 85.58,
+   "chasePct": 28.8
+  }
+ },
+ {
+  "id": 608324,
+  "name": "Alex Bregman",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 100.52,
+   "maxEv": 108.3,
+   "barrelPct": 3.88,
+   "contactPct": 86.64,
+   "chasePct": 23.71
+  }
+ },
+ {
+  "id": 608348,
+  "name": "Carson Kelly",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 101.22,
+   "maxEv": 108.4,
+   "barrelPct": 1.35,
+   "contactPct": 85.06,
+   "chasePct": 26.73
+  }
+ },
+ {
+  "id": 608369,
+  "name": "Corey Seager",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 107.2,
+   "maxEv": 110.3,
+   "barrelPct": 12.68,
+   "contactPct": 73.08,
+   "chasePct": 25.84
+  }
+ },
+ {
+  "id": 621020,
+  "name": "Dansby Swanson",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 102.14,
+   "maxEv": 110.3,
+   "barrelPct": 1.06,
+   "contactPct": 66.92,
+   "chasePct": 27.46
+  }
+ },
+ {
+  "id": 621439,
+  "name": "Byron Buxton",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 107.37,
+   "maxEv": 109.6,
+   "barrelPct": 17.31,
+   "contactPct": 71.14,
+   "chasePct": 33.33
+  }
+ },
+ {
+  "id": 621493,
+  "name": "Taylor Ward",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 102.94,
+   "maxEv": 109.5,
+   "barrelPct": 5.32,
+   "contactPct": 84.36,
+   "chasePct": 12.85
+  }
+ },
+ {
+  "id": 621566,
+  "name": "Matt Olson",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 107.45,
+   "maxEv": 111.6,
+   "barrelPct": 13.97,
+   "contactPct": 76.38,
+   "chasePct": 28.44
+  }
+ },
+ {
+  "id": 622268,
+  "name": "Donovan Walton",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 98.79,
+   "maxEv": 103.8,
+   "barrelPct": 0.0,
+   "contactPct": 74.31,
+   "chasePct": 26.62
+  }
+ },
+ {
+  "id": 623168,
+  "name": "Tyler Heineman",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 91.79,
+   "maxEv": 103.4,
+   "barrelPct": 0.0,
+   "contactPct": 77.0,
+   "chasePct": 48.15
+  }
+ },
+ {
+  "id": 624413,
+  "name": "Pete Alonso",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 108.38,
+   "maxEv": 112.0,
+   "barrelPct": 17.76,
+   "contactPct": 70.36,
+   "chasePct": 26.15
+  }
+ },
+ {
+  "id": 624424,
+  "name": "Michael Conforto",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 103.35,
+   "maxEv": 108.7,
+   "barrelPct": 9.52,
+   "contactPct": 74.34,
+   "chasePct": 21.99
+  }
+ },
+ {
+  "id": 624431,
+  "name": "Jose Trevino",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 98.4,
+   "maxEv": 104.4,
+   "barrelPct": 2.44,
+   "contactPct": 82.61,
+   "chasePct": 38.27
+  }
+ },
+ {
+  "id": 624585,
+  "name": "Jorge Soler",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 109.2,
+   "maxEv": 112.7,
+   "barrelPct": 12.31,
+   "contactPct": 59.69,
+   "chasePct": 27.61
+  }
+ },
+ {
+  "id": 624641,
+  "name": "Edmundo Sosa",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 101.29,
+   "maxEv": 106.7,
+   "barrelPct": 7.14,
+   "contactPct": 78.95,
+   "chasePct": 51.04
+  }
+ },
+ {
+  "id": 630105,
+  "name": "Jake Cronenworth",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 101.22,
+   "maxEv": 108.0,
+   "barrelPct": 1.39,
+   "contactPct": 80.32,
+   "chasePct": 28.11
+  }
+ },
+ {
+  "id": 641343,
+  "name": "Jake Bauers",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 106.98,
+   "maxEv": 114.8,
+   "barrelPct": 5.48,
+   "contactPct": 68.5,
+   "chasePct": 17.36
+  }
+ },
+ {
+  "id": 641355,
+  "name": "Cody Bellinger",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 103.72,
+   "maxEv": 109.3,
+   "barrelPct": 7.22,
+   "contactPct": 75.97,
+   "chasePct": 29.45
+  }
+ },
+ {
+  "id": 641487,
+  "name": "J.P. Crawford",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 100.9,
+   "maxEv": 107.2,
+   "barrelPct": 4.82,
+   "contactPct": 85.65,
+   "chasePct": 16.67
+  }
+ },
+ {
+  "id": 641680,
+  "name": "Jonah Heim",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 104.18,
+   "maxEv": 109.1,
+   "barrelPct": 7.46,
+   "contactPct": 76.97,
+   "chasePct": 32.79
+  }
+ },
+ {
+  "id": 641857,
+  "name": "Ryan McMahon",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 107.55,
+   "maxEv": 110.9,
+   "barrelPct": 7.58,
+   "contactPct": 74.24,
+   "chasePct": 34.55
+  }
+ },
+ {
+  "id": 642086,
+  "name": "Dominic Smith",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 104.2,
+   "maxEv": 109.1,
+   "barrelPct": 7.58,
+   "contactPct": 80.26,
+   "chasePct": 27.16
+  }
+ },
+ {
+  "id": 642201,
+  "name": "Eli White",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 101.65,
+   "maxEv": 108.9,
+   "barrelPct": 0.0,
+   "contactPct": 76.16,
+   "chasePct": 32.21
+  }
+ },
+ {
+  "id": 642350,
+  "name": "Jose Siri",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 106.8,
+   "maxEv": 111.5,
+   "barrelPct": 8.33,
+   "contactPct": 69.33,
+   "chasePct": 39.01
+  }
+ },
+ {
+  "id": 642708,
+  "name": "Amed Rosario",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 109.2,
+   "maxEv": 111.5,
+   "barrelPct": 16.28,
+   "contactPct": 78.95,
+   "chasePct": 38.02
+  }
+ },
+ {
+  "id": 642715,
+  "name": "Willy Adames",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 102.82,
+   "maxEv": 107.4,
+   "barrelPct": 6.41,
+   "contactPct": 70.28,
+   "chasePct": 31.12
+  }
+ },
+ {
+  "id": 643217,
+  "name": "Andrew Benintendi",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 101.39,
+   "maxEv": 109.9,
+   "barrelPct": 7.35,
+   "contactPct": 71.86,
+   "chasePct": 35.41
+  }
+ },
+ {
+  "id": 643289,
+  "name": "Mauricio Dubón",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 100.9,
+   "maxEv": 106.3,
+   "barrelPct": 4.58,
+   "contactPct": 84.95,
+   "chasePct": 34.71
+  }
+ },
+ {
+  "id": 643446,
+  "name": "Jeff McNeil",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 100.0,
+   "maxEv": 104.6,
+   "barrelPct": 0.94,
+   "contactPct": 82.72,
+   "chasePct": 34.66
+  }
+ },
+ {
+  "id": 645277,
+  "name": "Ozzie Albies",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 100.17,
+   "maxEv": 107.7,
+   "barrelPct": 1.3,
+   "contactPct": 78.79,
+   "chasePct": 34.79
+  }
+ },
+ {
+  "id": 646240,
+  "name": "Rafael Devers",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 107.3,
+   "maxEv": 111.3,
+   "barrelPct": 11.96,
+   "contactPct": 72.08,
+   "chasePct": 29.71
+  }
+ },
+ {
+  "id": 647304,
+  "name": "Josh Naylor",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 101.96,
+   "maxEv": 108.7,
+   "barrelPct": 4.44,
+   "contactPct": 85.56,
+   "chasePct": 36.52
+  }
+ },
+ {
+  "id": 650333,
+  "name": "Luis Arraez",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 97.28,
+   "maxEv": 104.4,
+   "barrelPct": 1.41,
+   "contactPct": 93.95,
+   "chasePct": 33.12
+  }
+ },
+ {
+  "id": 650402,
+  "name": "Gleyber Torres",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 99.14,
+   "maxEv": 105.5,
+   "barrelPct": 6.67,
+   "contactPct": 83.14,
+   "chasePct": 15.64
+  }
+ },
+ {
+  "id": 650489,
+  "name": "Willi Castro",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 104.65,
+   "maxEv": 107.1,
+   "barrelPct": 5.71,
+   "contactPct": 71.88,
+   "chasePct": 34.2
+  }
+ },
+ {
+  "id": 650490,
+  "name": "Yandy Díaz",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 105.88,
+   "maxEv": 111.1,
+   "barrelPct": 6.5,
+   "contactPct": 85.52,
+   "chasePct": 27.04
+  }
+ },
+ {
+  "id": 650859,
+  "name": "Luis Rengifo",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 102.8,
+   "maxEv": 105.9,
+   "barrelPct": 2.47,
+   "contactPct": 81.71,
+   "chasePct": 27.45
+  }
+ },
+ {
+  "id": 655316,
+  "name": "Andruw Monasterio",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 99.74,
+   "maxEv": 106.0,
+   "barrelPct": 1.82,
+   "contactPct": 88.65,
+   "chasePct": 24.66
+  }
+ },
+ {
+  "id": 656305,
+  "name": "Matt Chapman",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 99.4,
+   "maxEv": 108.3,
+   "barrelPct": 0.0,
+   "contactPct": 78.17,
+   "chasePct": 24.86
+  }
+ },
+ {
+  "id": 656555,
+  "name": "Rhys Hoskins",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 104.1,
+   "maxEv": 108.3,
+   "barrelPct": 10.64,
+   "contactPct": 66.15,
+   "chasePct": 22.47
+  }
+ },
+ {
+  "id": 656716,
+  "name": "Zach McKinstry",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 101.15,
+   "maxEv": 104.8,
+   "barrelPct": 1.39,
+   "contactPct": 86.27,
+   "chasePct": 31.09
+  }
+ },
+ {
+  "id": 656775,
+  "name": "Cedric Mullins",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 99.82,
+   "maxEv": 106.6,
+   "barrelPct": 1.28,
+   "contactPct": 82.68,
+   "chasePct": 29.92
+  }
+ },
+ {
+  "id": 656811,
+  "name": "Ryan O'Hearn",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 101.34,
+   "maxEv": 103.9,
+   "barrelPct": 4.26,
+   "contactPct": 76.12,
+   "chasePct": 35.82
+  }
+ },
+ {
+  "id": 656941,
+  "name": "Kyle Schwarber",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 108.18,
+   "maxEv": 113.2,
+   "barrelPct": 13.68,
+   "contactPct": 70.12,
+   "chasePct": 27.96
+  }
+ },
+ {
+  "id": 657041,
+  "name": "Lane Thomas",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 106.62,
+   "maxEv": 109.9,
+   "barrelPct": 7.55,
+   "contactPct": 81.29,
+   "chasePct": 20.42
+  }
+ },
+ {
+  "id": 657136,
+  "name": "Connor Wong",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 104.6,
+   "maxEv": 108.3,
+   "barrelPct": 4.88,
+   "contactPct": 78.64,
+   "chasePct": 37.63
+  }
+ },
+ {
+  "id": 657757,
+  "name": "Gavin Sheets",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 102.99,
+   "maxEv": 109.3,
+   "barrelPct": 4.05,
+   "contactPct": 83.96,
+   "chasePct": 29.0
+  }
+ },
+ {
+  "id": 660271,
+  "name": "Shohei Ohtani",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 109.29,
+   "maxEv": 112.6,
+   "barrelPct": 14.86,
+   "contactPct": 68.98,
+   "chasePct": 30.71
+  }
+ },
+ {
+  "id": 660670,
+  "name": "Ronald Acuña Jr.",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 106.06,
+   "maxEv": 112.0,
+   "barrelPct": 12.77,
+   "contactPct": 75.09,
+   "chasePct": 25.71
+  }
+ },
+ {
+  "id": 660688,
+  "name": "Keibert Ruiz",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 100.62,
+   "maxEv": 106.0,
+   "barrelPct": 2.0,
+   "contactPct": 87.95,
+   "chasePct": 36.25
+  }
+ },
+ {
+  "id": 660821,
+  "name": "Jesús Sánchez",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 106.96,
+   "maxEv": 110.6,
+   "barrelPct": 11.32,
+   "contactPct": 77.14,
+   "chasePct": 37.96
+  }
+ },
+ {
+  "id": 661388,
+  "name": "William Contreras",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 105.94,
+   "maxEv": 111.9,
+   "barrelPct": 7.5,
+   "contactPct": 82.18,
+   "chasePct": 29.59
+  }
+ },
+ {
+  "id": 662139,
+  "name": "Daulton Varsho",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 103.74,
+   "maxEv": 110.2,
+   "barrelPct": 7.77,
+   "contactPct": 80.98,
+   "chasePct": 36.05
+  }
+ },
+ {
+  "id": 663457,
+  "name": "Lars Nootbaar",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 104.67,
+   "maxEv": 109.9,
+   "barrelPct": 8.33,
+   "contactPct": 80.51,
+   "chasePct": 25.85
+  }
+ },
+ {
+  "id": 663538,
+  "name": "Nico Hoerner",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 100.16,
+   "maxEv": 105.8,
+   "barrelPct": 0.0,
+   "contactPct": 89.7,
+   "chasePct": 33.55
+  }
+ },
+ {
+  "id": 663586,
+  "name": "Austin Riley",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 106.3,
+   "maxEv": 112.2,
+   "barrelPct": 15.18,
+   "contactPct": 71.12,
+   "chasePct": 30.95
+  }
+ },
+ {
+  "id": 663616,
+  "name": "Trevor Larnach",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 103.8,
+   "maxEv": 109.9,
+   "barrelPct": 7.69,
+   "contactPct": 72.9,
+   "chasePct": 30.63
+  }
+ },
+ {
+  "id": 663656,
+  "name": "Kyle Tucker",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 102.2,
+   "maxEv": 106.4,
+   "barrelPct": 3.95,
+   "contactPct": 83.42,
+   "chasePct": 24.14
+  }
+ },
+ {
+  "id": 663728,
+  "name": "Cal Raleigh",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 107.68,
+   "maxEv": 112.4,
+   "barrelPct": 22.08,
+   "contactPct": 71.85,
+   "chasePct": 36.98
+  }
+ },
+ {
+  "id": 663743,
+  "name": "Nick Fortes",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 102.22,
+   "maxEv": 105.1,
+   "barrelPct": 1.75,
+   "contactPct": 84.62,
+   "chasePct": 36.5
+  }
+ },
+ {
+  "id": 663757,
+  "name": "Trent Grisham",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 103.81,
+   "maxEv": 108.3,
+   "barrelPct": 8.0,
+   "contactPct": 83.67,
+   "chasePct": 22.48
+  }
+ },
+ {
+  "id": 663837,
+  "name": "Matt Vierling",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 103.85,
+   "maxEv": 107.4,
+   "barrelPct": 9.09,
+   "contactPct": 80.82,
+   "chasePct": 34.78
+  }
+ },
+ {
+  "id": 663886,
+  "name": "Tyler Stephenson",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 104.24,
+   "maxEv": 107.1,
+   "barrelPct": 15.87,
+   "contactPct": 82.72,
+   "chasePct": 20.62
+  }
+ },
+ {
+  "id": 663968,
+  "name": "Jake Mangum",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 98.02,
+   "maxEv": 104.6,
+   "barrelPct": 1.35,
+   "contactPct": 84.43,
+   "chasePct": 43.75
+  }
+ },
+ {
+  "id": 663993,
+  "name": "Nathaniel Lowe",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 105.44,
+   "maxEv": 110.6,
+   "barrelPct": 7.87,
+   "contactPct": 80.67,
+   "chasePct": 25.29
+  }
+ },
+ {
+  "id": 664023,
+  "name": "Ian Happ",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 104.58,
+   "maxEv": 111.5,
+   "barrelPct": 8.86,
+   "contactPct": 67.61,
+   "chasePct": 23.04
+  }
+ },
+ {
+  "id": 664034,
+  "name": "Ty France",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 105.0,
+   "maxEv": 107.6,
+   "barrelPct": 8.64,
+   "contactPct": 76.52,
+   "chasePct": 33.58
+  }
+ },
+ {
+  "id": 664040,
+  "name": "Brandon Lowe",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 106.09,
+   "maxEv": 109.8,
+   "barrelPct": 17.65,
+   "contactPct": 63.95,
+   "chasePct": 31.54
+  }
+ },
+ {
+  "id": 664702,
+  "name": "Myles Straw",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 100.84,
+   "maxEv": 107.2,
+   "barrelPct": 4.62,
+   "contactPct": 86.57,
+   "chasePct": 17.9
+  }
+ },
+ {
+  "id": 664728,
+  "name": "Kyle Isbel",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 102.15,
+   "maxEv": 107.7,
+   "barrelPct": 0.0,
+   "contactPct": 81.82,
+   "chasePct": 43.24
+  }
+ },
+ {
+  "id": 664761,
+  "name": "Alec Bohm",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 105.36,
+   "maxEv": 107.7,
+   "barrelPct": 7.34,
+   "contactPct": 82.69,
+   "chasePct": 25.67
+  }
+ },
+ {
+  "id": 664770,
+  "name": "Nathan Lukes",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 98.93,
+   "maxEv": 107.3,
+   "barrelPct": 1.14,
+   "contactPct": 89.66,
+   "chasePct": 41.62
+  }
+ },
+ {
+  "id": 664954,
+  "name": "Brett Sullivan",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 100.07,
+   "maxEv": 105.5,
+   "barrelPct": 4.17,
+   "contactPct": 85.0,
+   "chasePct": 38.33
+  }
+ },
+ {
+  "id": 664983,
+  "name": "Jake McCarthy",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 101.32,
+   "maxEv": 107.4,
+   "barrelPct": 5.61,
+   "contactPct": 81.57,
+   "chasePct": 38.7
+  }
+ },
+ {
+  "id": 665019,
+  "name": "Kody Clemens",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 104.44,
+   "maxEv": 108.2,
+   "barrelPct": 12.5,
+   "contactPct": 76.28,
+   "chasePct": 34.3
+  }
+ },
+ {
+  "id": 665052,
+  "name": "Griffin Conine",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 110.02,
+   "maxEv": 115.0,
+   "barrelPct": 18.6,
+   "contactPct": 59.04,
+   "chasePct": 33.68
+  }
+ },
+ {
+  "id": 665161,
+  "name": "Jeremy Peña",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 104.29,
+   "maxEv": 106.7,
+   "barrelPct": 3.92,
+   "contactPct": 71.66,
+   "chasePct": 39.93
+  }
+ },
+ {
+  "id": 665487,
+  "name": "Fernando Tatis Jr.",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 109.79,
+   "maxEv": 114.5,
+   "barrelPct": 10.53,
+   "contactPct": 76.31,
+   "chasePct": 28.1
+  }
+ },
+ {
+  "id": 665489,
+  "name": "Vladimir Guerrero Jr.",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 108.04,
+   "maxEv": 112.4,
+   "barrelPct": 8.93,
+   "contactPct": 79.79,
+   "chasePct": 27.06
+  }
+ },
+ {
+  "id": 665742,
+  "name": "Juan Soto",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 105.53,
+   "maxEv": 110.2,
+   "barrelPct": 6.41,
+   "contactPct": 77.09,
+   "chasePct": 24.42
+  }
+ },
+ {
+  "id": 665750,
+  "name": "Leody Taveras",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 104.8,
+   "maxEv": 111.3,
+   "barrelPct": 4.4,
+   "contactPct": 76.03,
+   "chasePct": 33.7
+  }
+ },
+ {
+  "id": 665804,
+  "name": "Miguel Amaya",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 102.72,
+   "maxEv": 105.7,
+   "barrelPct": 11.11,
+   "contactPct": 77.44,
+   "chasePct": 27.92
+  }
+ },
+ {
+  "id": 665833,
+  "name": "Oneil Cruz",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 111.3,
+   "maxEv": 114.1,
+   "barrelPct": 14.63,
+   "contactPct": 66.12,
+   "chasePct": 26.32
+  }
+ },
+ {
+  "id": 665862,
+  "name": "Jazz Chisholm Jr.",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 103.84,
+   "maxEv": 110.9,
+   "barrelPct": 6.1,
+   "contactPct": 68.46,
+   "chasePct": 30.09
+  }
+ },
+ {
+  "id": 665877,
+  "name": "José Fermín",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 99.6,
+   "maxEv": 103.5,
+   "barrelPct": 3.28,
+   "contactPct": 88.55,
+   "chasePct": 23.67
+  }
+ },
+ {
+  "id": 665926,
+  "name": "Andrés Giménez",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 103.16,
+   "maxEv": 104.8,
+   "barrelPct": 1.02,
+   "contactPct": 77.78,
+   "chasePct": 40.54
+  }
+ },
+ {
+  "id": 665966,
+  "name": "Carlos Narváez",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 101.15,
+   "maxEv": 110.1,
+   "barrelPct": 5.36,
+   "contactPct": 70.86,
+   "chasePct": 30.99
+  }
+ },
+ {
+  "id": 666018,
+  "name": "Jonathan Aranda",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 102.87,
+   "maxEv": 108.7,
+   "barrelPct": 4.26,
+   "contactPct": 80.94,
+   "chasePct": 25.07
+  }
+ },
+ {
+  "id": 666023,
+  "name": "Freddy Fermin",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 99.33,
+   "maxEv": 104.3,
+   "barrelPct": 2.27,
+   "contactPct": 75.61,
+   "chasePct": 29.69
+  }
+ },
+ {
+  "id": 666126,
+  "name": "Carlos Cortes",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 101.62,
+   "maxEv": 107.8,
+   "barrelPct": 1.33,
+   "contactPct": 82.76,
+   "chasePct": 24.64
+  }
+ },
+ {
+  "id": 666139,
+  "name": "Josh Lowe",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 102.25,
+   "maxEv": 109.2,
+   "barrelPct": 3.57,
+   "contactPct": 72.08,
+   "chasePct": 39.44
+  }
+ },
+ {
+  "id": 666152,
+  "name": "David Hamilton",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 97.9,
+   "maxEv": 106.1,
+   "barrelPct": 1.64,
+   "contactPct": 76.14,
+   "chasePct": 29.67
+  }
+ },
+ {
+  "id": 666160,
+  "name": "Mickey Moniak",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 102.98,
+   "maxEv": 108.0,
+   "barrelPct": 4.17,
+   "contactPct": 75.76,
+   "chasePct": 44.71
+  }
+ },
+ {
+  "id": 666176,
+  "name": "Jo Adell",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 107.7,
+   "maxEv": 114.9,
+   "barrelPct": 8.84,
+   "contactPct": 76.74,
+   "chasePct": 34.48
+  }
+ },
+ {
+  "id": 666182,
+  "name": "Bo Bichette",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 106.2,
+   "maxEv": 114.9,
+   "barrelPct": 6.72,
+   "contactPct": 82.71,
+   "chasePct": 42.17
+  }
+ },
+ {
+  "id": 666211,
+  "name": "Taylor Trammell",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 107.2,
+   "maxEv": 111.8,
+   "barrelPct": 15.56,
+   "contactPct": 59.87,
+   "chasePct": 28.09
+  }
+ },
+ {
+  "id": 666397,
+  "name": "Edouard Julien",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 104.05,
+   "maxEv": 106.6,
+   "barrelPct": 6.52,
+   "contactPct": 83.33,
+   "chasePct": 21.1
+  }
+ },
+ {
+  "id": 666971,
+  "name": "Lourdes Gurriel Jr.",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 101.5,
+   "maxEv": 104.0,
+   "barrelPct": 2.44,
+   "contactPct": 80.56,
+   "chasePct": 37.82
+  }
+ },
+ {
+  "id": 667472,
+  "name": "Dane Myers",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 102.88,
+   "maxEv": 106.2,
+   "barrelPct": 8.62,
+   "contactPct": 83.33,
+   "chasePct": 24.87
+  }
+ },
+ {
+  "id": 668227,
+  "name": "Randy Arozarena",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 103.9,
+   "maxEv": 108.7,
+   "barrelPct": 5.61,
+   "contactPct": 74.03,
+   "chasePct": 30.18
+  }
+ },
+ {
+  "id": 668709,
+  "name": "JJ Bleday",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 105.06,
+   "maxEv": 112.0,
+   "barrelPct": 9.28,
+   "contactPct": 77.38,
+   "chasePct": 24.06
+  }
+ },
+ {
+  "id": 668715,
+  "name": "Spencer Steer",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 102.34,
+   "maxEv": 104.1,
+   "barrelPct": 8.96,
+   "contactPct": 75.4,
+   "chasePct": 28.22
+  }
+ },
+ {
+  "id": 668804,
+  "name": "Bryan Reynolds",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 106.06,
+   "maxEv": 110.5,
+   "barrelPct": 7.95,
+   "contactPct": 72.31,
+   "chasePct": 24.02
+  }
+ },
+ {
+  "id": 668885,
+  "name": "Austin Martin",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 98.22,
+   "maxEv": 102.6,
+   "barrelPct": 2.13,
+   "contactPct": 75.86,
+   "chasePct": 23.84
+  }
+ },
+ {
+  "id": 668901,
+  "name": "Mark Vientos",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 104.48,
+   "maxEv": 108.4,
+   "barrelPct": 11.11,
+   "contactPct": 71.7,
+   "chasePct": 33.33
+  }
+ },
+ {
+  "id": 668904,
+  "name": "Royce Lewis",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 103.96,
+   "maxEv": 107.7,
+   "barrelPct": 8.77,
+   "contactPct": 69.19,
+   "chasePct": 35.1
+  }
+ },
+ {
+  "id": 668930,
+  "name": "Brice Turang",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 104.22,
+   "maxEv": 109.8,
+   "barrelPct": 6.45,
+   "contactPct": 81.45,
+   "chasePct": 28.98
+  }
+ },
+ {
+  "id": 668939,
+  "name": "Adley Rutschman",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 102.56,
+   "maxEv": 108.2,
+   "barrelPct": 6.49,
+   "contactPct": 87.13,
+   "chasePct": 20.63
+  }
+ },
+ {
+  "id": 669003,
+  "name": "Garrett Mitchell",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 109.94,
+   "maxEv": 112.6,
+   "barrelPct": 8.82,
+   "contactPct": 61.61,
+   "chasePct": 21.05
+  }
+ },
+ {
+  "id": 669016,
+  "name": "Brandon Marsh",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 103.3,
+   "maxEv": 105.7,
+   "barrelPct": 7.69,
+   "contactPct": 80.17,
+   "chasePct": 28.02
+  }
+ },
+ {
+  "id": 669065,
+  "name": "Kyle Stowers",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 106.5,
+   "maxEv": 109.2,
+   "barrelPct": 13.58,
+   "contactPct": 63.87,
+   "chasePct": 33.7
+  }
+ },
+ {
+  "id": 669127,
+  "name": "Shea Langeliers",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 106.6,
+   "maxEv": 113.8,
+   "barrelPct": 12.77,
+   "contactPct": 73.56,
+   "chasePct": 35.04
+  }
+ },
+ {
+  "id": 669224,
+  "name": "Austin Wells",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 102.1,
+   "maxEv": 110.5,
+   "barrelPct": 3.03,
+   "contactPct": 75.0,
+   "chasePct": 25.89
+  }
+ },
+ {
+  "id": 669242,
+  "name": "Tommy Edman",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 101.32,
+   "maxEv": 103.7,
+   "barrelPct": 4.76,
+   "contactPct": 71.82,
+   "chasePct": 36.03
+  }
+ },
+ {
+  "id": 669364,
+  "name": "Xavier Edwards",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 100.22,
+   "maxEv": 106.4,
+   "barrelPct": 1.6,
+   "contactPct": 85.05,
+   "chasePct": 21.81
+  }
+ },
+ {
+  "id": 669394,
+  "name": "Jake Burger",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 108.37,
+   "maxEv": 112.9,
+   "barrelPct": 12.75,
+   "contactPct": 64.03,
+   "chasePct": 37.73
+  }
+ },
+ {
+  "id": 669477,
+  "name": "Casey Schmitt",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 105.32,
+   "maxEv": 108.8,
+   "barrelPct": 14.67,
+   "contactPct": 85.71,
+   "chasePct": 32.34
+  }
+ },
+ {
+  "id": 669707,
+  "name": "Jared Triolo",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 102.5,
+   "maxEv": 106.8,
+   "barrelPct": 1.64,
+   "contactPct": 81.76,
+   "chasePct": 29.63
+  }
+ },
+ {
+  "id": 670032,
+  "name": "Nicky Lopez",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 98.54,
+   "maxEv": 104.7,
+   "barrelPct": 0.0,
+   "contactPct": 78.88,
+   "chasePct": 32.48
+  }
+ },
+ {
+  "id": 670042,
+  "name": "Luke Raley",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 106.8,
+   "maxEv": 113.2,
+   "barrelPct": 18.87,
+   "contactPct": 63.16,
+   "chasePct": 36.87
+  }
+ },
+ {
+  "id": 670541,
+  "name": "Yordan Alvarez",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 110.16,
+   "maxEv": 118.5,
+   "barrelPct": 15.04,
+   "contactPct": 84.54,
+   "chasePct": 27.83
+  }
+ },
+ {
+  "id": 670623,
+  "name": "Isaac Paredes",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 100.22,
+   "maxEv": 109.5,
+   "barrelPct": 3.36,
+   "contactPct": 81.16,
+   "chasePct": 27.45
+  }
+ },
+ {
+  "id": 670764,
+  "name": "Taylor Walls",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 98.3,
+   "maxEv": 105.8,
+   "barrelPct": 3.57,
+   "contactPct": 77.25,
+   "chasePct": 29.26
+  }
+ },
+ {
+  "id": 671056,
+  "name": "Iván Herrera",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 104.9,
+   "maxEv": 111.7,
+   "barrelPct": 6.9,
+   "contactPct": 81.56,
+   "chasePct": 31.02
+  }
+ },
+ {
+  "id": 671218,
+  "name": "Heliot Ramos",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 108.32,
+   "maxEv": 110.9,
+   "barrelPct": 12.73,
+   "contactPct": 69.54,
+   "chasePct": 35.98
+  }
+ },
+ {
+  "id": 671277,
+  "name": "Luis García Jr.",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 106.74,
+   "maxEv": 111.3,
+   "barrelPct": 14.77,
+   "contactPct": 80.6,
+   "chasePct": 37.4
+  }
+ },
+ {
+  "id": 671289,
+  "name": "Tyler Freeman",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 102.44,
+   "maxEv": 105.7,
+   "barrelPct": 0.0,
+   "contactPct": 88.19,
+   "chasePct": 28.91
+  }
+ },
+ {
+  "id": 671732,
+  "name": "Lawrence Butler",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 106.46,
+   "maxEv": 110.8,
+   "barrelPct": 9.76,
+   "contactPct": 77.59,
+   "chasePct": 24.66
+  }
+ },
+ {
+  "id": 671739,
+  "name": "Michael Harris II",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 108.7,
+   "maxEv": 114.9,
+   "barrelPct": 9.59,
+   "contactPct": 79.56,
+   "chasePct": 42.86
+  }
+ },
+ {
+  "id": 671976,
+  "name": "Tristan Peters",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 103.3,
+   "maxEv": 106.4,
+   "barrelPct": 6.82,
+   "contactPct": 77.25,
+   "chasePct": 34.88
+  }
+ },
+ {
+  "id": 672275,
+  "name": "Patrick Bailey",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 102.34,
+   "maxEv": 106.5,
+   "barrelPct": 10.42,
+   "contactPct": 69.68,
+   "chasePct": 28.57
+  }
+ },
+ {
+  "id": 672386,
+  "name": "Alejandro Kirk",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 103.23,
+   "maxEv": 107.0,
+   "barrelPct": 1.47,
+   "contactPct": 91.49,
+   "chasePct": 28.66
+  }
+ },
+ {
+  "id": 672515,
+  "name": "Gabriel Moreno",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 104.5,
+   "maxEv": 107.8,
+   "barrelPct": 6.48,
+   "contactPct": 85.66,
+   "chasePct": 29.22
+  }
+ },
+ {
+  "id": 672580,
+  "name": "Maikel Garcia",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 103.5,
+   "maxEv": 109.1,
+   "barrelPct": 3.92,
+   "contactPct": 89.47,
+   "chasePct": 21.37
+  }
+ },
+ {
+  "id": 672640,
+  "name": "Otto Lopez",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 103.72,
+   "maxEv": 112.8,
+   "barrelPct": 4.32,
+   "contactPct": 80.65,
+   "chasePct": 30.16
+  }
+ },
+ {
+  "id": 672695,
+  "name": "Geraldo Perdomo",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 100.3,
+   "maxEv": 103.8,
+   "barrelPct": 1.65,
+   "contactPct": 89.01,
+   "chasePct": 20.16
+  }
+ },
+ {
+  "id": 672724,
+  "name": "Oswald Peraza",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 105.64,
+   "maxEv": 110.3,
+   "barrelPct": 12.31,
+   "contactPct": 73.58,
+   "chasePct": 40.74
+  }
+ },
+ {
+  "id": 672761,
+  "name": "Wenceel Pérez",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 103.26,
+   "maxEv": 106.6,
+   "barrelPct": 4.44,
+   "contactPct": 85.0,
+   "chasePct": 32.0
+  }
+ },
+ {
+  "id": 672960,
+  "name": "Kazuma Okamoto",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 107.0,
+   "maxEv": 112.2,
+   "barrelPct": 13.21,
+   "contactPct": 70.9,
+   "chasePct": 25.59
+  }
+ },
+ {
+  "id": 673237,
+  "name": "Yainer Diaz",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 105.7,
+   "maxEv": 109.5,
+   "barrelPct": 0.0,
+   "contactPct": 77.64,
+   "chasePct": 42.14
+  }
+ },
+ {
+  "id": 673357,
+  "name": "Luis Robert Jr.",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 108.86,
+   "maxEv": 112.4,
+   "barrelPct": 16.67,
+   "contactPct": 77.78,
+   "chasePct": 35.04
+  }
+ },
+ {
+  "id": 673548,
+  "name": "Seiya Suzuki",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 104.45,
+   "maxEv": 110.9,
+   "barrelPct": 9.09,
+   "contactPct": 78.49,
+   "chasePct": 25.36
+  }
+ },
+ {
+  "id": 673962,
+  "name": "Josh Jung",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 102.92,
+   "maxEv": 110.1,
+   "barrelPct": 5.38,
+   "contactPct": 80.0,
+   "chasePct": 28.3
+  }
+ },
+ {
+  "id": 676356,
+  "name": "Jonny DeLuca",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 105.76,
+   "maxEv": 109.0,
+   "barrelPct": 3.12,
+   "contactPct": 75.0,
+   "chasePct": 37.57
+  }
+ },
+ {
+  "id": 676391,
+  "name": "Ernie Clement",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 98.4,
+   "maxEv": 105.8,
+   "barrelPct": 2.65,
+   "contactPct": 87.67,
+   "chasePct": 43.73
+  }
+ },
+ {
+  "id": 676475,
+  "name": "Alec Burleson",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 107.1,
+   "maxEv": 111.0,
+   "barrelPct": 11.11,
+   "contactPct": 83.5,
+   "chasePct": 37.92
+  }
+ },
+ {
+  "id": 676609,
+  "name": "José Caballero",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 100.48,
+   "maxEv": 108.5,
+   "barrelPct": 3.8,
+   "contactPct": 74.5,
+   "chasePct": 39.04
+  }
+ },
+ {
+  "id": 676724,
+  "name": "Jared Young",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 105.08,
+   "maxEv": 113.5,
+   "barrelPct": 7.69,
+   "contactPct": 76.92,
+   "chasePct": 31.94
+  }
+ },
+ {
+  "id": 677587,
+  "name": "Brayan Rocchio",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 100.4,
+   "maxEv": 109.6,
+   "barrelPct": 2.26,
+   "contactPct": 80.0,
+   "chasePct": 32.34
+  }
+ },
+ {
+  "id": 677594,
+  "name": "Julio Rodríguez",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 107.84,
+   "maxEv": 111.3,
+   "barrelPct": 11.97,
+   "contactPct": 75.15,
+   "chasePct": 40.36
+  }
+ },
+ {
+  "id": 677649,
+  "name": "Ezequiel Duran",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 105.27,
+   "maxEv": 111.5,
+   "barrelPct": 8.77,
+   "contactPct": 73.51,
+   "chasePct": 38.7
+  }
+ },
+ {
+  "id": 677800,
+  "name": "Wilyer Abreu",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 106.65,
+   "maxEv": 113.1,
+   "barrelPct": 9.57,
+   "contactPct": 74.7,
+   "chasePct": 32.62
+  }
+ },
+ {
+  "id": 677870,
+  "name": "Leo Jiménez",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 103.92,
+   "maxEv": 107.9,
+   "barrelPct": 4.08,
+   "contactPct": 77.69,
+   "chasePct": 26.28
+  }
+ },
+ {
+  "id": 677942,
+  "name": "Blaze Alexander",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 103.46,
+   "maxEv": 109.0,
+   "barrelPct": 6.25,
+   "contactPct": 75.0,
+   "chasePct": 30.71
+  }
+ },
+ {
+  "id": 677951,
+  "name": "Bobby Witt Jr.",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 108.36,
+   "maxEv": 115.6,
+   "barrelPct": 11.82,
+   "contactPct": 77.22,
+   "chasePct": 33.85
+  }
+ },
+ {
+  "id": 678218,
+  "name": "Brandon Valenzuela",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 104.4,
+   "maxEv": 108.0,
+   "barrelPct": 12.2,
+   "contactPct": 80.6,
+   "chasePct": 31.75
+  }
+ },
+ {
+  "id": 678246,
+  "name": "Miguel Vargas",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 102.9,
+   "maxEv": 111.7,
+   "barrelPct": 11.01,
+   "contactPct": 82.64,
+   "chasePct": 20.49
+  }
+ },
+ {
+  "id": 678554,
+  "name": "Curtis Mead",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 104.42,
+   "maxEv": 106.4,
+   "barrelPct": 9.09,
+   "contactPct": 81.45,
+   "chasePct": 26.17
+  }
+ },
+ {
+  "id": 678662,
+  "name": "Ezequiel Tovar",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 105.38,
+   "maxEv": 108.9,
+   "barrelPct": 11.94,
+   "contactPct": 76.61,
+   "chasePct": 37.76
+  }
+ },
+ {
+  "id": 678882,
+  "name": "Ceddanne Rafaela",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 99.58,
+   "maxEv": 109.9,
+   "barrelPct": 6.19,
+   "contactPct": 80.07,
+   "chasePct": 42.74
+  }
+ },
+ {
+  "id": 679529,
+  "name": "Spencer Torkelson",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 103.84,
+   "maxEv": 109.8,
+   "barrelPct": 14.94,
+   "contactPct": 71.89,
+   "chasePct": 20.7
+  }
+ },
+ {
+  "id": 679822,
+  "name": "Justin Foscue",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 102.49,
+   "maxEv": 106.9,
+   "barrelPct": 9.09,
+   "contactPct": 78.42,
+   "chasePct": 29.05
+  }
+ },
+ {
+  "id": 679845,
+  "name": "Nick Loftin",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 102.01,
+   "maxEv": 106.5,
+   "barrelPct": 3.75,
+   "contactPct": 82.14,
+   "chasePct": 22.82
+  }
+ },
+ {
+  "id": 680574,
+  "name": "Matt McLain",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 99.3,
+   "maxEv": 108.5,
+   "barrelPct": 7.04,
+   "contactPct": 71.82,
+   "chasePct": 27.56
+  }
+ },
+ {
+  "id": 680700,
+  "name": "Richie Palacios",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 100.7,
+   "maxEv": 103.9,
+   "barrelPct": 0.0,
+   "contactPct": 80.56,
+   "chasePct": 30.83
+  }
+ },
+ {
+  "id": 680757,
+  "name": "Steven Kwan",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 95.5,
+   "maxEv": 102.1,
+   "barrelPct": 1.42,
+   "contactPct": 92.93,
+   "chasePct": 20.33
+  }
+ },
+ {
+  "id": 680776,
+  "name": "Jarren Duran",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 105.92,
+   "maxEv": 114.7,
+   "barrelPct": 7.22,
+   "contactPct": 68.61,
+   "chasePct": 35.53
+  }
+ },
+ {
+  "id": 680777,
+  "name": "Ryan Jeffers",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 106.85,
+   "maxEv": 112.0,
+   "barrelPct": 5.36,
+   "contactPct": 85.0,
+   "chasePct": 26.34
+  }
+ },
+ {
+  "id": 680869,
+  "name": "Zack Gelof",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 103.7,
+   "maxEv": 109.0,
+   "barrelPct": 7.5,
+   "contactPct": 72.94,
+   "chasePct": 27.88
+  }
+ },
+ {
+  "id": 681082,
+  "name": "Bryson Stott",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 102.25,
+   "maxEv": 110.5,
+   "barrelPct": 5.66,
+   "contactPct": 82.69,
+   "chasePct": 31.91
+  }
+ },
+ {
+  "id": 681198,
+  "name": "TJ Rumfield",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 99.26,
+   "maxEv": 106.6,
+   "barrelPct": 1.87,
+   "contactPct": 86.16,
+   "chasePct": 34.59
+  }
+ },
+ {
+  "id": 681297,
+  "name": "Colton Cowser",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 103.7,
+   "maxEv": 111.7,
+   "barrelPct": 5.36,
+   "contactPct": 73.74,
+   "chasePct": 27.75
+  }
+ },
+ {
+  "id": 681351,
+  "name": "Logan O'Hoppe",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 104.8,
+   "maxEv": 110.6,
+   "barrelPct": 6.56,
+   "contactPct": 70.56,
+   "chasePct": 32.66
+  }
+ },
+ {
+  "id": 681393,
+  "name": "Connor Norby",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 100.6,
+   "maxEv": 105.8,
+   "barrelPct": 7.58,
+   "contactPct": 74.89,
+   "chasePct": 29.15
+  }
+ },
+ {
+  "id": 681624,
+  "name": "Andy Pages",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 104.34,
+   "maxEv": 109.2,
+   "barrelPct": 4.29,
+   "contactPct": 77.78,
+   "chasePct": 32.2
+  }
+ },
+ {
+  "id": 681715,
+  "name": "Heriberto Hernández",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 104.84,
+   "maxEv": 110.6,
+   "barrelPct": 10.11,
+   "contactPct": 69.14,
+   "chasePct": 24.19
+  }
+ },
+ {
+  "id": 682177,
+  "name": "Daniel Schneemann",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 102.5,
+   "maxEv": 106.4,
+   "barrelPct": 6.52,
+   "contactPct": 64.64,
+   "chasePct": 35.2
+  }
+ },
+ {
+  "id": 682626,
+  "name": "Francisco Alvarez",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 105.64,
+   "maxEv": 112.3,
+   "barrelPct": 15.62,
+   "contactPct": 67.09,
+   "chasePct": 32.1
+  }
+ },
+ {
+  "id": 682657,
+  "name": "Angel Martínez",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 103.09,
+   "maxEv": 108.4,
+   "barrelPct": 5.68,
+   "contactPct": 77.69,
+   "chasePct": 45.57
+  }
+ },
+ {
+  "id": 682663,
+  "name": "Agustín Ramírez",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 107.44,
+   "maxEv": 113.5,
+   "barrelPct": 2.04,
+   "contactPct": 69.43,
+   "chasePct": 26.35
+  }
+ },
+ {
+  "id": 682829,
+  "name": "Elly De La Cruz",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 110.8,
+   "maxEv": 115.7,
+   "barrelPct": 15.05,
+   "contactPct": 73.06,
+   "chasePct": 25.97
+  }
+ },
+ {
+  "id": 682928,
+  "name": "CJ Abrams",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 104.22,
+   "maxEv": 109.8,
+   "barrelPct": 13.92,
+   "contactPct": 69.57,
+   "chasePct": 38.6
+  }
+ },
+ {
+  "id": 682985,
+  "name": "Riley Greene",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 108.9,
+   "maxEv": 112.0,
+   "barrelPct": 15.0,
+   "contactPct": 77.08,
+   "chasePct": 23.66
+  }
+ },
+ {
+  "id": 682998,
+  "name": "Corbin Carroll",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 105.65,
+   "maxEv": 111.8,
+   "barrelPct": 10.38,
+   "contactPct": 72.82,
+   "chasePct": 29.46
+  }
+ },
+ {
+  "id": 683002,
+  "name": "Gunnar Henderson",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 105.2,
+   "maxEv": 111.2,
+   "barrelPct": 4.0,
+   "contactPct": 80.88,
+   "chasePct": 30.2
+  }
+ },
+ {
+  "id": 683011,
+  "name": "Anthony Volpe",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 102.56,
+   "maxEv": 107.2,
+   "barrelPct": 5.77,
+   "contactPct": 74.83,
+   "chasePct": 23.13
+  }
+ },
+ {
+  "id": 683083,
+  "name": "Nasim Nuñez",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 99.37,
+   "maxEv": 105.8,
+   "barrelPct": 0.0,
+   "contactPct": 82.87,
+   "chasePct": 30.29
+  }
+ },
+ {
+  "id": 683146,
+  "name": "Brett Baty",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 106.7,
+   "maxEv": 110.6,
+   "barrelPct": 10.96,
+   "contactPct": 73.27,
+   "chasePct": 28.78
+  }
+ },
+ {
+  "id": 683357,
+  "name": "Owen Caissie",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 108.75,
+   "maxEv": 112.6,
+   "barrelPct": 13.04,
+   "contactPct": 71.71,
+   "chasePct": 24.23
+  }
+ },
+ {
+  "id": 683734,
+  "name": "Andrew Vaughn",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 104.9,
+   "maxEv": 111.6,
+   "barrelPct": 5.88,
+   "contactPct": 81.97,
+   "chasePct": 23.31
+  }
+ },
+ {
+  "id": 683737,
+  "name": "Michael Busch",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 101.4,
+   "maxEv": 108.5,
+   "barrelPct": 7.21,
+   "contactPct": 74.84,
+   "chasePct": 25.56
+  }
+ },
+ {
+  "id": 683748,
+  "name": "Victor Mesa Jr.",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 104.58,
+   "maxEv": 108.4,
+   "barrelPct": 8.51,
+   "contactPct": 76.92,
+   "chasePct": 36.11
+  }
+ },
+ {
+  "id": 683766,
+  "name": "Christian Koss",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 100.74,
+   "maxEv": 107.1,
+   "barrelPct": 2.5,
+   "contactPct": 70.34,
+   "chasePct": 34.86
+  }
+ },
+ {
+  "id": 683953,
+  "name": "Travis Bazzana",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 102.93,
+   "maxEv": 105.5,
+   "barrelPct": 6.12,
+   "contactPct": 76.58,
+   "chasePct": 28.01
+  }
+ },
+ {
+  "id": 685133,
+  "name": "Wade Meckler",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 101.0,
+   "maxEv": 105.8,
+   "barrelPct": 2.78,
+   "contactPct": 80.0,
+   "chasePct": 24.21
+  }
+ },
+ {
+  "id": 686217,
+  "name": "Sal Frelick",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 98.85,
+   "maxEv": 104.0,
+   "barrelPct": 1.52,
+   "contactPct": 93.1,
+   "chasePct": 24.72
+  }
+ },
+ {
+  "id": 686469,
+  "name": "Vinnie Pasquantino",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 104.39,
+   "maxEv": 107.9,
+   "barrelPct": 9.76,
+   "contactPct": 86.14,
+   "chasePct": 31.67
+  }
+ },
+ {
+  "id": 686527,
+  "name": "Dominic Canzone",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 107.1,
+   "maxEv": 114.1,
+   "barrelPct": 9.68,
+   "contactPct": 76.39,
+   "chasePct": 30.58
+  }
+ },
+ {
+  "id": 686555,
+  "name": "Isaac Collins",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 102.92,
+   "maxEv": 108.3,
+   "barrelPct": 1.45,
+   "contactPct": 81.01,
+   "chasePct": 23.04
+  }
+ },
+ {
+  "id": 686611,
+  "name": "Dylan Crews",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 106.12,
+   "maxEv": 109.6,
+   "barrelPct": 8.62,
+   "contactPct": 76.92,
+   "chasePct": 32.62
+  }
+ },
+ {
+  "id": 686681,
+  "name": "Michael Massey",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 102.4,
+   "maxEv": 107.2,
+   "barrelPct": 8.33,
+   "contactPct": 86.4,
+   "chasePct": 35.82
+  }
+ },
+ {
+  "id": 686765,
+  "name": "Nick Sogard",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 102.07,
+   "maxEv": 104.8,
+   "barrelPct": 6.82,
+   "contactPct": 79.81,
+   "chasePct": 24.09
+  }
+ },
+ {
+  "id": 686780,
+  "name": "Pedro Pagés",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 103.51,
+   "maxEv": 108.9,
+   "barrelPct": 4.76,
+   "contactPct": 70.75,
+   "chasePct": 40.13
+  }
+ },
+ {
+  "id": 686797,
+  "name": "Brooks Lee",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 99.69,
+   "maxEv": 104.6,
+   "barrelPct": 1.96,
+   "contactPct": 81.2,
+   "chasePct": 34.91
+  }
+ },
+ {
+  "id": 686948,
+  "name": "Drake Baldwin",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 105.78,
+   "maxEv": 112.8,
+   "barrelPct": 14.75,
+   "contactPct": 71.39,
+   "chasePct": 31.09
+  }
+ },
+ {
+  "id": 687093,
+  "name": "Vaughn Grissom",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 102.88,
+   "maxEv": 110.0,
+   "barrelPct": 4.42,
+   "contactPct": 84.42,
+   "chasePct": 29.37
+  }
+ },
+ {
+  "id": 687263,
+  "name": "Zach Neto",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 104.28,
+   "maxEv": 109.6,
+   "barrelPct": 12.95,
+   "contactPct": 72.62,
+   "chasePct": 36.11
+  }
+ },
+ {
+  "id": 687401,
+  "name": "Joey Ortiz",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 104.28,
+   "maxEv": 110.8,
+   "barrelPct": 6.9,
+   "contactPct": 79.63,
+   "chasePct": 34.64
+  }
+ },
+ {
+  "id": 687462,
+  "name": "Spencer Horwitz",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 101.3,
+   "maxEv": 104.3,
+   "barrelPct": 4.92,
+   "contactPct": 81.17,
+   "chasePct": 25.25
+  }
+ },
+ {
+  "id": 687551,
+  "name": "Drew Gilbert",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 101.8,
+   "maxEv": 108.0,
+   "barrelPct": 3.33,
+   "contactPct": 83.22,
+   "chasePct": 23.71
+  }
+ },
+ {
+  "id": 687637,
+  "name": "Dylan Beavers",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 104.89,
+   "maxEv": 107.1,
+   "barrelPct": 8.62,
+   "contactPct": 78.18,
+   "chasePct": 24.19
+  }
+ },
+ {
+  "id": 687859,
+  "name": "Troy Johnston",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 102.78,
+   "maxEv": 106.2,
+   "barrelPct": 0.0,
+   "contactPct": 77.71,
+   "chasePct": 35.12
+  }
+ },
+ {
+  "id": 687952,
+  "name": "Christian Encarnacion-Strand",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 105.43,
+   "maxEv": 109.3,
+   "barrelPct": 9.52,
+   "contactPct": 74.81,
+   "chasePct": 55.04
+  }
+ },
+ {
+  "id": 688363,
+  "name": "Graham Pauley",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 99.91,
+   "maxEv": 103.3,
+   "barrelPct": 0.0,
+   "contactPct": 81.48,
+   "chasePct": 31.86
+  }
+ },
+ {
+  "id": 689414,
+  "name": "Liam Hicks",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 100.36,
+   "maxEv": 106.5,
+   "barrelPct": 3.39,
+   "contactPct": 93.78,
+   "chasePct": 26.36
+  }
+ },
+ {
+  "id": 690993,
+  "name": "Colt Keith",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 102.36,
+   "maxEv": 107.9,
+   "barrelPct": 1.49,
+   "contactPct": 85.42,
+   "chasePct": 25.9
+  }
+ },
+ {
+  "id": 691016,
+  "name": "Tyler Soderstrom",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 107.08,
+   "maxEv": 113.2,
+   "barrelPct": 7.79,
+   "contactPct": 79.7,
+   "chasePct": 24.18
+  }
+ },
+ {
+  "id": 691023,
+  "name": "Jordan Walker",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 110.92,
+   "maxEv": 115.0,
+   "barrelPct": 10.31,
+   "contactPct": 65.97,
+   "chasePct": 40.2
+  }
+ },
+ {
+  "id": 691026,
+  "name": "Masyn Winn",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 104.14,
+   "maxEv": 107.3,
+   "barrelPct": 2.25,
+   "contactPct": 80.09,
+   "chasePct": 23.55
+  }
+ },
+ {
+  "id": 691406,
+  "name": "Junior Caminero",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 109.66,
+   "maxEv": 116.9,
+   "barrelPct": 6.56,
+   "contactPct": 77.08,
+   "chasePct": 34.16
+  }
+ },
+ {
+  "id": 691458,
+  "name": "Blaze Jordan",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 102.82,
+   "maxEv": 106.4,
+   "barrelPct": 7.5,
+   "contactPct": 77.0,
+   "chasePct": 38.14
+  }
+ },
+ {
+  "id": 691594,
+  "name": "Javier Sanoja",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 102.1,
+   "maxEv": 108.4,
+   "barrelPct": 0.0,
+   "contactPct": 86.96,
+   "chasePct": 39.41
+  }
+ },
+ {
+  "id": 691718,
+  "name": "Pete Crow-Armstrong",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 105.6,
+   "maxEv": 111.5,
+   "barrelPct": 9.01,
+   "contactPct": 74.74,
+   "chasePct": 33.89
+  }
+ },
+ {
+  "id": 691720,
+  "name": "Kyle Karros",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 103.9,
+   "maxEv": 109.1,
+   "barrelPct": 6.9,
+   "contactPct": 76.59,
+   "chasePct": 23.05
+  }
+ },
+ {
+  "id": 691723,
+  "name": "Coby Mayo",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 107.3,
+   "maxEv": 111.2,
+   "barrelPct": 10.29,
+   "contactPct": 66.51,
+   "chasePct": 34.25
+  }
+ },
+ {
+  "id": 691777,
+  "name": "Max Muncy",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 104.34,
+   "maxEv": 107.9,
+   "barrelPct": 4.0,
+   "contactPct": 69.66,
+   "chasePct": 33.33
+  }
+ },
+ {
+  "id": 691781,
+  "name": "Brady House",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 108.73,
+   "maxEv": 113.4,
+   "barrelPct": 5.0,
+   "contactPct": 71.17,
+   "chasePct": 29.6
+  }
+ },
+ {
+  "id": 691785,
+  "name": "Marcelo Mayer",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 103.21,
+   "maxEv": 108.5,
+   "barrelPct": 6.82,
+   "contactPct": 77.48,
+   "chasePct": 22.69
+  }
+ },
+ {
+  "id": 691788,
+  "name": "Joe Mack",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 102.46,
+   "maxEv": 108.7,
+   "barrelPct": 8.47,
+   "contactPct": 75.95,
+   "chasePct": 30.72
+  }
+ },
+ {
+  "id": 693304,
+  "name": "Nick Gonzales",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 99.78,
+   "maxEv": 105.5,
+   "barrelPct": 1.15,
+   "contactPct": 78.34,
+   "chasePct": 31.93
+  }
+ },
+ {
+  "id": 693307,
+  "name": "Dillon Dingler",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 104.96,
+   "maxEv": 110.8,
+   "barrelPct": 10.23,
+   "contactPct": 78.09,
+   "chasePct": 34.15
+  }
+ },
+ {
+  "id": 694192,
+  "name": "Jackson Chourio",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 105.85,
+   "maxEv": 110.9,
+   "barrelPct": 12.22,
+   "contactPct": 75.85,
+   "chasePct": 32.35
+  }
+ },
+ {
+  "id": 694203,
+  "name": "Denzer Guzman",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 102.6,
+   "maxEv": 106.6,
+   "barrelPct": 3.92,
+   "contactPct": 77.59,
+   "chasePct": 32.75
+  }
+ },
+ {
+  "id": 694208,
+  "name": "Moisés Ballesteros",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 103.91,
+   "maxEv": 107.5,
+   "barrelPct": 3.33,
+   "contactPct": 72.73,
+   "chasePct": 38.43
+  }
+ },
+ {
+  "id": 694212,
+  "name": "Samuel Basallo",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 107.87,
+   "maxEv": 112.5,
+   "barrelPct": 15.48,
+   "contactPct": 71.9,
+   "chasePct": 40.58
+  }
+ },
+ {
+  "id": 694249,
+  "name": "Cole Carrigg",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 102.8,
+   "maxEv": 108.4,
+   "barrelPct": 3.77,
+   "contactPct": 78.87,
+   "chasePct": 31.55
+  }
+ },
+ {
+  "id": 694374,
+  "name": "Tim Tawa",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 103.26,
+   "maxEv": 107.8,
+   "barrelPct": 6.9,
+   "contactPct": 73.01,
+   "chasePct": 34.48
+  }
+ },
+ {
+  "id": 694384,
+  "name": "Nolan Schanuel",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 100.88,
+   "maxEv": 105.1,
+   "barrelPct": 2.75,
+   "contactPct": 89.08,
+   "chasePct": 26.57
+  }
+ },
+ {
+  "id": 694497,
+  "name": "Evan Carter",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 101.9,
+   "maxEv": 105.2,
+   "barrelPct": 3.49,
+   "contactPct": 75.54,
+   "chasePct": 22.94
+  }
+ },
+ {
+  "id": 694671,
+  "name": "Wyatt Langford",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 105.4,
+   "maxEv": 108.3,
+   "barrelPct": 8.64,
+   "contactPct": 75.53,
+   "chasePct": 26.77
+  }
+ },
+ {
+  "id": 695506,
+  "name": "Jac Caglianone",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 110.08,
+   "maxEv": 115.3,
+   "barrelPct": 10.0,
+   "contactPct": 71.68,
+   "chasePct": 42.17
+  }
+ },
+ {
+  "id": 695578,
+  "name": "James Wood",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 109.7,
+   "maxEv": 115.1,
+   "barrelPct": 19.74,
+   "contactPct": 79.58,
+   "chasePct": 16.02
+  }
+ },
+ {
+  "id": 695600,
+  "name": "Carter Jensen",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 108.4,
+   "maxEv": 111.2,
+   "barrelPct": 15.29,
+   "contactPct": 73.85,
+   "chasePct": 26.04
+  }
+ },
+ {
+  "id": 695657,
+  "name": "Colson Montgomery",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 106.24,
+   "maxEv": 109.7,
+   "barrelPct": 12.33,
+   "contactPct": 63.89,
+   "chasePct": 31.96
+  }
+ },
+ {
+  "id": 695731,
+  "name": "Braden Montgomery",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 104.96,
+   "maxEv": 109.0,
+   "barrelPct": 3.85,
+   "contactPct": 73.26,
+   "chasePct": 27.54
+  }
+ },
+ {
+  "id": 695734,
+  "name": "Daylen Lile",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 102.84,
+   "maxEv": 106.9,
+   "barrelPct": 8.05,
+   "contactPct": 81.74,
+   "chasePct": 36.08
+  }
+ },
+ {
+  "id": 696030,
+  "name": "Alejandro Osuna",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 104.29,
+   "maxEv": 107.7,
+   "barrelPct": 0.0,
+   "contactPct": 83.78,
+   "chasePct": 27.52
+  }
+ },
+ {
+  "id": 696100,
+  "name": "Hunter Goodman",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 107.14,
+   "maxEv": 111.4,
+   "barrelPct": 17.72,
+   "contactPct": 68.34,
+   "chasePct": 36.69
+  }
+ },
+ {
+  "id": 696285,
+  "name": "Jacob Young",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 102.76,
+   "maxEv": 106.8,
+   "barrelPct": 9.38,
+   "contactPct": 78.52,
+   "chasePct": 27.75
+  }
+ },
+ {
+  "id": 700250,
+  "name": "Ben Rice",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 105.08,
+   "maxEv": 110.2,
+   "barrelPct": 14.16,
+   "contactPct": 73.95,
+   "chasePct": 27.68
+  }
+ },
+ {
+  "id": 700932,
+  "name": "Kyle Manzardo",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 101.4,
+   "maxEv": 108.4,
+   "barrelPct": 8.2,
+   "contactPct": 71.57,
+   "chasePct": 31.33
+  }
+ },
+ {
+  "id": 701358,
+  "name": "Cam Smith",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 105.9,
+   "maxEv": 112.3,
+   "barrelPct": 7.22,
+   "contactPct": 69.36,
+   "chasePct": 30.87
+  }
+ },
+ {
+  "id": 701398,
+  "name": "Sal Stewart",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 105.06,
+   "maxEv": 110.2,
+   "barrelPct": 9.24,
+   "contactPct": 76.5,
+   "chasePct": 34.46
+  }
+ },
+ {
+  "id": 701538,
+  "name": "Jackson Merrill",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 105.0,
+   "maxEv": 109.0,
+   "barrelPct": 9.82,
+   "contactPct": 74.62,
+   "chasePct": 35.31
+  }
+ },
+ {
+  "id": 701675,
+  "name": "Nathan Church",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 100.48,
+   "maxEv": 105.6,
+   "barrelPct": 4.6,
+   "contactPct": 81.74,
+   "chasePct": 43.32
+  }
+ },
+ {
+  "id": 701678,
+  "name": "Hao-Yu Lee",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 101.58,
+   "maxEv": 108.9,
+   "barrelPct": 7.46,
+   "contactPct": 82.44,
+   "chasePct": 23.26
+  }
+ },
+ {
+  "id": 701762,
+  "name": "Nick Kurtz",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 109.88,
+   "maxEv": 115.1,
+   "barrelPct": 13.85,
+   "contactPct": 69.23,
+   "chasePct": 23.92
+  }
+ },
+ {
+  "id": 701807,
+  "name": "Carson Benge",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 104.05,
+   "maxEv": 109.8,
+   "barrelPct": 8.62,
+   "contactPct": 81.12,
+   "chasePct": 28.41
+  }
+ },
+ {
+  "id": 702222,
+  "name": "Justin Crawford",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 100.3,
+   "maxEv": 109.2,
+   "barrelPct": 0.0,
+   "contactPct": 83.06,
+   "chasePct": 40.17
+  }
+ },
+ {
+  "id": 702284,
+  "name": "Cole Young",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 101.73,
+   "maxEv": 107.0,
+   "barrelPct": 7.63,
+   "contactPct": 81.6,
+   "chasePct": 32.03
+  }
+ },
+ {
+  "id": 702332,
+  "name": "Caleb Durbin",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 98.17,
+   "maxEv": 107.9,
+   "barrelPct": 2.13,
+   "contactPct": 86.92,
+   "chasePct": 23.73
+  }
+ },
+ {
+  "id": 702616,
+  "name": "Jackson Holliday",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 102.67,
+   "maxEv": 105.8,
+   "barrelPct": 11.29,
+   "contactPct": 75.8,
+   "chasePct": 24.46
+  }
+ },
+ {
+  "id": 703607,
+  "name": "Henry Bolte",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 110.22,
+   "maxEv": 113.6,
+   "barrelPct": 4.55,
+   "contactPct": 71.15,
+   "chasePct": 29.13
+  }
+ },
+ {
+  "id": 800050,
+  "name": "Chase DeLauter",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 107.41,
+   "maxEv": 110.8,
+   "barrelPct": 8.33,
+   "contactPct": 87.45,
+   "chasePct": 25.31
+  }
+ },
+ {
+  "id": 802139,
+  "name": "JJ Wetherholt",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 102.33,
+   "maxEv": 106.4,
+   "barrelPct": 7.14,
+   "contactPct": 79.84,
+   "chasePct": 19.93
+  }
+ },
+ {
+  "id": 802415,
+  "name": "Chandler Simpson",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 96.52,
+   "maxEv": 106.8,
+   "barrelPct": 0.0,
+   "contactPct": 89.29,
+   "chasePct": 30.17
+  }
+ },
+ {
+  "id": 803011,
+  "name": "Sam Antonacci",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 102.2,
+   "maxEv": 105.1,
+   "barrelPct": 4.44,
+   "contactPct": 84.83,
+   "chasePct": 22.57
+  }
+ },
+ {
+  "id": 805300,
+  "name": "Jakob Marsee",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 103.68,
+   "maxEv": 110.9,
+   "barrelPct": 4.76,
+   "contactPct": 81.29,
+   "chasePct": 25.48
+  }
+ },
+ {
+  "id": 805367,
+  "name": "Chase Meidroth",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 99.54,
+   "maxEv": 104.9,
+   "barrelPct": 5.68,
+   "contactPct": 81.06,
+   "chasePct": 27.95
+  }
+ },
+ {
+  "id": 805779,
+  "name": "Jacob Wilson",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 98.48,
+   "maxEv": 105.4,
+   "barrelPct": 2.6,
+   "contactPct": 89.33,
+   "chasePct": 39.31
+  }
+ },
+ {
+  "id": 805808,
+  "name": "Kevin McGonigle",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 100.65,
+   "maxEv": 109.5,
+   "barrelPct": 5.26,
+   "contactPct": 86.78,
+   "chasePct": 20.11
+  }
+ },
+ {
+  "id": 805811,
+  "name": "Bryce Eldridge",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 105.7,
+   "maxEv": 111.6,
+   "barrelPct": 10.0,
+   "contactPct": 76.5,
+   "chasePct": 22.98
+  }
+ },
+ {
+  "id": 805999,
+  "name": "A.J. Ewing",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 104.55,
+   "maxEv": 110.5,
+   "barrelPct": 11.9,
+   "contactPct": 76.23,
+   "chasePct": 23.02
+  }
+ },
+ {
+  "id": 806198,
+  "name": "Cooper Pratt",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 101.7,
+   "maxEv": 103.0,
+   "barrelPct": 3.92,
+   "contactPct": 79.69,
+   "chasePct": 28.12
+  }
+ },
+ {
+  "id": 807712,
+  "name": "Luke Keaschall",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 102.28,
+   "maxEv": 105.1,
+   "barrelPct": 2.67,
+   "contactPct": 81.05,
+   "chasePct": 22.98
+  }
+ },
+ {
+  "id": 807799,
+  "name": "Masataka Yoshida",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 103.65,
+   "maxEv": 108.3,
+   "barrelPct": 1.79,
+   "contactPct": 82.61,
+   "chasePct": 28.57
+  }
+ },
+ {
+  "id": 808959,
+  "name": "Munetaka Murakami",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 106.2,
+   "maxEv": 113.0,
+   "barrelPct": 16.98,
+   "contactPct": 56.16,
+   "chasePct": 24.31
+  }
+ },
+ {
+  "id": 808982,
+  "name": "Jung Hoo Lee",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 100.8,
+   "maxEv": 107.6,
+   "barrelPct": 3.01,
+   "contactPct": 90.87,
+   "chasePct": 29.89
+  }
+ },
+ {
+  "id": 810938,
+  "name": "Ben Williamson",
+  "kind": "hitter",
+  "metrics": {
+   "ev90": 101.96,
+   "maxEv": 107.0,
+   "barrelPct": 1.85,
+   "contactPct": 81.97,
+   "chasePct": 28.47
+  }
+ },
+ {
+  "id": 453286,
+  "name": "Max Scherzer",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 92.6,
+   "fbVeloMax": 94.4,
+   "ivb": 15.71,
+   "hbAbs": 8.98,
+   "spinRate": 2289.55,
+   "vaa": -4.91,
+   "extension": 6.17,
+   "whiffPct": 16.0,
+   "zonePct": 48.17
+  }
+ },
+ {
+  "id": 489446,
+  "name": "Kirby Yates",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 90.89,
+   "fbVeloMax": 92.9,
+   "ivb": 12.92,
+   "hbAbs": 14.03,
+   "spinRate": 2316.07,
+   "vaa": -4.36,
+   "extension": 6.06,
+   "whiffPct": 18.05,
+   "zonePct": 47.84
+  }
+ },
+ {
+  "id": 518585,
+  "name": "Fernando Cruz",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 93.12,
+   "fbVeloMax": 94.9,
+   "ivb": 17.21,
+   "hbAbs": 5.07,
+   "spinRate": 2217.39,
+   "vaa": -5.34,
+   "extension": 6.86,
+   "whiffPct": 35.14,
+   "zonePct": 40.62
+  }
+ },
+ {
+  "id": 518876,
+  "name": "Merrill Kelly",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 91.98,
+   "fbVeloMax": 94.6,
+   "ivb": 14.52,
+   "hbAbs": 9.34,
+   "spinRate": 2357.19,
+   "vaa": -4.71,
+   "extension": 6.07,
+   "whiffPct": 24.41,
+   "zonePct": 40.78
+  }
+ },
+ {
+  "id": 518886,
+  "name": "Craig Kimbrel",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 93.77,
+   "fbVeloMax": 96.3,
+   "ivb": 14.39,
+   "hbAbs": 11.78,
+   "spinRate": 2279.6,
+   "vaa": -3.55,
+   "extension": 6.72,
+   "whiffPct": 13.93,
+   "zonePct": 41.2
+  }
+ },
+ {
+  "id": 519141,
+  "name": "Drew Pomeranz",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 92.23,
+   "fbVeloMax": 94.3,
+   "ivb": 18.54,
+   "hbAbs": 2.95,
+   "spinRate": 2585.97,
+   "vaa": -4.89,
+   "extension": 5.77,
+   "whiffPct": 11.69,
+   "zonePct": 48.72
+  }
+ },
+ {
+  "id": 519242,
+  "name": "Chris Sale",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 96.12,
+   "fbVeloMax": 100.1,
+   "ivb": 9.61,
+   "hbAbs": 14.14,
+   "spinRate": 2347.58,
+   "vaa": -4.13,
+   "extension": 6.65,
+   "whiffPct": 28.92,
+   "zonePct": 50.16
+  }
+ },
+ {
+  "id": 543037,
+  "name": "Gerrit Cole",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 96.96,
+   "fbVeloMax": 99.6,
+   "ivb": 16.36,
+   "hbAbs": 9.56,
+   "spinRate": 2308.96,
+   "vaa": -4.85,
+   "extension": 6.31,
+   "whiffPct": 17.52,
+   "zonePct": 53.82
+  }
+ },
+ {
+  "id": 543135,
+  "name": "Nathan Eovaldi",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 94.12,
+   "fbVeloMax": 97.9,
+   "ivb": 13.22,
+   "hbAbs": 11.62,
+   "spinRate": 2155.98,
+   "vaa": -5.04,
+   "extension": 6.81,
+   "whiffPct": 29.55,
+   "zonePct": 47.02
+  }
+ },
+ {
+  "id": 543243,
+  "name": "Sonny Gray",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 92.23,
+   "fbVeloMax": 93.9,
+   "ivb": 10.85,
+   "hbAbs": 1.91,
+   "spinRate": 2479.63,
+   "vaa": -5.21,
+   "extension": 6.42,
+   "whiffPct": 20.34,
+   "zonePct": 47.75
+  }
+ },
+ {
+  "id": 544150,
+  "name": "Albert Suárez",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 93.61,
+   "fbVeloMax": 95.8,
+   "ivb": 16.79,
+   "hbAbs": 5.23,
+   "spinRate": 2303.26,
+   "vaa": -5.08,
+   "extension": 6.54,
+   "whiffPct": 21.85,
+   "zonePct": 42.31
+  }
+ },
+ {
+  "id": 547179,
+  "name": "Michael Lorenzen",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 93.53,
+   "fbVeloMax": 96.5,
+   "ivb": 13.92,
+   "hbAbs": 10.26,
+   "spinRate": 2382.01,
+   "vaa": -4.84,
+   "extension": 5.84,
+   "whiffPct": 18.18,
+   "zonePct": 44.77
+  }
+ },
+ {
+  "id": 547973,
+  "name": "Aroldis Chapman",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 97.12,
+   "fbVeloMax": 101.3,
+   "ivb": 18.08,
+   "hbAbs": 2.52,
+   "spinRate": 2415.83,
+   "vaa": -5.02,
+   "extension": 7.14,
+   "whiffPct": 32.04,
+   "zonePct": 43.16
+  }
+ },
+ {
+  "id": 554430,
+  "name": "Zack Wheeler",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 95.08,
+   "fbVeloMax": 97.2,
+   "ivb": 14.07,
+   "hbAbs": 11.09,
+   "spinRate": 2431.55,
+   "vaa": -3.86,
+   "extension": 7.3,
+   "whiffPct": 28.54,
+   "zonePct": 42.35
+  }
+ },
+ {
+  "id": 571510,
+  "name": "Matthew Boyd",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 92.9,
+   "fbVeloMax": 95.9,
+   "ivb": 11.54,
+   "hbAbs": 14.92,
+   "spinRate": 2336.79,
+   "vaa": -4.89,
+   "extension": 6.29,
+   "whiffPct": 20.71,
+   "zonePct": 47.83
+  }
+ },
+ {
+  "id": 572955,
+  "name": "Pierce Johnson",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 95.6,
+   "fbVeloMax": 97.8,
+   "ivb": 16.09,
+   "hbAbs": 9.5,
+   "spinRate": 2336.89,
+   "vaa": -4.82,
+   "extension": 5.74,
+   "whiffPct": 23.19,
+   "zonePct": 50.67
+  }
+ },
+ {
+  "id": 573204,
+  "name": "Caleb Thielbar",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 93.27,
+   "fbVeloMax": 95.6,
+   "ivb": 19.3,
+   "hbAbs": 4.45,
+   "spinRate": 2294.91,
+   "vaa": -4.67,
+   "extension": 6.2,
+   "whiffPct": 23.3,
+   "zonePct": 44.72
+  }
+ },
+ {
+  "id": 579328,
+  "name": "Yusei Kikuchi",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 95.65,
+   "fbVeloMax": 98.3,
+   "ivb": 14.43,
+   "hbAbs": 6.35,
+   "spinRate": 2221.34,
+   "vaa": -4.84,
+   "extension": 6.78,
+   "whiffPct": 20.25,
+   "zonePct": 52.25
+  }
+ },
+ {
+  "id": 592332,
+  "name": "Kevin Gausman",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 94.16,
+   "fbVeloMax": 96.9,
+   "ivb": 16.86,
+   "hbAbs": 10.9,
+   "spinRate": 2317.68,
+   "vaa": -4.9,
+   "extension": 6.74,
+   "whiffPct": 27.13,
+   "zonePct": 44.24
+  }
+ },
+ {
+  "id": 592662,
+  "name": "Robbie Ray",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 92.72,
+   "fbVeloMax": 95.2,
+   "ivb": 16.59,
+   "hbAbs": 9.19,
+   "spinRate": 2320.21,
+   "vaa": -4.34,
+   "extension": 6.28,
+   "whiffPct": 22.59,
+   "zonePct": 42.53
+  }
+ },
+ {
+  "id": 592773,
+  "name": "Ryne Stanek",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 97.8,
+   "fbVeloMax": 99.7,
+   "ivb": 17.7,
+   "hbAbs": 9.06,
+   "spinRate": 2336.86,
+   "vaa": -5.02,
+   "extension": 5.96,
+   "whiffPct": 29.08,
+   "zonePct": 47.47
+  }
+ },
+ {
+  "id": 593958,
+  "name": "Eduardo Rodriguez",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 92.0,
+   "fbVeloMax": 95.4,
+   "ivb": 16.2,
+   "hbAbs": 6.34,
+   "spinRate": 2296.5,
+   "vaa": -4.89,
+   "extension": 6.34,
+   "whiffPct": 19.87,
+   "zonePct": 47.01
+  }
+ },
+ {
+  "id": 594798,
+  "name": "Jacob deGrom",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 97.16,
+   "fbVeloMax": 99.5,
+   "ivb": 16.63,
+   "hbAbs": 7.98,
+   "spinRate": 2465.24,
+   "vaa": -4.24,
+   "extension": 6.67,
+   "whiffPct": 31.55,
+   "zonePct": 45.88
+  }
+ },
+ {
+  "id": 595345,
+  "name": "Steven Okert",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 91.14,
+   "fbVeloMax": 94.1,
+   "ivb": 15.66,
+   "hbAbs": 7.35,
+   "spinRate": 2219.74,
+   "vaa": -4.81,
+   "extension": 6.26,
+   "whiffPct": 28.29,
+   "zonePct": 51.16
+  }
+ },
+ {
+  "id": 605288,
+  "name": "Adrian Houser",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 95.39,
+   "fbVeloMax": 98.0,
+   "ivb": 14.63,
+   "hbAbs": 9.3,
+   "spinRate": 2288.88,
+   "vaa": -4.91,
+   "extension": 6.71,
+   "whiffPct": 17.08,
+   "zonePct": 48.11
+  }
+ },
+ {
+  "id": 605400,
+  "name": "Aaron Nola",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 91.83,
+   "fbVeloMax": 95.2,
+   "ivb": 14.95,
+   "hbAbs": 13.03,
+   "spinRate": 2372.81,
+   "vaa": -4.2,
+   "extension": 6.82,
+   "whiffPct": 21.54,
+   "zonePct": 46.61
+  }
+ },
+ {
+  "id": 605483,
+  "name": "Blake Snell",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 95.8,
+   "fbVeloMax": 97.8,
+   "ivb": 18.93,
+   "hbAbs": 5.84,
+   "spinRate": 2467.35,
+   "vaa": -4.88,
+   "extension": 6.77,
+   "whiffPct": 31.96,
+   "zonePct": 43.12
+  }
+ },
+ {
+  "id": 605488,
+  "name": "Jeffrey Springs",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 91.28,
+   "fbVeloMax": 93.8,
+   "ivb": 17.11,
+   "hbAbs": 10.05,
+   "spinRate": 2126.17,
+   "vaa": -4.98,
+   "extension": 6.6,
+   "whiffPct": 20.43,
+   "zonePct": 46.47
+  }
+ },
+ {
+  "id": 605540,
+  "name": "Brandon Woodruff",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 91.41,
+   "fbVeloMax": 95.7,
+   "ivb": 18.24,
+   "hbAbs": 6.09,
+   "spinRate": 2320.56,
+   "vaa": -4.94,
+   "extension": 6.49,
+   "whiffPct": 23.23,
+   "zonePct": 54.45
+  }
+ },
+ {
+  "id": 607067,
+  "name": "Colin Rea",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 93.43,
+   "fbVeloMax": 96.1,
+   "ivb": 13.3,
+   "hbAbs": 8.66,
+   "spinRate": 2173.17,
+   "vaa": -4.57,
+   "extension": 6.69,
+   "whiffPct": 18.18,
+   "zonePct": 47.7
+  }
+ },
+ {
+  "id": 607074,
+  "name": "Carlos Rodón",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 94.05,
+   "fbVeloMax": 97.0,
+   "ivb": 18.14,
+   "hbAbs": 7.9,
+   "spinRate": 2372.91,
+   "vaa": -5.07,
+   "extension": 6.15,
+   "whiffPct": 24.85,
+   "zonePct": 43.89
+  }
+ },
+ {
+  "id": 607536,
+  "name": "Kyle Freeland",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 91.54,
+   "fbVeloMax": 94.2,
+   "ivb": 13.34,
+   "hbAbs": 6.6,
+   "spinRate": 2401.56,
+   "vaa": -5.04,
+   "extension": 6.58,
+   "whiffPct": 16.08,
+   "zonePct": 51.51
+  }
+ },
+ {
+  "id": 607625,
+  "name": "Seth Lugo",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 91.42,
+   "fbVeloMax": 94.8,
+   "ivb": 15.37,
+   "hbAbs": 8.8,
+   "spinRate": 2273.19,
+   "vaa": -4.75,
+   "extension": 6.01,
+   "whiffPct": 18.12,
+   "zonePct": 53.4
+  }
+ },
+ {
+  "id": 608331,
+  "name": "Max Fried",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 94.01,
+   "fbVeloMax": 98.0,
+   "ivb": 16.21,
+   "hbAbs": 4.71,
+   "spinRate": 2109.66,
+   "vaa": -4.86,
+   "extension": 6.6,
+   "whiffPct": 17.86,
+   "zonePct": 47.88
+  }
+ },
+ {
+  "id": 608337,
+  "name": "Lucas Giolito",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 90.77,
+   "fbVeloMax": 93.6,
+   "ivb": 17.82,
+   "hbAbs": 6.77,
+   "spinRate": 2146.13,
+   "vaa": -5.32,
+   "extension": 6.97,
+   "whiffPct": 21.0,
+   "zonePct": 47.68
+  }
+ },
+ {
+  "id": 608372,
+  "name": "Tomoyuki Sugano",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 92.65,
+   "fbVeloMax": 95.7,
+   "ivb": 14.26,
+   "hbAbs": 5.84,
+   "spinRate": 2420.49,
+   "vaa": -5.23,
+   "extension": 6.27,
+   "whiffPct": 23.17,
+   "zonePct": 46.45
+  }
+ },
+ {
+  "id": 608379,
+  "name": "Michael Wacha",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 93.45,
+   "fbVeloMax": 97.8,
+   "ivb": 18.03,
+   "hbAbs": 5.82,
+   "spinRate": 2165.55,
+   "vaa": -5.19,
+   "extension": 6.68,
+   "whiffPct": 24.29,
+   "zonePct": 50.29
+  }
+ },
+ {
+  "id": 608566,
+  "name": "Germán Márquez",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 95.64,
+   "fbVeloMax": 97.9,
+   "ivb": 15.45,
+   "hbAbs": 13.3,
+   "spinRate": 2185.88,
+   "vaa": -5.68,
+   "extension": 5.45,
+   "whiffPct": 20.45,
+   "zonePct": 49.7
+  }
+ },
+ {
+  "id": 608718,
+  "name": "Brent Suter",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 88.4,
+   "fbVeloMax": 97.3,
+   "ivb": 15.33,
+   "hbAbs": 2.34,
+   "spinRate": 2193.01,
+   "vaa": -5.32,
+   "extension": 7.42,
+   "whiffPct": 20.09,
+   "zonePct": 51.63
+  }
+ },
+ {
+  "id": 615698,
+  "name": "Cal Quantrill",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 93.74,
+   "fbVeloMax": 95.5,
+   "ivb": 16.66,
+   "hbAbs": 9.22,
+   "spinRate": 2143.15,
+   "vaa": -4.98,
+   "extension": 6.4,
+   "whiffPct": 17.09,
+   "zonePct": 48.91
+  }
+ },
+ {
+  "id": 621016,
+  "name": "Jose Cuas",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 91.69,
+   "fbVeloMax": 94.8,
+   "ivb": 8.77,
+   "hbAbs": 10.5,
+   "spinRate": 2359.15,
+   "vaa": -3.21,
+   "extension": 6.23,
+   "whiffPct": 23.53,
+   "zonePct": 41.77
+  }
+ },
+ {
+  "id": 621111,
+  "name": "Walker Buehler",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 94.23,
+   "fbVeloMax": 96.6,
+   "ivb": 15.47,
+   "hbAbs": 4.35,
+   "spinRate": 2192.27,
+   "vaa": -4.4,
+   "extension": 6.47,
+   "whiffPct": 16.77,
+   "zonePct": 49.64
+  }
+ },
+ {
+  "id": 622491,
+  "name": "Luis Castillo",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 94.99,
+   "fbVeloMax": 97.8,
+   "ivb": 12.56,
+   "hbAbs": 12.18,
+   "spinRate": 2263.58,
+   "vaa": -4.05,
+   "extension": 5.54,
+   "whiffPct": 17.04,
+   "zonePct": 50.46
+  }
+ },
+ {
+  "id": 622554,
+  "name": "Seranthony Domínguez",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 97.28,
+   "fbVeloMax": 99.3,
+   "ivb": 14.35,
+   "hbAbs": 5.6,
+   "spinRate": 2354.39,
+   "vaa": -4.45,
+   "extension": 6.35,
+   "whiffPct": 24.14,
+   "zonePct": 43.58
+  }
+ },
+ {
+  "id": 623149,
+  "name": "Paul Sewald",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 91.34,
+   "fbVeloMax": 93.0,
+   "ivb": 12.63,
+   "hbAbs": 10.77,
+   "spinRate": 2579.0,
+   "vaa": -3.44,
+   "extension": 6.38,
+   "whiffPct": 28.57,
+   "zonePct": 50.26
+  }
+ },
+ {
+  "id": 623454,
+  "name": "Drew Anderson",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 95.44,
+   "fbVeloMax": 97.9,
+   "ivb": 15.44,
+   "hbAbs": 7.06,
+   "spinRate": 2260.1,
+   "vaa": -4.43,
+   "extension": 6.54,
+   "whiffPct": 25.78,
+   "zonePct": 41.33
+  }
+ },
+ {
+  "id": 624133,
+  "name": "Ranger Suarez",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 90.85,
+   "fbVeloMax": 92.7,
+   "ivb": 12.48,
+   "hbAbs": 4.51,
+   "spinRate": 2021.12,
+   "vaa": -5.57,
+   "extension": 6.1,
+   "whiffPct": 16.81,
+   "zonePct": 44.01
+  }
+ },
+ {
+  "id": 625643,
+  "name": "Reynaldo López",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 93.61,
+   "fbVeloMax": 97.2,
+   "ivb": 16.58,
+   "hbAbs": 6.95,
+   "spinRate": 2028.7,
+   "vaa": -4.75,
+   "extension": 6.53,
+   "whiffPct": 17.89,
+   "zonePct": 48.61
+  }
+ },
+ {
+  "id": 628452,
+  "name": "Raisel Iglesias",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 94.22,
+   "fbVeloMax": 96.4,
+   "ivb": 15.11,
+   "hbAbs": 8.61,
+   "spinRate": 2311.49,
+   "vaa": -4.58,
+   "extension": 6.19,
+   "whiffPct": 31.9,
+   "zonePct": 51.25
+  }
+ },
+ {
+  "id": 640448,
+  "name": "Kyle Finnegan",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 95.99,
+   "fbVeloMax": 97.4,
+   "ivb": 17.57,
+   "hbAbs": 8.03,
+   "spinRate": 2206.39,
+   "vaa": -4.55,
+   "extension": 6.62,
+   "whiffPct": 19.05,
+   "zonePct": 50.22
+  }
+ },
+ {
+  "id": 640455,
+  "name": "Sean Manaea",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 91.15,
+   "fbVeloMax": 95.4,
+   "ivb": 10.35,
+   "hbAbs": 12.91,
+   "spinRate": 2054.91,
+   "vaa": -4.66,
+   "extension": 6.94,
+   "whiffPct": 19.8,
+   "zonePct": 53.52
+  }
+ },
+ {
+  "id": 641302,
+  "name": "Tyler Alexander",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 91.56,
+   "fbVeloMax": 93.2,
+   "ivb": 15.54,
+   "hbAbs": 10.02,
+   "spinRate": 2243.32,
+   "vaa": -4.53,
+   "extension": 6.25,
+   "whiffPct": 19.76,
+   "zonePct": 48.39
+  }
+ },
+ {
+  "id": 641329,
+  "name": "Bryan Baker",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 96.51,
+   "fbVeloMax": 99.1,
+   "ivb": 19.12,
+   "hbAbs": 3.67,
+   "spinRate": 2281.2,
+   "vaa": -5.11,
+   "extension": 6.36,
+   "whiffPct": 20.34,
+   "zonePct": 49.14
+  }
+ },
+ {
+  "id": 641743,
+  "name": "Anthony Kay",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 95.86,
+   "fbVeloMax": 98.0,
+   "ivb": 14.78,
+   "hbAbs": 6.57,
+   "spinRate": 2351.05,
+   "vaa": -4.73,
+   "extension": 5.87,
+   "whiffPct": 23.02,
+   "zonePct": 42.69
+  }
+ },
+ {
+  "id": 641778,
+  "name": "Eric Lauer",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 90.85,
+   "fbVeloMax": 94.3,
+   "ivb": 15.05,
+   "hbAbs": 8.8,
+   "spinRate": 2202.83,
+   "vaa": -5.1,
+   "extension": 5.82,
+   "whiffPct": 12.32,
+   "zonePct": 48.66
+  }
+ },
+ {
+  "id": 641793,
+  "name": "Zack Littell",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 91.63,
+   "fbVeloMax": 94.9,
+   "ivb": 16.23,
+   "hbAbs": 6.67,
+   "spinRate": 2029.09,
+   "vaa": -4.98,
+   "extension": 6.19,
+   "whiffPct": 18.03,
+   "zonePct": 49.36
+  }
+ },
+ {
+  "id": 641816,
+  "name": "Tyler Mahle",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 92.81,
+   "fbVeloMax": 95.8,
+   "ivb": 17.52,
+   "hbAbs": 11.45,
+   "spinRate": 2309.61,
+   "vaa": -4.19,
+   "extension": 6.63,
+   "whiffPct": 18.79,
+   "zonePct": 45.31
+  }
+ },
+ {
+  "id": 641941,
+  "name": "Emilio Pagán",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 95.05,
+   "fbVeloMax": 97.0,
+   "ivb": 17.63,
+   "hbAbs": 8.48,
+   "spinRate": 2515.58,
+   "vaa": -4.21,
+   "extension": 6.76,
+   "whiffPct": 26.92,
+   "zonePct": 49.21
+  }
+ },
+ {
+  "id": 642121,
+  "name": "Cole Sulser",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 91.96,
+   "fbVeloMax": 93.8,
+   "ivb": 19.11,
+   "hbAbs": 9.48,
+   "spinRate": 2374.62,
+   "vaa": -4.39,
+   "extension": 6.65,
+   "whiffPct": 28.12,
+   "zonePct": 44.61
+  }
+ },
+ {
+  "id": 642207,
+  "name": "Devin Williams",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 93.96,
+   "fbVeloMax": 96.0,
+   "ivb": 14.97,
+   "hbAbs": 11.92,
+   "spinRate": 2326.39,
+   "vaa": -4.15,
+   "extension": 7.45,
+   "whiffPct": 31.76,
+   "zonePct": 44.91
+  }
+ },
+ {
+  "id": 642547,
+  "name": "Freddy Peralta",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 94.93,
+   "fbVeloMax": 98.7,
+   "ivb": 17.09,
+   "hbAbs": 7.2,
+   "spinRate": 2445.81,
+   "vaa": -3.9,
+   "extension": 6.57,
+   "whiffPct": 24.72,
+   "zonePct": 44.52
+  }
+ },
+ {
+  "id": 643377,
+  "name": "Griffin Jax",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 95.67,
+   "fbVeloMax": 97.6,
+   "ivb": 17.4,
+   "hbAbs": 7.44,
+   "spinRate": 2522.07,
+   "vaa": -3.86,
+   "extension": 6.35,
+   "whiffPct": 29.07,
+   "zonePct": 42.78
+  }
+ },
+ {
+  "id": 645261,
+  "name": "Sandy Alcantara",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 97.6,
+   "fbVeloMax": 100.6,
+   "ivb": 13.75,
+   "hbAbs": 13.53,
+   "spinRate": 2250.69,
+   "vaa": -5.19,
+   "extension": 6.0,
+   "whiffPct": 18.52,
+   "zonePct": 52.79
+  }
+ },
+ {
+  "id": 646241,
+  "name": "Enmanuel De Jesus",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 94.09,
+   "fbVeloMax": 96.2,
+   "ivb": 16.85,
+   "hbAbs": 9.33,
+   "spinRate": 2300.48,
+   "vaa": -4.87,
+   "extension": 5.97,
+   "whiffPct": 19.15,
+   "zonePct": 50.5
+  }
+ },
+ {
+  "id": 647336,
+  "name": "Michael Soroka",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 93.64,
+   "fbVeloMax": 96.8,
+   "ivb": 14.17,
+   "hbAbs": 8.62,
+   "spinRate": 2549.96,
+   "vaa": -4.22,
+   "extension": 6.24,
+   "whiffPct": 20.14,
+   "zonePct": 47.83
+  }
+ },
+ {
+  "id": 650556,
+  "name": "Bryan Abreu",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 95.88,
+   "fbVeloMax": 98.3,
+   "ivb": 16.09,
+   "hbAbs": 5.64,
+   "spinRate": 2236.36,
+   "vaa": -4.07,
+   "extension": 6.64,
+   "whiffPct": 34.23,
+   "zonePct": 43.51
+  }
+ },
+ {
+  "id": 650633,
+  "name": "Michael King",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 93.62,
+   "fbVeloMax": 96.5,
+   "ivb": 14.45,
+   "hbAbs": 8.64,
+   "spinRate": 2324.78,
+   "vaa": -4.47,
+   "extension": 5.87,
+   "whiffPct": 22.92,
+   "zonePct": 51.17
+  }
+ },
+ {
+  "id": 656222,
+  "name": "Jalen Beeks",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 93.4,
+   "fbVeloMax": 95.4,
+   "ivb": 16.06,
+   "hbAbs": 7.33,
+   "spinRate": 2169.44,
+   "vaa": -4.97,
+   "extension": 6.62,
+   "whiffPct": 22.06,
+   "zonePct": 54.0
+  }
+ },
+ {
+  "id": 656271,
+  "name": "Brock Burke",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 95.71,
+   "fbVeloMax": 99.6,
+   "ivb": 15.11,
+   "hbAbs": 7.93,
+   "spinRate": 2295.11,
+   "vaa": -5.29,
+   "extension": 6.84,
+   "whiffPct": 23.61,
+   "zonePct": 46.82
+  }
+ },
+ {
+  "id": 656288,
+  "name": "Griffin Canning",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 94.32,
+   "fbVeloMax": 96.5,
+   "ivb": 15.23,
+   "hbAbs": 9.55,
+   "spinRate": 2171.15,
+   "vaa": -4.48,
+   "extension": 6.02,
+   "whiffPct": 25.0,
+   "zonePct": 46.3
+  }
+ },
+ {
+  "id": 656302,
+  "name": "Dylan Cease",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 96.4,
+   "fbVeloMax": 100.0,
+   "ivb": 18.63,
+   "hbAbs": 3.16,
+   "spinRate": 2452.71,
+   "vaa": -4.71,
+   "extension": 6.43,
+   "whiffPct": 30.0,
+   "zonePct": 43.72
+  }
+ },
+ {
+  "id": 656427,
+  "name": "Jack Flaherty",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 92.65,
+   "fbVeloMax": 96.3,
+   "ivb": 15.97,
+   "hbAbs": 5.71,
+   "spinRate": 2251.6,
+   "vaa": -4.63,
+   "extension": 6.6,
+   "whiffPct": 21.41,
+   "zonePct": 44.7
+  }
+ },
+ {
+  "id": 656464,
+  "name": "Kevin Ginkel",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 95.63,
+   "fbVeloMax": 98.1,
+   "ivb": 15.78,
+   "hbAbs": 9.62,
+   "spinRate": 2411.34,
+   "vaa": -5.15,
+   "extension": 6.81,
+   "whiffPct": 27.13,
+   "zonePct": 42.28
+  }
+ },
+ {
+  "id": 656492,
+  "name": "Foster Griffin",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 91.57,
+   "fbVeloMax": 94.0,
+   "ivb": 15.78,
+   "hbAbs": 4.23,
+   "spinRate": 2098.35,
+   "vaa": -5.08,
+   "extension": 6.41,
+   "whiffPct": 20.55,
+   "zonePct": 49.1
+  }
+ },
+ {
+  "id": 656529,
+  "name": "Sam Hentges",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 94.47,
+   "fbVeloMax": 97.1,
+   "ivb": 14.9,
+   "hbAbs": 6.33,
+   "spinRate": 2198.95,
+   "vaa": -5.23,
+   "extension": 7.08,
+   "whiffPct": 28.3,
+   "zonePct": 46.75
+  }
+ },
+ {
+  "id": 656546,
+  "name": "Jeff Hoffman",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 96.44,
+   "fbVeloMax": 99.5,
+   "ivb": 16.14,
+   "hbAbs": 14.25,
+   "spinRate": 2549.88,
+   "vaa": -4.38,
+   "extension": 6.59,
+   "whiffPct": 31.82,
+   "zonePct": 45.79
+  }
+ },
+ {
+  "id": 656550,
+  "name": "Grant Holmes",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 93.85,
+   "fbVeloMax": 96.6,
+   "ivb": 15.85,
+   "hbAbs": 7.67,
+   "spinRate": 2336.5,
+   "vaa": -4.9,
+   "extension": 6.02,
+   "whiffPct": 25.71,
+   "zonePct": 47.09
+  }
+ },
+ {
+  "id": 656605,
+  "name": "Mitch Keller",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 93.0,
+   "fbVeloMax": 96.1,
+   "ivb": 14.8,
+   "hbAbs": 8.29,
+   "spinRate": 2395.03,
+   "vaa": -4.29,
+   "extension": 6.65,
+   "whiffPct": 17.86,
+   "zonePct": 48.95
+  }
+ },
+ {
+  "id": 656641,
+  "name": "Jacob Latz",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 95.18,
+   "fbVeloMax": 98.1,
+   "ivb": 19.07,
+   "hbAbs": 8.99,
+   "spinRate": 2349.89,
+   "vaa": -4.43,
+   "extension": 6.49,
+   "whiffPct": 30.05,
+   "zonePct": 44.61
+  }
+ },
+ {
+  "id": 656730,
+  "name": "Trevor Megill",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 98.18,
+   "fbVeloMax": 100.1,
+   "ivb": 19.13,
+   "hbAbs": 4.2,
+   "spinRate": 2400.4,
+   "vaa": -4.95,
+   "extension": 6.63,
+   "whiffPct": 30.84,
+   "zonePct": 49.75
+  }
+ },
+ {
+  "id": 656794,
+  "name": "Sean Newcomb",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 94.72,
+   "fbVeloMax": 98.1,
+   "ivb": 14.17,
+   "hbAbs": 10.55,
+   "spinRate": 2222.3,
+   "vaa": -5.08,
+   "extension": 5.82,
+   "whiffPct": 23.73,
+   "zonePct": 49.01
+  }
+ },
+ {
+  "id": 656848,
+  "name": "Michael Petersen",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 98.17,
+   "fbVeloMax": 100.2,
+   "ivb": 19.63,
+   "hbAbs": 8.01,
+   "spinRate": 2374.45,
+   "vaa": -4.94,
+   "extension": 6.12,
+   "whiffPct": 28.76,
+   "zonePct": 43.62
+  }
+ },
+ {
+  "id": 656849,
+  "name": "David Peterson",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 91.98,
+   "fbVeloMax": 95.2,
+   "ivb": 12.24,
+   "hbAbs": 2.53,
+   "spinRate": 2166.85,
+   "vaa": -5.02,
+   "extension": 7.14,
+   "whiffPct": 21.82,
+   "zonePct": 43.32
+  }
+ },
+ {
+  "id": 656876,
+  "name": "Drew Rasmussen",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 95.66,
+   "fbVeloMax": 97.8,
+   "ivb": 18.2,
+   "hbAbs": 4.69,
+   "spinRate": 2495.56,
+   "vaa": -4.37,
+   "extension": 6.51,
+   "whiffPct": 25.53,
+   "zonePct": 48.45
+  }
+ },
+ {
+  "id": 656945,
+  "name": "Tanner Scott",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 97.09,
+   "fbVeloMax": 99.2,
+   "ivb": 16.34,
+   "hbAbs": 6.14,
+   "spinRate": 2566.13,
+   "vaa": -3.87,
+   "extension": 6.14,
+   "whiffPct": 29.89,
+   "zonePct": 49.03
+  }
+ },
+ {
+  "id": 657097,
+  "name": "Jacob Webb",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 94.2,
+   "fbVeloMax": 95.6,
+   "ivb": 16.37,
+   "hbAbs": 9.4,
+   "spinRate": 2475.64,
+   "vaa": -4.2,
+   "extension": 6.36,
+   "whiffPct": 32.21,
+   "zonePct": 45.85
+  }
+ },
+ {
+  "id": 657277,
+  "name": "Logan Webb",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 92.32,
+   "fbVeloMax": 94.8,
+   "ivb": 9.59,
+   "hbAbs": 8.23,
+   "spinRate": 2062.67,
+   "vaa": -4.13,
+   "extension": 6.85,
+   "whiffPct": 19.39,
+   "zonePct": 46.42
+  }
+ },
+ {
+  "id": 657746,
+  "name": "Joe Ryan",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 93.65,
+   "fbVeloMax": 96.4,
+   "ivb": 13.45,
+   "hbAbs": 13.02,
+   "spinRate": 2296.27,
+   "vaa": -3.68,
+   "extension": 6.99,
+   "whiffPct": 22.22,
+   "zonePct": 49.78
+  }
+ },
+ {
+  "id": 657756,
+  "name": "Connor Seabold",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 94.21,
+   "fbVeloMax": 96.1,
+   "ivb": 16.54,
+   "hbAbs": 10.26,
+   "spinRate": 2185.09,
+   "vaa": -4.11,
+   "extension": 6.15,
+   "whiffPct": 13.79,
+   "zonePct": 46.55
+  }
+ },
+ {
+  "id": 660761,
+  "name": "José Suarez",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 92.28,
+   "fbVeloMax": 95.1,
+   "ivb": 16.45,
+   "hbAbs": 7.18,
+   "spinRate": 2355.45,
+   "vaa": -4.61,
+   "extension": 5.92,
+   "whiffPct": 25.96,
+   "zonePct": 44.29
+  }
+ },
+ {
+  "id": 660853,
+  "name": "Enyel De Los Santos",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 95.11,
+   "fbVeloMax": 97.1,
+   "ivb": 13.33,
+   "hbAbs": 11.04,
+   "spinRate": 2248.26,
+   "vaa": -4.15,
+   "extension": 6.27,
+   "whiffPct": 29.65,
+   "zonePct": 49.31
+  }
+ },
+ {
+  "id": 662253,
+  "name": "Andrés Muñoz",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 99.24,
+   "fbVeloMax": 102.0,
+   "ivb": 13.2,
+   "hbAbs": 7.64,
+   "spinRate": 2292.32,
+   "vaa": -4.43,
+   "extension": 6.52,
+   "whiffPct": 41.86,
+   "zonePct": 40.17
+  }
+ },
+ {
+  "id": 663158,
+  "name": "Robert Suarez",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 98.62,
+   "fbVeloMax": 100.7,
+   "ivb": 17.41,
+   "hbAbs": 6.13,
+   "spinRate": 2419.5,
+   "vaa": -4.67,
+   "extension": 6.72,
+   "whiffPct": 14.16,
+   "zonePct": 45.54
+  }
+ },
+ {
+  "id": 663372,
+  "name": "Ryan Feltner",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 95.01,
+   "fbVeloMax": 98.3,
+   "ivb": 13.23,
+   "hbAbs": 3.59,
+   "spinRate": 2380.39,
+   "vaa": -4.59,
+   "extension": 6.53,
+   "whiffPct": 24.08,
+   "zonePct": 52.12
+  }
+ },
+ {
+  "id": 663436,
+  "name": "Davis Martin",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 93.31,
+   "fbVeloMax": 97.8,
+   "ivb": 13.47,
+   "hbAbs": 5.32,
+   "spinRate": 2396.78,
+   "vaa": -5.1,
+   "extension": 6.39,
+   "whiffPct": 21.11,
+   "zonePct": 45.83
+  }
+ },
+ {
+  "id": 663542,
+  "name": "Bryan Hudson",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 91.73,
+   "fbVeloMax": 95.3,
+   "ivb": 11.56,
+   "hbAbs": 9.68,
+   "spinRate": 2190.47,
+   "vaa": -4.86,
+   "extension": 7.38,
+   "whiffPct": 25.0,
+   "zonePct": 60.34
+  }
+ },
+ {
+  "id": 663554,
+  "name": "Casey Mize",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 93.48,
+   "fbVeloMax": 96.4,
+   "ivb": 17.83,
+   "hbAbs": 9.5,
+   "spinRate": 2236.44,
+   "vaa": -4.73,
+   "extension": 6.86,
+   "whiffPct": 22.96,
+   "zonePct": 49.56
+  }
+ },
+ {
+  "id": 663556,
+  "name": "Shane McClanahan",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 95.41,
+   "fbVeloMax": 98.9,
+   "ivb": 16.57,
+   "hbAbs": 9.44,
+   "spinRate": 2244.95,
+   "vaa": -5.24,
+   "extension": 6.61,
+   "whiffPct": 21.05,
+   "zonePct": 52.22
+  }
+ },
+ {
+  "id": 663558,
+  "name": "Jovani Morán",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 92.28,
+   "fbVeloMax": 95.2,
+   "ivb": 16.32,
+   "hbAbs": 3.44,
+   "spinRate": 2314.86,
+   "vaa": -4.87,
+   "extension": 6.57,
+   "whiffPct": 28.85,
+   "zonePct": 51.3
+  }
+ },
+ {
+  "id": 663567,
+  "name": "Peter Lambert",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 93.85,
+   "fbVeloMax": 97.4,
+   "ivb": 17.61,
+   "hbAbs": 7.92,
+   "spinRate": 2298.43,
+   "vaa": -4.64,
+   "extension": 6.13,
+   "whiffPct": 23.81,
+   "zonePct": 46.94
+  }
+ },
+ {
+  "id": 663623,
+  "name": "Jake Irvin",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 92.74,
+   "fbVeloMax": 96.2,
+   "ivb": 13.98,
+   "hbAbs": 8.98,
+   "spinRate": 2302.06,
+   "vaa": -4.46,
+   "extension": 7.17,
+   "whiffPct": 26.06,
+   "zonePct": 52.89
+  }
+ },
+ {
+  "id": 663687,
+  "name": "Hogan Harris",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 95.23,
+   "fbVeloMax": 97.5,
+   "ivb": 17.95,
+   "hbAbs": 8.66,
+   "spinRate": 2333.57,
+   "vaa": -4.9,
+   "extension": 6.56,
+   "whiffPct": 26.26,
+   "zonePct": 51.29
+  }
+ },
+ {
+  "id": 663776,
+  "name": "Patrick Sandoval",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 93.23,
+   "fbVeloMax": 96.2,
+   "ivb": 16.52,
+   "hbAbs": 7.33,
+   "spinRate": 2051.37,
+   "vaa": -4.94,
+   "extension": 6.1,
+   "whiffPct": 20.18,
+   "zonePct": 50.2
+  }
+ },
+ {
+  "id": 663878,
+  "name": "Nate Pearson",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 97.44,
+   "fbVeloMax": 100.1,
+   "ivb": 16.45,
+   "hbAbs": 6.28,
+   "spinRate": 2286.48,
+   "vaa": -4.27,
+   "extension": 6.91,
+   "whiffPct": 26.25,
+   "zonePct": 51.14
+  }
+ },
+ {
+  "id": 663978,
+  "name": "Chris Paddack",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 92.77,
+   "fbVeloMax": 95.8,
+   "ivb": 19.01,
+   "hbAbs": 7.34,
+   "spinRate": 2193.97,
+   "vaa": -4.9,
+   "extension": 6.85,
+   "whiffPct": 16.86,
+   "zonePct": 48.69
+  }
+ },
+ {
+  "id": 664126,
+  "name": "Pete Fairbanks",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 97.37,
+   "fbVeloMax": 98.7,
+   "ivb": 18.0,
+   "hbAbs": 2.07,
+   "spinRate": 2381.78,
+   "vaa": -5.15,
+   "extension": 6.21,
+   "whiffPct": 27.43,
+   "zonePct": 46.37
+  }
+ },
+ {
+  "id": 664299,
+  "name": "Cristian Javier",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 93.22,
+   "fbVeloMax": 95.2,
+   "ivb": 17.75,
+   "hbAbs": 4.53,
+   "spinRate": 2194.08,
+   "vaa": -4.0,
+   "extension": 6.19,
+   "whiffPct": 27.04,
+   "zonePct": 45.72
+  }
+ },
+ {
+  "id": 665152,
+  "name": "Dean Kremer",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 92.58,
+   "fbVeloMax": 95.6,
+   "ivb": 17.8,
+   "hbAbs": 5.95,
+   "spinRate": 2281.93,
+   "vaa": -4.83,
+   "extension": 6.24,
+   "whiffPct": 23.79,
+   "zonePct": 45.15
+  }
+ },
+ {
+  "id": 665622,
+  "name": "Luis Medina",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 97.64,
+   "fbVeloMax": 100.9,
+   "ivb": 15.59,
+   "hbAbs": 7.79,
+   "spinRate": 2431.44,
+   "vaa": -5.07,
+   "extension": 6.19,
+   "whiffPct": 34.44,
+   "zonePct": 43.61
+  }
+ },
+ {
+  "id": 665660,
+  "name": "Elvis Alvarado",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 98.39,
+   "fbVeloMax": 102.7,
+   "ivb": 14.46,
+   "hbAbs": 12.29,
+   "spinRate": 2434.97,
+   "vaa": -4.54,
+   "extension": 5.76,
+   "whiffPct": 26.97,
+   "zonePct": 49.72
+  }
+ },
+ {
+  "id": 665871,
+  "name": "Javier Assad",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 93.17,
+   "fbVeloMax": 96.3,
+   "ivb": 16.19,
+   "hbAbs": 4.85,
+   "spinRate": 2158.04,
+   "vaa": -4.84,
+   "extension": 6.55,
+   "whiffPct": 13.04,
+   "zonePct": 51.59
+  }
+ },
+ {
+  "id": 666157,
+  "name": "Nick Lodolo",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 93.75,
+   "fbVeloMax": 95.8,
+   "ivb": 8.61,
+   "hbAbs": 16.45,
+   "spinRate": 2268.99,
+   "vaa": -4.79,
+   "extension": 6.19,
+   "whiffPct": 21.96,
+   "zonePct": 43.29
+  }
+ },
+ {
+  "id": 666171,
+  "name": "Ryan Zeferjahn",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 97.46,
+   "fbVeloMax": 100.9,
+   "ivb": 16.52,
+   "hbAbs": 3.31,
+   "spinRate": 2304.44,
+   "vaa": -4.25,
+   "extension": 6.73,
+   "whiffPct": 29.34,
+   "zonePct": 44.41
+  }
+ },
+ {
+  "id": 666200,
+  "name": "Jesús Luzardo",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 96.28,
+   "fbVeloMax": 98.8,
+   "ivb": 13.65,
+   "hbAbs": 12.09,
+   "spinRate": 2246.87,
+   "vaa": -4.75,
+   "extension": 5.71,
+   "whiffPct": 29.52,
+   "zonePct": 45.77
+  }
+ },
+ {
+  "id": 666277,
+  "name": "George Soriano",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 96.35,
+   "fbVeloMax": 98.4,
+   "ivb": 12.51,
+   "hbAbs": 8.37,
+   "spinRate": 2132.89,
+   "vaa": -4.7,
+   "extension": 6.38,
+   "whiffPct": 20.57,
+   "zonePct": 45.13
+  }
+ },
+ {
+  "id": 666661,
+  "name": "Juan Morillo",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 98.35,
+   "fbVeloMax": 100.6,
+   "ivb": 16.59,
+   "hbAbs": 5.14,
+   "spinRate": 2246.97,
+   "vaa": -4.17,
+   "extension": 6.35,
+   "whiffPct": 27.03,
+   "zonePct": 51.16
+  }
+ },
+ {
+  "id": 667755,
+  "name": "José Soriano",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 96.68,
+   "fbVeloMax": 101.3,
+   "ivb": 13.62,
+   "hbAbs": 9.51,
+   "spinRate": 2187.3,
+   "vaa": -4.99,
+   "extension": 6.72,
+   "whiffPct": 28.1,
+   "zonePct": 44.41
+  }
+ },
+ {
+  "id": 668678,
+  "name": "Zac Gallen",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 92.64,
+   "fbVeloMax": 95.0,
+   "ivb": 16.85,
+   "hbAbs": 3.89,
+   "spinRate": 2289.83,
+   "vaa": -5.28,
+   "extension": 6.52,
+   "whiffPct": 18.24,
+   "zonePct": 46.82
+  }
+ },
+ {
+  "id": 668873,
+  "name": "Caleb Kilian",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 96.47,
+   "fbVeloMax": 98.8,
+   "ivb": 15.28,
+   "hbAbs": 2.0,
+   "spinRate": 2389.28,
+   "vaa": -4.77,
+   "extension": 6.62,
+   "whiffPct": 22.13,
+   "zonePct": 51.11
+  }
+ },
+ {
+  "id": 668881,
+  "name": "Hunter Greene",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 98.66,
+   "fbVeloMax": 101.6,
+   "ivb": 15.39,
+   "hbAbs": 6.86,
+   "spinRate": 2391.31,
+   "vaa": -4.91,
+   "extension": 6.66,
+   "whiffPct": 23.08,
+   "zonePct": 55.61
+  }
+ },
+ {
+  "id": 668909,
+  "name": "Gavin Williams",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 97.36,
+   "fbVeloMax": 100.5,
+   "ivb": 14.4,
+   "hbAbs": 10.51,
+   "spinRate": 2284.95,
+   "vaa": -4.55,
+   "extension": 7.01,
+   "whiffPct": 35.35,
+   "zonePct": 48.18
+  }
+ },
+ {
+  "id": 668964,
+  "name": "Tobias Myers",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 92.48,
+   "fbVeloMax": 96.2,
+   "ivb": 19.97,
+   "hbAbs": 4.21,
+   "spinRate": 2240.92,
+   "vaa": -4.73,
+   "extension": 6.67,
+   "whiffPct": 19.76,
+   "zonePct": 50.62
+  }
+ },
+ {
+  "id": 668984,
+  "name": "Casey Legumina",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 92.89,
+   "fbVeloMax": 95.0,
+   "ivb": 13.58,
+   "hbAbs": 14.48,
+   "spinRate": 2367.29,
+   "vaa": -3.76,
+   "extension": 6.86,
+   "whiffPct": 19.86,
+   "zonePct": 56.64
+  }
+ },
+ {
+  "id": 669020,
+  "name": "Ryan Rolison",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 94.73,
+   "fbVeloMax": 96.5,
+   "ivb": 13.73,
+   "hbAbs": 2.65,
+   "spinRate": 2279.71,
+   "vaa": -5.25,
+   "extension": 6.62,
+   "whiffPct": 12.7,
+   "zonePct": 47.55
+  }
+ },
+ {
+  "id": 669022,
+  "name": "MacKenzie Gore",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 94.94,
+   "fbVeloMax": 97.2,
+   "ivb": 16.11,
+   "hbAbs": 6.73,
+   "spinRate": 2233.64,
+   "vaa": -4.54,
+   "extension": 6.81,
+   "whiffPct": 20.33,
+   "zonePct": 47.8
+  }
+ },
+ {
+  "id": 669093,
+  "name": "Jeremiah Estrada",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 96.09,
+   "fbVeloMax": 98.0,
+   "ivb": 19.48,
+   "hbAbs": 1.83,
+   "spinRate": 2104.62,
+   "vaa": -3.74,
+   "extension": 7.07,
+   "whiffPct": 31.75,
+   "zonePct": 40.67
+  }
+ },
+ {
+  "id": 669160,
+  "name": "Dustin May",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 96.82,
+   "fbVeloMax": 99.6,
+   "ivb": 15.03,
+   "hbAbs": 10.13,
+   "spinRate": 2329.29,
+   "vaa": -4.21,
+   "extension": 6.77,
+   "whiffPct": 19.39,
+   "zonePct": 49.56
+  }
+ },
+ {
+  "id": 669194,
+  "name": "Ryne Nelson",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 95.8,
+   "fbVeloMax": 98.4,
+   "ivb": 20.28,
+   "hbAbs": 2.67,
+   "spinRate": 2274.75,
+   "vaa": -4.89,
+   "extension": 6.72,
+   "whiffPct": 23.15,
+   "zonePct": 52.45
+  }
+ },
+ {
+  "id": 669199,
+  "name": "Lake Bachar",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 94.42,
+   "fbVeloMax": 96.6,
+   "ivb": 18.72,
+   "hbAbs": 9.79,
+   "spinRate": 2706.66,
+   "vaa": -4.4,
+   "extension": 5.95,
+   "whiffPct": 24.55,
+   "zonePct": 48.89
+  }
+ },
+ {
+  "id": 669276,
+  "name": "Dylan Lee",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 93.37,
+   "fbVeloMax": 96.5,
+   "ivb": 20.02,
+   "hbAbs": 7.57,
+   "spinRate": 2381.17,
+   "vaa": -5.26,
+   "extension": 6.26,
+   "whiffPct": 29.55,
+   "zonePct": 49.71
+  }
+ },
+ {
+  "id": 669302,
+  "name": "Logan Gilbert",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 96.22,
+   "fbVeloMax": 99.5,
+   "ivb": 16.87,
+   "hbAbs": 7.01,
+   "spinRate": 2205.8,
+   "vaa": -4.91,
+   "extension": 7.58,
+   "whiffPct": 27.02,
+   "zonePct": 47.99
+  }
+ },
+ {
+  "id": 669330,
+  "name": "Tyler Wells",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 93.46,
+   "fbVeloMax": 95.4,
+   "ivb": 18.46,
+   "hbAbs": 3.03,
+   "spinRate": 2407.31,
+   "vaa": -5.56,
+   "extension": 6.15,
+   "whiffPct": 26.17,
+   "zonePct": 51.22
+  }
+ },
+ {
+  "id": 669358,
+  "name": "Shane Baz",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 95.32,
+   "fbVeloMax": 98.7,
+   "ivb": 16.75,
+   "hbAbs": 9.6,
+   "spinRate": 2379.23,
+   "vaa": -4.45,
+   "extension": 6.56,
+   "whiffPct": 18.14,
+   "zonePct": 49.45
+  }
+ },
+ {
+  "id": 669372,
+  "name": "J.T. Ginn",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 93.61,
+   "fbVeloMax": 95.9,
+   "ivb": 11.59,
+   "hbAbs": 4.83,
+   "spinRate": 2060.85,
+   "vaa": -4.86,
+   "extension": 6.72,
+   "whiffPct": 24.38,
+   "zonePct": 42.6
+  }
+ },
+ {
+  "id": 669373,
+  "name": "Tarik Skubal",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 96.88,
+   "fbVeloMax": 100.0,
+   "ivb": 16.72,
+   "hbAbs": 3.26,
+   "spinRate": 2354.29,
+   "vaa": -4.86,
+   "extension": 6.34,
+   "whiffPct": 26.81,
+   "zonePct": 45.31
+  }
+ },
+ {
+  "id": 669432,
+  "name": "Trevor Rogers",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 93.69,
+   "fbVeloMax": 96.6,
+   "ivb": 15.18,
+   "hbAbs": 10.61,
+   "spinRate": 2458.61,
+   "vaa": -4.74,
+   "extension": 6.61,
+   "whiffPct": 21.29,
+   "zonePct": 51.4
+  }
+ },
+ {
+  "id": 669461,
+  "name": "Matthew Liberatore",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 94.24,
+   "fbVeloMax": 96.8,
+   "ivb": 16.43,
+   "hbAbs": 6.66,
+   "spinRate": 2127.25,
+   "vaa": -5.44,
+   "extension": 6.3,
+   "whiffPct": 19.39,
+   "zonePct": 45.87
+  }
+ },
+ {
+  "id": 669620,
+  "name": "Brady Basso",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 92.62,
+   "fbVeloMax": 95.1,
+   "ivb": 16.25,
+   "hbAbs": 5.4,
+   "spinRate": 2294.81,
+   "vaa": -5.74,
+   "extension": 6.33,
+   "whiffPct": 13.95,
+   "zonePct": 47.47
+  }
+ },
+ {
+  "id": 669711,
+  "name": "Greg Weissert",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 94.04,
+   "fbVeloMax": 96.3,
+   "ivb": 10.52,
+   "hbAbs": 9.96,
+   "spinRate": 2284.77,
+   "vaa": -4.0,
+   "extension": 5.86,
+   "whiffPct": 17.95,
+   "zonePct": 48.18
+  }
+ },
+ {
+  "id": 669923,
+  "name": "George Kirby",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 96.84,
+   "fbVeloMax": 99.4,
+   "ivb": 12.93,
+   "hbAbs": 8.6,
+   "spinRate": 2239.67,
+   "vaa": -4.48,
+   "extension": 6.55,
+   "whiffPct": 20.0,
+   "zonePct": 48.43
+  }
+ },
+ {
+  "id": 670036,
+  "name": "Matt Festa",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 92.84,
+   "fbVeloMax": 95.9,
+   "ivb": 11.67,
+   "hbAbs": 1.87,
+   "spinRate": 2525.39,
+   "vaa": -4.46,
+   "extension": 6.43,
+   "whiffPct": 25.2,
+   "zonePct": 45.0
+  }
+ },
+ {
+  "id": 670167,
+  "name": "John Schreiber",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 93.94,
+   "fbVeloMax": 96.9,
+   "ivb": 10.31,
+   "hbAbs": 11.1,
+   "spinRate": 2289.22,
+   "vaa": -4.03,
+   "extension": 6.5,
+   "whiffPct": 21.24,
+   "zonePct": 50.42
+  }
+ },
+ {
+  "id": 670280,
+  "name": "David Bednar",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 96.13,
+   "fbVeloMax": 97.3,
+   "ivb": 17.57,
+   "hbAbs": 8.8,
+   "spinRate": 2335.52,
+   "vaa": -4.25,
+   "extension": 6.61,
+   "whiffPct": 37.07,
+   "zonePct": 46.64
+  }
+ },
+ {
+  "id": 670329,
+  "name": "Rico Garcia",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 95.24,
+   "fbVeloMax": 97.8,
+   "ivb": 17.14,
+   "hbAbs": 11.71,
+   "spinRate": 2524.9,
+   "vaa": -5.18,
+   "extension": 5.94,
+   "whiffPct": 25.44,
+   "zonePct": 47.41
+  }
+ },
+ {
+  "id": 670950,
+  "name": "Trevor Richards",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 91.87,
+   "fbVeloMax": 95.9,
+   "ivb": 19.76,
+   "hbAbs": 8.17,
+   "spinRate": 2275.28,
+   "vaa": -5.33,
+   "extension": 6.57,
+   "whiffPct": 20.71,
+   "zonePct": 51.01
+  }
+ },
+ {
+  "id": 671096,
+  "name": "Andrew Abbott",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 92.5,
+   "fbVeloMax": 94.5,
+   "ivb": 16.32,
+   "hbAbs": 6.71,
+   "spinRate": 2353.56,
+   "vaa": -5.1,
+   "extension": 6.53,
+   "whiffPct": 19.72,
+   "zonePct": 47.98
+  }
+ },
+ {
+  "id": 671737,
+  "name": "Taj Bradley",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 97.19,
+   "fbVeloMax": 101.1,
+   "ivb": 18.09,
+   "hbAbs": 5.7,
+   "spinRate": 2287.43,
+   "vaa": -4.91,
+   "extension": 6.35,
+   "whiffPct": 24.66,
+   "zonePct": 46.45
+  }
+ },
+ {
+  "id": 671922,
+  "name": "Cade Smith",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 97.6,
+   "fbVeloMax": 101.2,
+   "ivb": 16.71,
+   "hbAbs": 7.59,
+   "spinRate": 2377.26,
+   "vaa": -4.47,
+   "extension": 7.44,
+   "whiffPct": 31.58,
+   "zonePct": 48.41
+  }
+ },
+ {
+  "id": 672282,
+  "name": "Reid Detmers",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 94.03,
+   "fbVeloMax": 96.7,
+   "ivb": 17.04,
+   "hbAbs": 9.24,
+   "spinRate": 2128.03,
+   "vaa": -4.71,
+   "extension": 6.41,
+   "whiffPct": 25.43,
+   "zonePct": 50.7
+  }
+ },
+ {
+  "id": 672456,
+  "name": "Keider Montero",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 94.24,
+   "fbVeloMax": 97.5,
+   "ivb": 16.55,
+   "hbAbs": 5.95,
+   "spinRate": 2233.14,
+   "vaa": -4.85,
+   "extension": 6.34,
+   "whiffPct": 13.11,
+   "zonePct": 54.2
+  }
+ },
+ {
+  "id": 672782,
+  "name": "Yoendrys Gómez",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 95.51,
+   "fbVeloMax": 98.6,
+   "ivb": 16.4,
+   "hbAbs": 7.02,
+   "spinRate": 2482.38,
+   "vaa": -4.32,
+   "extension": 6.92,
+   "whiffPct": 25.58,
+   "zonePct": 45.13
+  }
+ },
+ {
+  "id": 673513,
+  "name": "Yuki Matsui",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 91.83,
+   "fbVeloMax": 94.1,
+   "ivb": 19.26,
+   "hbAbs": 4.73,
+   "spinRate": 2431.53,
+   "vaa": -5.31,
+   "extension": 5.75,
+   "whiffPct": 24.29,
+   "zonePct": 35.98
+  }
+ },
+ {
+  "id": 673540,
+  "name": "Kodai Senga",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 95.97,
+   "fbVeloMax": 99.9,
+   "ivb": 15.94,
+   "hbAbs": 6.89,
+   "spinRate": 2386.14,
+   "vaa": -5.01,
+   "extension": 6.39,
+   "whiffPct": 24.52,
+   "zonePct": 44.92
+  }
+ },
+ {
+  "id": 674003,
+  "name": "Cody Bradford",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 88.39,
+   "fbVeloMax": 90.0,
+   "ivb": 16.56,
+   "hbAbs": 3.52,
+   "spinRate": 2059.71,
+   "vaa": -5.58,
+   "extension": 7.09,
+   "whiffPct": 12.5,
+   "zonePct": 50.23
+  }
+ },
+ {
+  "id": 674444,
+  "name": "Steven Cruz",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 98.9,
+   "fbVeloMax": 101.5,
+   "ivb": 13.95,
+   "hbAbs": 11.24,
+   "spinRate": 2206.61,
+   "vaa": -4.44,
+   "extension": 6.56,
+   "whiffPct": 26.45,
+   "zonePct": 51.52
+  }
+ },
+ {
+  "id": 674841,
+  "name": "Andrew Alvarez",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 91.49,
+   "fbVeloMax": 94.0,
+   "ivb": 12.18,
+   "hbAbs": 2.23,
+   "spinRate": 2285.71,
+   "vaa": -5.94,
+   "extension": 6.37,
+   "whiffPct": 20.95,
+   "zonePct": 42.45
+  }
+ },
+ {
+  "id": 675512,
+  "name": "Troy Melton",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 96.13,
+   "fbVeloMax": 99.0,
+   "ivb": 15.67,
+   "hbAbs": 6.31,
+   "spinRate": 2261.54,
+   "vaa": -4.35,
+   "extension": 6.77,
+   "whiffPct": 19.81,
+   "zonePct": 48.71
+  }
+ },
+ {
+  "id": 675660,
+  "name": "Shane Drohan",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 94.55,
+   "fbVeloMax": 97.1,
+   "ivb": 14.5,
+   "hbAbs": 12.07,
+   "spinRate": 2434.6,
+   "vaa": -4.5,
+   "extension": 6.25,
+   "whiffPct": 25.45,
+   "zonePct": 51.85
+  }
+ },
+ {
+  "id": 675848,
+  "name": "Juan Mejia",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 97.35,
+   "fbVeloMax": 99.8,
+   "ivb": 11.22,
+   "hbAbs": 5.51,
+   "spinRate": 2474.41,
+   "vaa": -5.08,
+   "extension": 6.06,
+   "whiffPct": 26.04,
+   "zonePct": 46.77
+  }
+ },
+ {
+  "id": 675911,
+  "name": "Spencer Strider",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 95.5,
+   "fbVeloMax": 98.0,
+   "ivb": 18.03,
+   "hbAbs": 9.26,
+   "spinRate": 2351.39,
+   "vaa": -4.55,
+   "extension": 6.76,
+   "whiffPct": 26.25,
+   "zonePct": 42.94
+  }
+ },
+ {
+  "id": 676083,
+  "name": "Janson Junk",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 94.26,
+   "fbVeloMax": 97.0,
+   "ivb": 18.63,
+   "hbAbs": 6.75,
+   "spinRate": 2375.11,
+   "vaa": -4.38,
+   "extension": 6.34,
+   "whiffPct": 16.08,
+   "zonePct": 53.08
+  }
+ },
+ {
+  "id": 676106,
+  "name": "Emerson Hancock",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 95.25,
+   "fbVeloMax": 98.0,
+   "ivb": 9.24,
+   "hbAbs": 12.08,
+   "spinRate": 2366.54,
+   "vaa": -4.32,
+   "extension": 6.3,
+   "whiffPct": 23.08,
+   "zonePct": 51.8
+  }
+ },
+ {
+  "id": 676263,
+  "name": "Jack Dreyer",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 94.08,
+   "fbVeloMax": 96.4,
+   "ivb": 19.69,
+   "hbAbs": 5.87,
+   "spinRate": 2449.53,
+   "vaa": -4.41,
+   "extension": 6.65,
+   "whiffPct": 30.52,
+   "zonePct": 44.97
+  }
+ },
+ {
+  "id": 676282,
+  "name": "Joey Cantillo",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 92.14,
+   "fbVeloMax": 95.8,
+   "ivb": 16.24,
+   "hbAbs": 6.91,
+   "spinRate": 1897.55,
+   "vaa": -5.27,
+   "extension": 7.27,
+   "whiffPct": 28.53,
+   "zonePct": 46.39
+  }
+ },
+ {
+  "id": 676440,
+  "name": "Tanner Bibee",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 93.71,
+   "fbVeloMax": 96.7,
+   "ivb": 15.8,
+   "hbAbs": 4.73,
+   "spinRate": 2162.33,
+   "vaa": -5.08,
+   "extension": 6.76,
+   "whiffPct": 22.8,
+   "zonePct": 49.32
+  }
+ },
+ {
+  "id": 676604,
+  "name": "Tyler Zuber",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 95.16,
+   "fbVeloMax": 96.8,
+   "ivb": 15.92,
+   "hbAbs": 9.18,
+   "spinRate": 2364.31,
+   "vaa": -3.65,
+   "extension": 6.1,
+   "whiffPct": 21.88,
+   "zonePct": 51.5
+  }
+ },
+ {
+  "id": 676742,
+  "name": "Cam Sanders",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 95.83,
+   "fbVeloMax": 98.6,
+   "ivb": 16.04,
+   "hbAbs": 5.66,
+   "spinRate": 2625.94,
+   "vaa": -4.91,
+   "extension": 6.16,
+   "whiffPct": 39.73,
+   "zonePct": 45.9
+  }
+ },
+ {
+  "id": 676760,
+  "name": "Ron Marinaccio",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 93.95,
+   "fbVeloMax": 96.5,
+   "ivb": 13.15,
+   "hbAbs": 14.38,
+   "spinRate": 2181.12,
+   "vaa": -4.2,
+   "extension": 6.68,
+   "whiffPct": 30.61,
+   "zonePct": 45.19
+  }
+ },
+ {
+  "id": 676917,
+  "name": "Cade Cavalli",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 96.87,
+   "fbVeloMax": 99.6,
+   "ivb": 14.19,
+   "hbAbs": 5.96,
+   "spinRate": 2328.96,
+   "vaa": -5.04,
+   "extension": 6.4,
+   "whiffPct": 25.6,
+   "zonePct": 49.64
+  }
+ },
+ {
+  "id": 676962,
+  "name": "Ben Brown",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 96.28,
+   "fbVeloMax": 98.6,
+   "ivb": 16.01,
+   "hbAbs": 8.27,
+   "spinRate": 2196.77,
+   "vaa": -5.3,
+   "extension": 6.66,
+   "whiffPct": 26.5,
+   "zonePct": 44.83
+  }
+ },
+ {
+  "id": 676974,
+  "name": "Max Meyer",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 94.77,
+   "fbVeloMax": 96.9,
+   "ivb": 17.6,
+   "hbAbs": 9.36,
+   "spinRate": 2619.68,
+   "vaa": -4.82,
+   "extension": 6.15,
+   "whiffPct": 25.94,
+   "zonePct": 48.39
+  }
+ },
+ {
+  "id": 677944,
+  "name": "Slade Cecconi",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 93.36,
+   "fbVeloMax": 96.9,
+   "ivb": 16.44,
+   "hbAbs": 11.05,
+   "spinRate": 2344.84,
+   "vaa": -4.76,
+   "extension": 6.54,
+   "whiffPct": 19.57,
+   "zonePct": 50.62
+  }
+ },
+ {
+  "id": 677952,
+  "name": "Braxton Ashcraft",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 97.45,
+   "fbVeloMax": 99.5,
+   "ivb": 14.67,
+   "hbAbs": 8.74,
+   "spinRate": 2345.7,
+   "vaa": -4.94,
+   "extension": 6.32,
+   "whiffPct": 22.83,
+   "zonePct": 50.0
+  }
+ },
+ {
+  "id": 677958,
+  "name": "Kumar Rocker",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 94.26,
+   "fbVeloMax": 97.3,
+   "ivb": 12.5,
+   "hbAbs": 10.25,
+   "spinRate": 2170.21,
+   "vaa": -4.78,
+   "extension": 6.75,
+   "whiffPct": 26.79,
+   "zonePct": 46.03
+  }
+ },
+ {
+  "id": 677960,
+  "name": "Ryan Weathers",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 94.95,
+   "fbVeloMax": 98.5,
+   "ivb": 15.33,
+   "hbAbs": 10.49,
+   "spinRate": 2393.97,
+   "vaa": -4.57,
+   "extension": 5.71,
+   "whiffPct": 24.03,
+   "zonePct": 45.92
+  }
+ },
+ {
+  "id": 678020,
+  "name": "Seth Halvorsen",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 98.67,
+   "fbVeloMax": 101.2,
+   "ivb": 13.79,
+   "hbAbs": 7.91,
+   "spinRate": 2312.96,
+   "vaa": -4.81,
+   "extension": 6.82,
+   "whiffPct": 19.74,
+   "zonePct": 44.71
+  }
+ },
+ {
+  "id": 678022,
+  "name": "Jack Perkins",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 95.65,
+   "fbVeloMax": 98.1,
+   "ivb": 14.51,
+   "hbAbs": 10.56,
+   "spinRate": 2270.52,
+   "vaa": -4.38,
+   "extension": 6.34,
+   "whiffPct": 28.23,
+   "zonePct": 46.78
+  }
+ },
+ {
+  "id": 678394,
+  "name": "Brayan Bello",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 95.5,
+   "fbVeloMax": 98.3,
+   "ivb": 11.93,
+   "hbAbs": 6.47,
+   "spinRate": 2017.35,
+   "vaa": -4.49,
+   "extension": 6.23,
+   "whiffPct": 18.39,
+   "zonePct": 49.91
+  }
+ },
+ {
+  "id": 678906,
+  "name": "Kai-Wei Teng",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 93.47,
+   "fbVeloMax": 96.8,
+   "ivb": 13.01,
+   "hbAbs": 9.59,
+   "spinRate": 2446.9,
+   "vaa": -4.85,
+   "extension": 6.31,
+   "whiffPct": 19.77,
+   "zonePct": 51.03
+  }
+ },
+ {
+  "id": 679883,
+  "name": "Luinder Avila",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 96.46,
+   "fbVeloMax": 99.4,
+   "ivb": 15.41,
+   "hbAbs": 1.9,
+   "spinRate": 2519.46,
+   "vaa": -4.91,
+   "extension": 6.69,
+   "whiffPct": 22.6,
+   "zonePct": 46.22
+  }
+ },
+ {
+  "id": 680570,
+  "name": "Grayson Rodriguez",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 95.96,
+   "fbVeloMax": 98.6,
+   "ivb": 15.29,
+   "hbAbs": 11.21,
+   "spinRate": 2249.18,
+   "vaa": -4.73,
+   "extension": 7.18,
+   "whiffPct": 20.86,
+   "zonePct": 49.41
+  }
+ },
+ {
+  "id": 680573,
+  "name": "Simeon Woods Richardson",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 93.32,
+   "fbVeloMax": 96.3,
+   "ivb": 17.8,
+   "hbAbs": 7.21,
+   "spinRate": 2229.4,
+   "vaa": -5.73,
+   "extension": 6.79,
+   "whiffPct": 16.95,
+   "zonePct": 46.15
+  }
+ },
+ {
+  "id": 680694,
+  "name": "Kyle Bradish",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 94.48,
+   "fbVeloMax": 97.3,
+   "ivb": 13.99,
+   "hbAbs": 2.02,
+   "spinRate": 2398.97,
+   "vaa": -5.16,
+   "extension": 6.3,
+   "whiffPct": 25.38,
+   "zonePct": 42.45
+  }
+ },
+ {
+  "id": 680732,
+  "name": "Sean Burke",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 94.7,
+   "fbVeloMax": 99.3,
+   "ivb": 18.4,
+   "hbAbs": 5.82,
+   "spinRate": 2576.58,
+   "vaa": -4.83,
+   "extension": 6.76,
+   "whiffPct": 25.54,
+   "zonePct": 52.39
+  }
+ },
+ {
+  "id": 680736,
+  "name": "Justin Wrobleski",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 94.03,
+   "fbVeloMax": 97.4,
+   "ivb": 16.17,
+   "hbAbs": 5.91,
+   "spinRate": 2434.7,
+   "vaa": -4.39,
+   "extension": 5.46,
+   "whiffPct": 16.82,
+   "zonePct": 53.37
+  }
+ },
+ {
+  "id": 680742,
+  "name": "Jonathan Bowlan",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 97.25,
+   "fbVeloMax": 99.6,
+   "ivb": 18.01,
+   "hbAbs": 7.99,
+   "spinRate": 2414.53,
+   "vaa": -4.49,
+   "extension": 6.62,
+   "whiffPct": 23.96,
+   "zonePct": 46.37
+  }
+ },
+ {
+  "id": 680744,
+  "name": "Ty Madden",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 93.21,
+   "fbVeloMax": 96.2,
+   "ivb": 15.26,
+   "hbAbs": 5.07,
+   "spinRate": 2310.71,
+   "vaa": -4.62,
+   "extension": 5.89,
+   "whiffPct": 29.63,
+   "zonePct": 38.3
+  }
+ },
+ {
+  "id": 681035,
+  "name": "Christian Scott",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 95.45,
+   "fbVeloMax": 98.1,
+   "ivb": 15.05,
+   "hbAbs": 9.24,
+   "spinRate": 2318.15,
+   "vaa": -4.09,
+   "extension": 6.99,
+   "whiffPct": 26.11,
+   "zonePct": 48.55
+  }
+ },
+ {
+  "id": 681190,
+  "name": "Randy Vásquez",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 95.05,
+   "fbVeloMax": 97.8,
+   "ivb": 15.78,
+   "hbAbs": 9.14,
+   "spinRate": 2442.08,
+   "vaa": -4.83,
+   "extension": 6.02,
+   "whiffPct": 18.33,
+   "zonePct": 50.73
+  }
+ },
+ {
+  "id": 681217,
+  "name": "Chase Silseth",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 95.83,
+   "fbVeloMax": 97.4,
+   "ivb": 16.12,
+   "hbAbs": 6.91,
+   "spinRate": 2389.79,
+   "vaa": -4.58,
+   "extension": 5.97,
+   "whiffPct": 29.23,
+   "zonePct": 45.58
+  }
+ },
+ {
+  "id": 681293,
+  "name": "Spencer Arrighetti",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 92.41,
+   "fbVeloMax": 94.4,
+   "ivb": 13.57,
+   "hbAbs": 10.81,
+   "spinRate": 2339.1,
+   "vaa": -3.96,
+   "extension": 7.24,
+   "whiffPct": 21.1,
+   "zonePct": 45.02
+  }
+ },
+ {
+  "id": 681347,
+  "name": "Mike Burrows",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 94.97,
+   "fbVeloMax": 97.1,
+   "ivb": 16.67,
+   "hbAbs": 9.14,
+   "spinRate": 2284.05,
+   "vaa": -4.56,
+   "extension": 6.39,
+   "whiffPct": 21.28,
+   "zonePct": 48.13
+  }
+ },
+ {
+  "id": 681517,
+  "name": "Kyle Leahy",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 94.33,
+   "fbVeloMax": 97.4,
+   "ivb": 14.48,
+   "hbAbs": 4.72,
+   "spinRate": 2178.45,
+   "vaa": -4.57,
+   "extension": 7.25,
+   "whiffPct": 21.46,
+   "zonePct": 49.47
+  }
+ },
+ {
+  "id": 681870,
+  "name": "Erik Sabrowski",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 93.98,
+   "fbVeloMax": 96.9,
+   "ivb": 19.11,
+   "hbAbs": 9.6,
+   "spinRate": 2538.93,
+   "vaa": -4.53,
+   "extension": 6.65,
+   "whiffPct": 28.0,
+   "zonePct": 47.39
+  }
+ },
+ {
+  "id": 681916,
+  "name": "Dylan Smith",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 95.62,
+   "fbVeloMax": 97.5,
+   "ivb": 18.34,
+   "hbAbs": 3.81,
+   "spinRate": 2459.67,
+   "vaa": -5.01,
+   "extension": 6.6,
+   "whiffPct": 26.22,
+   "zonePct": 51.83
+  }
+ },
+ {
+  "id": 681982,
+  "name": "Grant Anderson",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 93.12,
+   "fbVeloMax": 95.7,
+   "ivb": 12.37,
+   "hbAbs": 10.2,
+   "spinRate": 2402.27,
+   "vaa": -3.82,
+   "extension": 6.56,
+   "whiffPct": 30.0,
+   "zonePct": 49.24
+  }
+ },
+ {
+  "id": 682052,
+  "name": "Jacob Lopez",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 90.51,
+   "fbVeloMax": 93.4,
+   "ivb": 12.59,
+   "hbAbs": 13.73,
+   "spinRate": 2215.75,
+   "vaa": -4.7,
+   "extension": 7.04,
+   "whiffPct": 20.0,
+   "zonePct": 46.98
+  }
+ },
+ {
+  "id": 682227,
+  "name": "Brandon Williamson",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 92.84,
+   "fbVeloMax": 95.5,
+   "ivb": 16.86,
+   "hbAbs": 8.35,
+   "spinRate": 2200.9,
+   "vaa": -5.74,
+   "extension": 6.02,
+   "whiffPct": 22.29,
+   "zonePct": 45.33
+  }
+ },
+ {
+  "id": 682243,
+  "name": "Bryce Miller",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 95.4,
+   "fbVeloMax": 96.8,
+   "ivb": 18.09,
+   "hbAbs": 3.09,
+   "spinRate": 2500.8,
+   "vaa": -4.35,
+   "extension": 6.16,
+   "whiffPct": 18.84,
+   "zonePct": 46.95
+  }
+ },
+ {
+  "id": 682254,
+  "name": "Mason Montgomery",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 98.89,
+   "fbVeloMax": 101.1,
+   "ivb": 17.94,
+   "hbAbs": 4.49,
+   "spinRate": 2237.91,
+   "vaa": -3.99,
+   "extension": 6.99,
+   "whiffPct": 36.27,
+   "zonePct": 51.69
+  }
+ },
+ {
+  "id": 682608,
+  "name": "Peyton Gray",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 92.96,
+   "fbVeloMax": 95.4,
+   "ivb": 16.83,
+   "hbAbs": 11.74,
+   "spinRate": 2325.16,
+   "vaa": -4.71,
+   "extension": 7.0,
+   "whiffPct": 18.92,
+   "zonePct": 51.34
+  }
+ },
+ {
+  "id": 683003,
+  "name": "Jared Jones",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 98.29,
+   "fbVeloMax": 101.5,
+   "ivb": 15.7,
+   "hbAbs": 9.42,
+   "spinRate": 2536.67,
+   "vaa": -4.0,
+   "extension": 6.65,
+   "whiffPct": 29.25,
+   "zonePct": 48.22
+  }
+ },
+ {
+  "id": 683363,
+  "name": "Matt Wilkinson",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 90.33,
+   "fbVeloMax": 91.9,
+   "ivb": 13.68,
+   "hbAbs": 11.86,
+   "spinRate": 2063.03,
+   "vaa": -4.25,
+   "extension": 6.71,
+   "whiffPct": 18.07,
+   "zonePct": 51.5
+  }
+ },
+ {
+  "id": 683618,
+  "name": "Edgardo Henriquez",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 101.27,
+   "fbVeloMax": 104.5,
+   "ivb": 15.55,
+   "hbAbs": 8.5,
+   "spinRate": 2556.93,
+   "vaa": -4.2,
+   "extension": 6.55,
+   "whiffPct": 23.08,
+   "zonePct": 47.57
+  }
+ },
+ {
+  "id": 683627,
+  "name": "Anthony Molina",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 96.15,
+   "fbVeloMax": 97.6,
+   "ivb": 17.81,
+   "hbAbs": 6.11,
+   "spinRate": 2234.05,
+   "vaa": -5.2,
+   "extension": 6.41,
+   "whiffPct": 26.14,
+   "zonePct": 54.04
+  }
+ },
+ {
+  "id": 683769,
+  "name": "Hunter Gaddis",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 95.39,
+   "fbVeloMax": 96.9,
+   "ivb": 16.69,
+   "hbAbs": 6.57,
+   "spinRate": 2259.3,
+   "vaa": -4.91,
+   "extension": 6.97,
+   "whiffPct": 27.27,
+   "zonePct": 43.89
+  }
+ },
+ {
+  "id": 684007,
+  "name": "Shota Imanaga",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 91.4,
+   "fbVeloMax": 93.8,
+   "ivb": 17.94,
+   "hbAbs": 10.93,
+   "spinRate": 2501.01,
+   "vaa": -3.97,
+   "extension": 6.17,
+   "whiffPct": 26.34,
+   "zonePct": 45.54
+  }
+ },
+ {
+  "id": 684442,
+  "name": "Kohl Drake",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 91.43,
+   "fbVeloMax": 92.9,
+   "ivb": 16.01,
+   "hbAbs": 11.41,
+   "spinRate": 2293.85,
+   "vaa": -4.9,
+   "extension": 6.42,
+   "whiffPct": 10.96,
+   "zonePct": 44.89
+  }
+ },
+ {
+  "id": 685126,
+  "name": "Brandon Eisert",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 90.11,
+   "fbVeloMax": 93.1,
+   "ivb": 15.32,
+   "hbAbs": 6.2,
+   "spinRate": 2111.69,
+   "vaa": -3.93,
+   "extension": 7.13,
+   "whiffPct": 29.89,
+   "zonePct": 42.7
+  }
+ },
+ {
+  "id": 685299,
+  "name": "Tanner Gordon",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 92.88,
+   "fbVeloMax": 95.9,
+   "ivb": 14.41,
+   "hbAbs": 9.09,
+   "spinRate": 2239.87,
+   "vaa": -5.41,
+   "extension": 6.15,
+   "whiffPct": 20.89,
+   "zonePct": 54.48
+  }
+ },
+ {
+  "id": 686218,
+  "name": "Emmet Sheehan",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 94.52,
+   "fbVeloMax": 97.2,
+   "ivb": 18.45,
+   "hbAbs": 9.44,
+   "spinRate": 2457.74,
+   "vaa": -3.53,
+   "extension": 6.64,
+   "whiffPct": 26.21,
+   "zonePct": 47.49
+  }
+ },
+ {
+  "id": 686613,
+  "name": "Hunter Brown",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 96.0,
+   "fbVeloMax": 98.2,
+   "ivb": 17.6,
+   "hbAbs": 6.66,
+   "spinRate": 2302.28,
+   "vaa": -4.52,
+   "extension": 6.79,
+   "whiffPct": 25.2,
+   "zonePct": 41.08
+  }
+ },
+ {
+  "id": 686751,
+  "name": "Seth Johnson",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 97.1,
+   "fbVeloMax": 99.6,
+   "ivb": 17.58,
+   "hbAbs": 8.51,
+   "spinRate": 2400.3,
+   "vaa": -3.95,
+   "extension": 6.38,
+   "whiffPct": 35.9,
+   "zonePct": 44.23
+  }
+ },
+ {
+  "id": 686930,
+  "name": "Mason Barnett",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 94.73,
+   "fbVeloMax": 96.8,
+   "ivb": 14.33,
+   "hbAbs": 1.63,
+   "spinRate": 2253.95,
+   "vaa": -5.34,
+   "extension": 6.21,
+   "whiffPct": 22.12,
+   "zonePct": 45.19
+  }
+ },
+ {
+  "id": 686973,
+  "name": "Louis Varland",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 98.65,
+   "fbVeloMax": 101.1,
+   "ivb": 16.47,
+   "hbAbs": 7.57,
+   "spinRate": 2277.77,
+   "vaa": -4.06,
+   "extension": 6.91,
+   "whiffPct": 25.65,
+   "zonePct": 44.44
+  }
+ },
+ {
+  "id": 686993,
+  "name": "Justin Sterner",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 93.62,
+   "fbVeloMax": 95.6,
+   "ivb": 17.6,
+   "hbAbs": 8.45,
+   "spinRate": 2345.69,
+   "vaa": -4.12,
+   "extension": 6.61,
+   "whiffPct": 25.89,
+   "zonePct": 51.2
+  }
+ },
+ {
+  "id": 687064,
+  "name": "Brandon Young",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 94.37,
+   "fbVeloMax": 97.4,
+   "ivb": 17.88,
+   "hbAbs": 5.48,
+   "spinRate": 2236.91,
+   "vaa": -4.52,
+   "extension": 6.46,
+   "whiffPct": 27.73,
+   "zonePct": 46.12
+  }
+ },
+ {
+  "id": 687075,
+  "name": "Brandon Sproat",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 96.16,
+   "fbVeloMax": 99.8,
+   "ivb": 12.98,
+   "hbAbs": 7.33,
+   "spinRate": 1984.47,
+   "vaa": -5.07,
+   "extension": 6.35,
+   "whiffPct": 26.04,
+   "zonePct": 45.22
+  }
+ },
+ {
+  "id": 687273,
+  "name": "Quinn Mathews",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 93.2,
+   "fbVeloMax": 95.6,
+   "ivb": 16.33,
+   "hbAbs": 5.11,
+   "spinRate": 2258.84,
+   "vaa": -4.37,
+   "extension": 6.62,
+   "whiffPct": 20.98,
+   "zonePct": 47.81
+  }
+ },
+ {
+  "id": 687312,
+  "name": "Gabriel Hughes",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 92.54,
+   "fbVeloMax": 94.3,
+   "ivb": 10.48,
+   "hbAbs": 1.82,
+   "spinRate": 2211.23,
+   "vaa": -5.26,
+   "extension": 6.92,
+   "whiffPct": 12.05,
+   "zonePct": 51.48
+  }
+ },
+ {
+  "id": 687396,
+  "name": "Brent Headrick",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 93.82,
+   "fbVeloMax": 97.5,
+   "ivb": 17.53,
+   "hbAbs": 7.79,
+   "spinRate": 2317.8,
+   "vaa": -5.4,
+   "extension": 6.95,
+   "whiffPct": 33.94,
+   "zonePct": 45.13
+  }
+ },
+ {
+  "id": 687473,
+  "name": "Ryan Gusto",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 94.01,
+   "fbVeloMax": 98.1,
+   "ivb": 16.29,
+   "hbAbs": 4.21,
+   "spinRate": 2387.34,
+   "vaa": -4.56,
+   "extension": 6.45,
+   "whiffPct": 17.19,
+   "zonePct": 55.47
+  }
+ },
+ {
+  "id": 687562,
+  "name": "Jake Bennett",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 92.49,
+   "fbVeloMax": 95.3,
+   "ivb": 11.7,
+   "hbAbs": 12.35,
+   "spinRate": 2150.22,
+   "vaa": -4.76,
+   "extension": 7.1,
+   "whiffPct": 19.09,
+   "zonePct": 49.68
+  }
+ },
+ {
+  "id": 687570,
+  "name": "Connor Prielipp",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 95.3,
+   "fbVeloMax": 98.3,
+   "ivb": 15.2,
+   "hbAbs": 8.17,
+   "spinRate": 2249.36,
+   "vaa": -4.81,
+   "extension": 5.83,
+   "whiffPct": 20.96,
+   "zonePct": 47.91
+  }
+ },
+ {
+  "id": 687606,
+  "name": "Paxton Schultz",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 93.68,
+   "fbVeloMax": 94.7,
+   "ivb": 16.16,
+   "hbAbs": 8.29,
+   "spinRate": 2258.26,
+   "vaa": -4.85,
+   "extension": 5.99,
+   "whiffPct": 18.57,
+   "zonePct": 45.28
+  }
+ },
+ {
+  "id": 687911,
+  "name": "Bryan King",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 91.94,
+   "fbVeloMax": 94.2,
+   "ivb": 13.18,
+   "hbAbs": 3.16,
+   "spinRate": 2109.13,
+   "vaa": -4.63,
+   "extension": 6.49,
+   "whiffPct": 19.08,
+   "zonePct": 48.74
+  }
+ },
+ {
+  "id": 687941,
+  "name": "Alec Gamboa",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 95.27,
+   "fbVeloMax": 98.0,
+   "ivb": 17.3,
+   "hbAbs": 3.57,
+   "spinRate": 2162.6,
+   "vaa": -5.23,
+   "extension": 6.3,
+   "whiffPct": 13.14,
+   "zonePct": 53.33
+  }
+ },
+ {
+  "id": 688107,
+  "name": "Robert Gasser",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 93.1,
+   "fbVeloMax": 96.3,
+   "ivb": 14.35,
+   "hbAbs": 7.16,
+   "spinRate": 2229.59,
+   "vaa": -4.14,
+   "extension": 6.93,
+   "whiffPct": 18.15,
+   "zonePct": 50.18
+  }
+ },
+ {
+  "id": 688297,
+  "name": "Chris Roycroft",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 95.65,
+   "fbVeloMax": 99.2,
+   "ivb": 9.2,
+   "hbAbs": 4.71,
+   "spinRate": 2185.15,
+   "vaa": -4.8,
+   "extension": 6.91,
+   "whiffPct": 12.82,
+   "zonePct": 45.49
+  }
+ },
+ {
+  "id": 688642,
+  "name": "Zach Agnos",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 94.4,
+   "fbVeloMax": 96.3,
+   "ivb": 13.86,
+   "hbAbs": 6.79,
+   "spinRate": 2366.81,
+   "vaa": -4.74,
+   "extension": 6.19,
+   "whiffPct": 21.93,
+   "zonePct": 46.26
+  }
+ },
+ {
+  "id": 689147,
+  "name": "Orion Kerkering",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 96.6,
+   "fbVeloMax": 98.9,
+   "ivb": 15.93,
+   "hbAbs": 10.88,
+   "spinRate": 2347.44,
+   "vaa": -4.5,
+   "extension": 6.24,
+   "whiffPct": 24.49,
+   "zonePct": 40.0
+  }
+ },
+ {
+  "id": 689296,
+  "name": "Anthony Nunez",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 96.05,
+   "fbVeloMax": 99.0,
+   "ivb": 16.24,
+   "hbAbs": 4.42,
+   "spinRate": 2628.74,
+   "vaa": -4.71,
+   "extension": 6.53,
+   "whiffPct": 27.46,
+   "zonePct": 43.09
+  }
+ },
+ {
+  "id": 689818,
+  "name": "David Sandlin",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 96.14,
+   "fbVeloMax": 99.4,
+   "ivb": 16.02,
+   "hbAbs": 5.71,
+   "spinRate": 2316.9,
+   "vaa": -4.79,
+   "extension": 6.5,
+   "whiffPct": 22.07,
+   "zonePct": 46.57
+  }
+ },
+ {
+  "id": 690279,
+  "name": "Mason Adams",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 92.77,
+   "fbVeloMax": 94.4,
+   "ivb": 12.1,
+   "hbAbs": 7.39,
+   "spinRate": 2239.66,
+   "vaa": -4.17,
+   "extension": 6.72,
+   "whiffPct": 21.65,
+   "zonePct": 45.13
+  }
+ },
+ {
+  "id": 690986,
+  "name": "Kyle Harrison",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 95.16,
+   "fbVeloMax": 97.6,
+   "ivb": 15.06,
+   "hbAbs": 13.14,
+   "spinRate": 2378.78,
+   "vaa": -3.82,
+   "extension": 6.64,
+   "whiffPct": 29.1,
+   "zonePct": 51.53
+  }
+ },
+ {
+  "id": 690997,
+  "name": "Nolan McLean",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 95.0,
+   "fbVeloMax": 98.1,
+   "ivb": 14.58,
+   "hbAbs": 11.09,
+   "spinRate": 2342.29,
+   "vaa": -4.11,
+   "extension": 6.55,
+   "whiffPct": 20.23,
+   "zonePct": 45.6
+  }
+ },
+ {
+  "id": 691587,
+  "name": "Eury Pérez",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 97.99,
+   "fbVeloMax": 100.8,
+   "ivb": 18.35,
+   "hbAbs": 11.1,
+   "spinRate": 2702.53,
+   "vaa": -4.85,
+   "extension": 6.63,
+   "whiffPct": 27.58,
+   "zonePct": 47.2
+  }
+ },
+ {
+  "id": 691725,
+  "name": "Andrew Painter",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 96.42,
+   "fbVeloMax": 99.6,
+   "ivb": 17.59,
+   "hbAbs": 2.97,
+   "spinRate": 2334.01,
+   "vaa": -5.22,
+   "extension": 6.53,
+   "whiffPct": 26.2,
+   "zonePct": 48.23
+  }
+ },
+ {
+  "id": 691799,
+  "name": "Grant Taylor",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 98.44,
+   "fbVeloMax": 101.9,
+   "ivb": 16.77,
+   "hbAbs": 2.27,
+   "spinRate": 2334.98,
+   "vaa": -4.61,
+   "extension": 7.2,
+   "whiffPct": 28.43,
+   "zonePct": 51.72
+  }
+ },
+ {
+  "id": 691946,
+  "name": "George Klassen",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 96.61,
+   "fbVeloMax": 99.2,
+   "ivb": 15.32,
+   "hbAbs": 13.18,
+   "spinRate": 2352.72,
+   "vaa": -4.96,
+   "extension": 6.36,
+   "whiffPct": 29.5,
+   "zonePct": 45.79
+  }
+ },
+ {
+  "id": 693433,
+  "name": "Bryan Woo",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 95.93,
+   "fbVeloMax": 99.3,
+   "ivb": 14.21,
+   "hbAbs": 11.06,
+   "spinRate": 2257.44,
+   "vaa": -3.77,
+   "extension": 6.31,
+   "whiffPct": 19.45,
+   "zonePct": 49.92
+  }
+ },
+ {
+  "id": 693645,
+  "name": "Cam Schlittler",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 97.77,
+   "fbVeloMax": 101.0,
+   "ivb": 16.7,
+   "hbAbs": 5.72,
+   "spinRate": 2511.05,
+   "vaa": -4.47,
+   "extension": 6.84,
+   "whiffPct": 26.57,
+   "zonePct": 50.16
+  }
+ },
+ {
+  "id": 693821,
+  "name": "Bryce Elder",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 91.78,
+   "fbVeloMax": 95.2,
+   "ivb": 15.53,
+   "hbAbs": 4.5,
+   "spinRate": 2243.04,
+   "vaa": -4.94,
+   "extension": 6.26,
+   "whiffPct": 20.55,
+   "zonePct": 47.32
+  }
+ },
+ {
+  "id": 693855,
+  "name": "Ian Seymour",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 90.86,
+   "fbVeloMax": 93.9,
+   "ivb": 17.51,
+   "hbAbs": 6.39,
+   "spinRate": 2158.44,
+   "vaa": -4.22,
+   "extension": 6.29,
+   "whiffPct": 30.81,
+   "zonePct": 49.18
+  }
+ },
+ {
+  "id": 694297,
+  "name": "Brandon Pfaadt",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 93.15,
+   "fbVeloMax": 95.4,
+   "ivb": 14.82,
+   "hbAbs": 6.27,
+   "spinRate": 2499.58,
+   "vaa": -4.54,
+   "extension": 6.6,
+   "whiffPct": 19.07,
+   "zonePct": 49.76
+  }
+ },
+ {
+  "id": 694477,
+  "name": "Chad Patrick",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 95.78,
+   "fbVeloMax": 97.7,
+   "ivb": 15.05,
+   "hbAbs": 7.44,
+   "spinRate": 2346.44,
+   "vaa": -4.29,
+   "extension": 6.07,
+   "whiffPct": 30.87,
+   "zonePct": 48.72
+  }
+ },
+ {
+  "id": 694795,
+  "name": "Josh Ekness",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 98.47,
+   "fbVeloMax": 101.1,
+   "ivb": 14.24,
+   "hbAbs": 7.04,
+   "spinRate": 2528.82,
+   "vaa": -4.09,
+   "extension": 6.77,
+   "whiffPct": 17.28,
+   "zonePct": 47.16
+  }
+ },
+ {
+  "id": 694819,
+  "name": "Jacob Misiorowski",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 100.52,
+   "fbVeloMax": 105.5,
+   "ivb": 15.27,
+   "hbAbs": 9.88,
+   "spinRate": 2594.99,
+   "vaa": -3.83,
+   "extension": 7.58,
+   "whiffPct": 30.08,
+   "zonePct": 48.56
+  }
+ },
+ {
+  "id": 694918,
+  "name": "Blade Tidwell",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 94.58,
+   "fbVeloMax": 98.5,
+   "ivb": 16.89,
+   "hbAbs": 7.15,
+   "spinRate": 2225.64,
+   "vaa": -4.9,
+   "extension": 6.48,
+   "whiffPct": 14.85,
+   "zonePct": 49.09
+  }
+ },
+ {
+  "id": 694973,
+  "name": "Paul Skenes",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 96.61,
+   "fbVeloMax": 99.5,
+   "ivb": 13.28,
+   "hbAbs": 12.26,
+   "spinRate": 2211.3,
+   "vaa": -4.35,
+   "extension": 6.74,
+   "whiffPct": 31.32,
+   "zonePct": 47.61
+  }
+ },
+ {
+  "id": 695076,
+  "name": "Rhett Lowder",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 93.19,
+   "fbVeloMax": 96.3,
+   "ivb": 13.89,
+   "hbAbs": 10.68,
+   "spinRate": 2288.42,
+   "vaa": -4.86,
+   "extension": 6.17,
+   "whiffPct": 16.03,
+   "zonePct": 48.7
+  }
+ },
+ {
+  "id": 695239,
+  "name": "Robby Ahlstrom",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 94.22,
+   "fbVeloMax": 96.6,
+   "ivb": 17.32,
+   "hbAbs": 4.98,
+   "spinRate": 2173.83,
+   "vaa": -4.62,
+   "extension": 6.34,
+   "whiffPct": 21.65,
+   "zonePct": 50.99
+  }
+ },
+ {
+  "id": 695243,
+  "name": "Mason Miller",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 101.58,
+   "fbVeloMax": 103.5,
+   "ivb": 16.38,
+   "hbAbs": 5.61,
+   "spinRate": 2511.53,
+   "vaa": -4.56,
+   "extension": 6.77,
+   "whiffPct": 40.0,
+   "zonePct": 46.45
+  }
+ },
+ {
+  "id": 695380,
+  "name": "Alex Hoppe",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 98.63,
+   "fbVeloMax": 100.9,
+   "ivb": 15.21,
+   "hbAbs": 3.64,
+   "spinRate": 2289.61,
+   "vaa": -4.44,
+   "extension": 6.43,
+   "whiffPct": 26.21,
+   "zonePct": 43.83
+  }
+ },
+ {
+  "id": 695418,
+  "name": "Brad Lord",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 94.42,
+   "fbVeloMax": 97.0,
+   "ivb": 10.79,
+   "hbAbs": 15.66,
+   "spinRate": 2447.88,
+   "vaa": -4.84,
+   "extension": 5.41,
+   "whiffPct": 19.89,
+   "zonePct": 55.18
+  }
+ },
+ {
+  "id": 695505,
+  "name": "Chase Burns",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 97.31,
+   "fbVeloMax": 100.3,
+   "ivb": 18.96,
+   "hbAbs": 3.37,
+   "spinRate": 2645.94,
+   "vaa": -5.07,
+   "extension": 6.33,
+   "whiffPct": 32.23,
+   "zonePct": 41.46
+  }
+ },
+ {
+  "id": 695611,
+  "name": "Gage Jump",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 96.23,
+   "fbVeloMax": 99.5,
+   "ivb": 16.47,
+   "hbAbs": 8.4,
+   "spinRate": 2355.21,
+   "vaa": -4.47,
+   "extension": 6.45,
+   "whiffPct": 21.77,
+   "zonePct": 48.9
+  }
+ },
+ {
+  "id": 695684,
+  "name": "Elmer Rodríguez",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 95.07,
+   "fbVeloMax": 97.8,
+   "ivb": 11.52,
+   "hbAbs": 9.55,
+   "spinRate": 1908.04,
+   "vaa": -4.75,
+   "extension": 6.59,
+   "whiffPct": 23.81,
+   "zonePct": 44.65
+  }
+ },
+ {
+  "id": 696149,
+  "name": "Bubba Chandler",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 97.77,
+   "fbVeloMax": 101.5,
+   "ivb": 16.55,
+   "hbAbs": 10.12,
+   "spinRate": 2380.98,
+   "vaa": -4.25,
+   "extension": 6.6,
+   "whiffPct": 11.27,
+   "zonePct": 50.67
+  }
+ },
+ {
+  "id": 696519,
+  "name": "Samy Natera Jr.",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 94.98,
+   "fbVeloMax": 97.5,
+   "ivb": 19.49,
+   "hbAbs": 4.84,
+   "spinRate": 2316.65,
+   "vaa": -5.05,
+   "extension": 6.79,
+   "whiffPct": 26.32,
+   "zonePct": 44.68
+  }
+ },
+ {
+  "id": 699134,
+  "name": "Bradgley Rodriguez",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 98.09,
+   "fbVeloMax": 100.5,
+   "ivb": 17.24,
+   "hbAbs": 5.09,
+   "spinRate": 2437.62,
+   "vaa": -4.58,
+   "extension": 6.21,
+   "whiffPct": 28.22,
+   "zonePct": 51.92
+  }
+ },
+ {
+  "id": 700241,
+  "name": "Michael McGreevy",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 91.44,
+   "fbVeloMax": 93.6,
+   "ivb": 12.09,
+   "hbAbs": 8.32,
+   "spinRate": 2233.29,
+   "vaa": -4.87,
+   "extension": 6.74,
+   "whiffPct": 17.37,
+   "zonePct": 45.83
+  }
+ },
+ {
+  "id": 700249,
+  "name": "Cade Povich",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 91.88,
+   "fbVeloMax": 93.9,
+   "ivb": 17.82,
+   "hbAbs": 6.92,
+   "spinRate": 2460.5,
+   "vaa": -4.76,
+   "extension": 6.32,
+   "whiffPct": 24.12,
+   "zonePct": 45.27
+  }
+ },
+ {
+  "id": 700363,
+  "name": "AJ Smith-Shawver",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 96.7,
+   "fbVeloMax": 99.6,
+   "ivb": 15.89,
+   "hbAbs": 10.07,
+   "spinRate": 2173.62,
+   "vaa": -4.46,
+   "extension": 6.61,
+   "whiffPct": 15.15,
+   "zonePct": 48.31
+  }
+ },
+ {
+  "id": 700669,
+  "name": "Gordon Graceffo",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 95.21,
+   "fbVeloMax": 97.6,
+   "ivb": 15.41,
+   "hbAbs": 6.85,
+   "spinRate": 2050.42,
+   "vaa": -4.86,
+   "extension": 6.32,
+   "whiffPct": 20.95,
+   "zonePct": 39.46
+  }
+ },
+ {
+  "id": 700712,
+  "name": "Walbert Ureña",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 98.27,
+   "fbVeloMax": 101.1,
+   "ivb": 12.37,
+   "hbAbs": 8.81,
+   "spinRate": 2261.09,
+   "vaa": -5.49,
+   "extension": 6.04,
+   "whiffPct": 27.21,
+   "zonePct": 45.86
+  }
+ },
+ {
+  "id": 701542,
+  "name": "Will Warren",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 93.48,
+   "fbVeloMax": 96.5,
+   "ivb": 14.83,
+   "hbAbs": 7.04,
+   "spinRate": 2533.66,
+   "vaa": -4.55,
+   "extension": 6.75,
+   "whiffPct": 22.66,
+   "zonePct": 45.23
+  }
+ },
+ {
+  "id": 701656,
+  "name": "Logan Henderson",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 93.11,
+   "fbVeloMax": 95.3,
+   "ivb": 16.75,
+   "hbAbs": 11.74,
+   "spinRate": 2303.2,
+   "vaa": -4.13,
+   "extension": 6.25,
+   "whiffPct": 23.14,
+   "zonePct": 55.79
+  }
+ },
+ {
+  "id": 702021,
+  "name": "Will Dion",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 91.38,
+   "fbVeloMax": 93.4,
+   "ivb": 19.8,
+   "hbAbs": 1.91,
+   "spinRate": 2341.6,
+   "vaa": -4.39,
+   "extension": 6.27,
+   "whiffPct": 19.23,
+   "zonePct": 47.83
+  }
+ },
+ {
+  "id": 702056,
+  "name": "Trey Yesavage",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 94.08,
+   "fbVeloMax": 95.7,
+   "ivb": 19.41,
+   "hbAbs": 4.86,
+   "spinRate": 2261.98,
+   "vaa": -5.68,
+   "extension": 6.14,
+   "whiffPct": 21.65,
+   "zonePct": 40.98
+  }
+ },
+ {
+  "id": 702070,
+  "name": "Noah Cameron",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 92.54,
+   "fbVeloMax": 94.8,
+   "ivb": 16.41,
+   "hbAbs": 5.93,
+   "spinRate": 2290.28,
+   "vaa": -5.05,
+   "extension": 6.32,
+   "whiffPct": 25.09,
+   "zonePct": 47.45
+  }
+ },
+ {
+  "id": 702193,
+  "name": "Andrew Morris",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 97.08,
+   "fbVeloMax": 100.5,
+   "ivb": 16.94,
+   "hbAbs": 4.55,
+   "spinRate": 2087.2,
+   "vaa": -5.21,
+   "extension": 6.28,
+   "whiffPct": 19.8,
+   "zonePct": 53.98
+  }
+ },
+ {
+  "id": 702885,
+  "name": "Cesar Perdomo",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 92.82,
+   "fbVeloMax": 95.6,
+   "ivb": 16.33,
+   "hbAbs": 8.56,
+   "spinRate": 2176.57,
+   "vaa": -4.44,
+   "extension": 5.77,
+   "whiffPct": 21.33,
+   "zonePct": 43.75
+  }
+ },
+ {
+  "id": 800048,
+  "name": "Parker Messick",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 93.89,
+   "fbVeloMax": 97.7,
+   "ivb": 16.57,
+   "hbAbs": 5.38,
+   "spinRate": 2176.09,
+   "vaa": -4.13,
+   "extension": 6.56,
+   "whiffPct": 23.69,
+   "zonePct": 47.76
+  }
+ },
+ {
+  "id": 800311,
+  "name": "Didier Fuentes",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 97.46,
+   "fbVeloMax": 100.3,
+   "ivb": 15.22,
+   "hbAbs": 9.9,
+   "spinRate": 2104.59,
+   "vaa": -3.7,
+   "extension": 6.91,
+   "whiffPct": 26.97,
+   "zonePct": 51.45
+  }
+ },
+ {
+  "id": 800600,
+  "name": "Jackson Kent",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 92.91,
+   "fbVeloMax": 95.7,
+   "ivb": 15.75,
+   "hbAbs": 4.65,
+   "spinRate": 2101.45,
+   "vaa": -4.51,
+   "extension": 7.07,
+   "whiffPct": 23.75,
+   "zonePct": 39.18
+  }
+ },
+ {
+  "id": 801139,
+  "name": "Payton Tolle",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 95.13,
+   "fbVeloMax": 98.7,
+   "ivb": 15.68,
+   "hbAbs": 9.18,
+   "spinRate": 2275.39,
+   "vaa": -4.25,
+   "extension": 7.32,
+   "whiffPct": 27.31,
+   "zonePct": 51.16
+  }
+ },
+ {
+  "id": 801403,
+  "name": "Chase Dollander",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 98.65,
+   "fbVeloMax": 101.1,
+   "ivb": 12.18,
+   "hbAbs": 11.18,
+   "spinRate": 2357.0,
+   "vaa": -4.08,
+   "extension": 6.4,
+   "whiffPct": 25.14,
+   "zonePct": 49.34
+  }
+ },
+ {
+  "id": 804636,
+  "name": "Jonah Tong",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 95.59,
+   "fbVeloMax": 97.9,
+   "ivb": 17.65,
+   "hbAbs": 6.68,
+   "spinRate": 2243.46,
+   "vaa": -4.45,
+   "extension": 6.6,
+   "whiffPct": 20.0,
+   "zonePct": 45.28
+  }
+ },
+ {
+  "id": 805123,
+  "name": "AJ Blubaugh",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 95.93,
+   "fbVeloMax": 99.3,
+   "ivb": 17.02,
+   "hbAbs": 10.51,
+   "spinRate": 2270.92,
+   "vaa": -4.75,
+   "extension": 6.52,
+   "whiffPct": 24.03,
+   "zonePct": 44.74
+  }
+ },
+ {
+  "id": 805673,
+  "name": "Zebby Matthews",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 94.9,
+   "fbVeloMax": 98.2,
+   "ivb": 16.08,
+   "hbAbs": 8.25,
+   "spinRate": 2300.32,
+   "vaa": -5.03,
+   "extension": 6.45,
+   "whiffPct": 15.03,
+   "zonePct": 45.53
+  }
+ },
+ {
+  "id": 807739,
+  "name": "Kade Anderson",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 93.51,
+   "fbVeloMax": 95.3,
+   "ivb": 16.04,
+   "hbAbs": 6.72,
+   "spinRate": 1966.15,
+   "vaa": -5.2,
+   "extension": 6.89,
+   "whiffPct": 22.99,
+   "zonePct": 56.86
+  }
+ },
+ {
+  "id": 807743,
+  "name": "Sean Sullivan",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 87.73,
+   "fbVeloMax": 91.2,
+   "ivb": 13.43,
+   "hbAbs": 10.34,
+   "spinRate": 2180.45,
+   "vaa": -5.24,
+   "extension": 7.74,
+   "whiffPct": 11.24,
+   "zonePct": 59.89
+  }
+ },
+ {
+  "id": 808825,
+  "name": "Andrew Sears",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 93.84,
+   "fbVeloMax": 96.7,
+   "ivb": 13.9,
+   "hbAbs": 11.67,
+   "spinRate": 2201.38,
+   "vaa": -4.37,
+   "extension": 6.75,
+   "whiffPct": 27.1,
+   "zonePct": 43.5
+  }
+ },
+ {
+  "id": 808963,
+  "name": "Roki Sasaki",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 98.25,
+   "fbVeloMax": 101.8,
+   "ivb": 16.09,
+   "hbAbs": 9.38,
+   "spinRate": 2228.38,
+   "vaa": -5.19,
+   "extension": 7.11,
+   "whiffPct": 33.33,
+   "zonePct": 45.99
+  }
+ },
+ {
+  "id": 808967,
+  "name": "Yoshinobu Yamamoto",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 96.16,
+   "fbVeloMax": 98.2,
+   "ivb": 15.68,
+   "hbAbs": 8.47,
+   "spinRate": 2264.13,
+   "vaa": -4.11,
+   "extension": 6.57,
+   "whiffPct": 26.05,
+   "zonePct": 46.86
+  }
+ },
+ {
+  "id": 813349,
+  "name": "Connelly Early",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 93.5,
+   "fbVeloMax": 96.5,
+   "ivb": 16.27,
+   "hbAbs": 10.54,
+   "spinRate": 2363.16,
+   "vaa": -4.3,
+   "extension": 6.81,
+   "whiffPct": 24.48,
+   "zonePct": 45.59
+  }
+ },
+ {
+  "id": 815083,
+  "name": "Mitch Farris",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 92.13,
+   "fbVeloMax": 94.7,
+   "ivb": 17.08,
+   "hbAbs": 9.21,
+   "spinRate": 2170.66,
+   "vaa": -5.47,
+   "extension": 6.7,
+   "whiffPct": 27.88,
+   "zonePct": 46.0
+  }
+ },
+ {
+  "id": 837227,
+  "name": "Tatsuya Imai",
+  "kind": "pitcher",
+  "metrics": {
+   "fbVeloAvg": 94.85,
+   "fbVeloMax": 98.3,
+   "ivb": 11.05,
+   "hbAbs": 12.73,
+   "spinRate": 2016.39,
+   "vaa": -4.31,
+   "extension": 5.96,
+   "whiffPct": 32.92,
+   "zonePct": 43.05
+  }
+ }
+]

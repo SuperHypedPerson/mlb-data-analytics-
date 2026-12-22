@@ -1,0 +1,542 @@
+[
+ {
+  "id": 133,
+  "name": "Athletics",
+  "abbr": "ATH",
+  "league": "American League",
+  "division": "American League West",
+  "needs": {
+   "C": 48,
+   "1B": 68,
+   "2B": 51,
+   "3B": 33,
+   "SS": 43,
+   "CF": 47,
+   "COF": 54,
+   "SP": 90,
+   "RP": 73
+  }
+ },
+ {
+  "id": 144,
+  "name": "Atlanta Braves",
+  "abbr": "ATL",
+  "league": "National League",
+  "division": "National League East",
+  "needs": {
+   "C": 30,
+   "1B": 50,
+   "2B": 53,
+   "3B": 58,
+   "SS": 89,
+   "CF": 32,
+   "COF": 58,
+   "SP": 43,
+   "RP": 31
+  }
+ },
+ {
+  "id": 109,
+  "name": "Arizona Diamondbacks",
+  "abbr": "AZ",
+  "league": "National League",
+  "division": "National League West",
+  "needs": {
+   "C": 21,
+   "1B": 68,
+   "2B": 45,
+   "3B": 47,
+   "SS": 40,
+   "CF": 45,
+   "COF": 37,
+   "SP": 59,
+   "RP": 37
+  }
+ },
+ {
+  "id": 110,
+  "name": "Baltimore Orioles",
+  "abbr": "BAL",
+  "league": "American League",
+  "division": "American League East",
+  "needs": {
+   "C": 59,
+   "1B": 29,
+   "2B": 63,
+   "3B": 36,
+   "SS": 43,
+   "CF": 65,
+   "COF": 75,
+   "SP": 53,
+   "RP": 51
+  }
+ },
+ {
+  "id": 111,
+  "name": "Boston Red Sox",
+  "abbr": "BOS",
+  "league": "American League",
+  "division": "American League East",
+  "needs": {
+   "C": 47,
+   "1B": 40,
+   "2B": 53,
+   "3B": 47,
+   "SS": 63,
+   "CF": 42,
+   "COF": 59,
+   "SP": 35,
+   "RP": 38
+  }
+ },
+ {
+  "id": 112,
+  "name": "Chicago Cubs",
+  "abbr": "CHC",
+  "league": "National League",
+  "division": "National League Central",
+  "needs": {
+   "C": 48,
+   "1B": 49,
+   "2B": 51,
+   "3B": 43,
+   "SS": 58,
+   "CF": 12,
+   "COF": 40,
+   "SP": 65,
+   "RP": 54
+  }
+ },
+ {
+  "id": 113,
+  "name": "Cincinnati Reds",
+  "abbr": "CIN",
+  "league": "National League",
+  "division": "National League Central",
+  "needs": {
+   "C": 57,
+   "1B": 45,
+   "2B": 63,
+   "3B": 86,
+   "SS": 17,
+   "CF": 57,
+   "COF": 50,
+   "SP": 72,
+   "RP": 56
+  }
+ },
+ {
+  "id": 114,
+  "name": "Cleveland Guardians",
+  "abbr": "CLE",
+  "league": "American League",
+  "division": "American League Central",
+  "needs": {
+   "C": 60,
+   "1B": 52,
+   "2B": 40,
+   "3B": 61,
+   "SS": 45,
+   "CF": 72,
+   "COF": 45,
+   "SP": 39,
+   "RP": 36
+  }
+ },
+ {
+  "id": 115,
+  "name": "Colorado Rockies",
+  "abbr": "COL",
+  "league": "National League",
+  "division": "National League West",
+  "needs": {
+   "C": 35,
+   "1B": 29,
+   "2B": 36,
+   "3B": 37,
+   "SS": 57,
+   "CF": 28,
+   "COF": 46,
+   "SP": 92,
+   "RP": 74
+  }
+ },
+ {
+  "id": 145,
+  "name": "Chicago White Sox",
+  "abbr": "CWS",
+  "league": "American League",
+  "division": "American League Central",
+  "needs": {
+   "C": 65,
+   "1B": 46,
+   "2B": 30,
+   "3B": 30,
+   "SS": 51,
+   "CF": 48,
+   "COF": 43,
+   "SP": 58,
+   "RP": 44
+  }
+ },
+ {
+  "id": 116,
+  "name": "Detroit Tigers",
+  "abbr": "DET",
+  "league": "American League",
+  "division": "American League Central",
+  "needs": {
+   "C": 38,
+   "1B": 36,
+   "2B": 38,
+   "3B": 62,
+   "SS": 38,
+   "CF": 32,
+   "COF": 51,
+   "SP": 50,
+   "RP": 45
+  }
+ },
+ {
+  "id": 117,
+  "name": "Houston Astros",
+  "abbr": "HOU",
+  "league": "American League",
+  "division": "American League West",
+  "needs": {
+   "C": 55,
+   "1B": 30,
+   "2B": 60,
+   "3B": 35,
+   "SS": 39,
+   "CF": 66,
+   "COF": 71,
+   "SP": 47,
+   "RP": 42
+  }
+ },
+ {
+  "id": 118,
+  "name": "Kansas City Royals",
+  "abbr": "KC",
+  "league": "American League",
+  "division": "American League Central",
+  "needs": {
+   "C": 27,
+   "1B": 65,
+   "2B": 42,
+   "3B": 51,
+   "SS": 34,
+   "CF": 77,
+   "COF": 46,
+   "SP": 58,
+   "RP": 73
+  }
+ },
+ {
+  "id": 108,
+  "name": "Los Angeles Angels",
+  "abbr": "LAA",
+  "league": "American League",
+  "division": "American League West",
+  "needs": {
+   "C": 95,
+   "1B": 59,
+   "2B": 67,
+   "3B": 55,
+   "SS": 35,
+   "CF": 47,
+   "COF": 65,
+   "SP": 45,
+   "RP": 49
+  }
+ },
+ {
+  "id": 119,
+  "name": "Los Angeles Dodgers",
+  "abbr": "LAD",
+  "league": "National League",
+  "division": "National League West",
+  "needs": {
+   "C": 42,
+   "1B": 56,
+   "2B": 55,
+   "3B": 47,
+   "SS": 47,
+   "CF": 31,
+   "COF": 60,
+   "SP": 27,
+   "RP": 47
+  }
+ },
+ {
+  "id": 146,
+  "name": "Miami Marlins",
+  "abbr": "MIA",
+  "league": "National League",
+  "division": "National League East",
+  "needs": {
+   "C": 50,
+   "1B": 51,
+   "2B": 42,
+   "3B": 39,
+   "SS": 36,
+   "CF": 50,
+   "COF": 38,
+   "SP": 43,
+   "RP": 57
+  }
+ },
+ {
+  "id": 158,
+  "name": "Milwaukee Brewers",
+  "abbr": "MIL",
+  "league": "National League",
+  "division": "National League Central",
+  "needs": {
+   "C": 43,
+   "1B": 45,
+   "2B": 21,
+   "3B": 57,
+   "SS": 43,
+   "CF": 44,
+   "COF": 45,
+   "SP": 30,
+   "RP": 33
+  }
+ },
+ {
+  "id": 142,
+  "name": "Minnesota Twins",
+  "abbr": "MIN",
+  "league": "American League",
+  "division": "American League Central",
+  "needs": {
+   "C": 49,
+   "1B": 62,
+   "2B": 32,
+   "3B": 43,
+   "SS": 51,
+   "CF": 51,
+   "COF": 65,
+   "SP": 52,
+   "RP": 56
+  }
+ },
+ {
+  "id": 121,
+  "name": "New York Mets",
+  "abbr": "NYM",
+  "league": "National League",
+  "division": "National League East",
+  "needs": {
+   "C": 44,
+   "1B": 73,
+   "2B": 77,
+   "3B": 50,
+   "SS": 51,
+   "CF": 46,
+   "COF": 18,
+   "SP": 41,
+   "RP": 75
+  }
+ },
+ {
+  "id": 147,
+  "name": "New York Yankees",
+  "abbr": "NYY",
+  "league": "American League",
+  "division": "American League East",
+  "needs": {
+   "C": 61,
+   "1B": 35,
+   "2B": 45,
+   "3B": 61,
+   "SS": 54,
+   "CF": 70,
+   "COF": 47,
+   "SP": 30,
+   "RP": 41
+  }
+ },
+ {
+  "id": 143,
+  "name": "Philadelphia Phillies",
+  "abbr": "PHI",
+  "league": "National League",
+  "division": "National League East",
+  "needs": {
+   "C": 86,
+   "1B": 37,
+   "2B": 39,
+   "3B": 54,
+   "SS": 62,
+   "CF": 53,
+   "COF": 57,
+   "SP": 43,
+   "RP": 60
+  }
+ },
+ {
+  "id": 134,
+  "name": "Pittsburgh Pirates",
+  "abbr": "PIT",
+  "league": "National League",
+  "division": "National League Central",
+  "needs": {
+   "C": 47,
+   "1B": 57,
+   "2B": 29,
+   "3B": 42,
+   "SS": 50,
+   "CF": 48,
+   "COF": 45,
+   "SP": 39,
+   "RP": 46
+  }
+ },
+ {
+  "id": 135,
+  "name": "San Diego Padres",
+  "abbr": "SD",
+  "league": "National League",
+  "division": "National League West",
+  "needs": {
+   "C": 49,
+   "1B": 48,
+   "2B": 74,
+   "3B": 58,
+   "SS": 62,
+   "CF": 40,
+   "COF": 36,
+   "SP": 49,
+   "RP": 38
+  }
+ },
+ {
+  "id": 136,
+  "name": "Seattle Mariners",
+  "abbr": "SEA",
+  "league": "American League",
+  "division": "American League West",
+  "needs": {
+   "C": 53,
+   "1B": 59,
+   "2B": 42,
+   "3B": 76,
+   "SS": 54,
+   "CF": 50,
+   "COF": 28,
+   "SP": 45,
+   "RP": 56
+  }
+ },
+ {
+  "id": 137,
+  "name": "San Francisco Giants",
+  "abbr": "SF",
+  "league": "National League",
+  "division": "National League West",
+  "needs": {
+   "C": 58,
+   "1B": 70,
+   "2B": 67,
+   "3B": 74,
+   "SS": 70,
+   "CF": 55,
+   "COF": 75,
+   "SP": 41,
+   "RP": 53
+  }
+ },
+ {
+  "id": 138,
+  "name": "St. Louis Cardinals",
+  "abbr": "STL",
+  "league": "National League",
+  "division": "National League Central",
+  "needs": {
+   "C": 51,
+   "1B": 42,
+   "2B": 42,
+   "3B": 69,
+   "SS": 54,
+   "CF": 67,
+   "COF": 47,
+   "SP": 47,
+   "RP": 50
+  }
+ },
+ {
+  "id": 139,
+  "name": "Tampa Bay Rays",
+  "abbr": "TB",
+  "league": "American League",
+  "division": "American League East",
+  "needs": {
+   "C": 36,
+   "1B": 46,
+   "2B": 54,
+   "3B": 19,
+   "SS": 70,
+   "CF": 74,
+   "COF": 47,
+   "SP": 42,
+   "RP": 57
+  }
+ },
+ {
+  "id": 140,
+  "name": "Texas Rangers",
+  "abbr": "TEX",
+  "league": "American League",
+  "division": "American League West",
+  "needs": {
+   "C": 61,
+   "1B": 63,
+   "2B": 46,
+   "3B": 38,
+   "SS": 46,
+   "CF": 67,
+   "COF": 54,
+   "SP": 61,
+   "RP": 50
+  }
+ },
+ {
+  "id": 141,
+  "name": "Toronto Blue Jays",
+  "abbr": "TOR",
+  "league": "American League",
+  "division": "American League East",
+  "needs": {
+   "C": 38,
+   "1B": 64,
+   "2B": 62,
+   "3B": 45,
+   "SS": 58,
+   "CF": 55,
+   "COF": 70,
+   "SP": 55,
+   "RP": 29
+  }
+ },
+ {
+  "id": 120,
+  "name": "Washington Nationals",
+  "abbr": "WSH",
+  "league": "National League",
+  "division": "National League East",
+  "needs": {
+   "C": 38,
+   "1B": 47,
+   "2B": 80,
+   "3B": 48,
+   "SS": 26,
+   "CF": 53,
+   "COF": 30,
+   "SP": 43,
+   "RP": 51
+  }
+ }
+]

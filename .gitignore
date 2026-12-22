@@ -1,0 +1,14 @@
+node_modules
+dist
+dist-artifact
+*.log
+*.tsbuildinfo
+.venv
+__pycache__/
+.pytest_cache/
+data_pipeline/cache/*
+!data_pipeline/cache/.gitkeep
+data_pipeline/drop_in/*
+!data_pipeline/drop_in/.gitkeep
+# Drop-in amateur data can name minors, so it stays on your machine.
+src/data/generated/amateur_prospects.json

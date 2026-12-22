@@ -4,7 +4,7 @@ import { mergeBaselines, SHIPPED_BASELINES, type Baselines } from './baselines.t
 import demo from './prospects.json' with { type: 'json' };
 import { buildTeams } from './teams.ts';
 
-const files = import.meta.glob('./generated/*.json', { eager: true, import: 'default' });
+const files = import.meta.glob(['./generated/*.json', '!./generated/draft_history.json'], { eager: true, import: 'default' });
 const generated = <T,>(name: string, fallback: T) => (files[`./generated/${name}.json`] as T | undefined) ?? fallback;
 
 export interface StepStatus { status: 'ok' | 'stale' | 'skipped'; at?: string; triedAt?: string; source?: string; rows?: number; exported?: number; reason?: string }

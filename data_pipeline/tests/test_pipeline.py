@@ -145,7 +145,8 @@ def test_team_needs_find_the_weak_spot():
     assert needs["AAA"]["SS"] > needs["BBB"]["SS"] > needs["CCC"]["SS"]
     assert needs["AAA"]["C"] < 50
     invested = team_needs_builder.build_needs(players, [{"team_abbr": "AAA", "round": "1", "position": "SS"}])
-    assert invested["AAA"]["SS"] == needs["AAA"]["SS"] - 5
+    assert invested["AAA"]["SS"] < needs["AAA"]["SS"] and invested["BBB"]["SS"] > needs["BBB"]["SS"]
+    assert sum(t["SS"] for t in invested.values()) == pytest.approx(sum(t["SS"] for t in needs.values()), abs=2)  # 50 stays average
 
 
 # ---------- amateur CSV ----------

@@ -75,44 +75,6 @@
   "state": "NC"
  },
  {
-  "id": "ncaa-9699227",
-  "name": "Myles Bailey",
-  "source": "ncaa",
-  "draftYear": 2027,
-  "classYear": "JR",
-  "level": "NCAA_D1",
-  "kind": "hitter",
-  "position": "1B",
-  "school": "Florida St.",
-  "conference": "ACC",
-  "age": 21.2,
-  "ageEstimated": true,
-  "heightIn": 76,
-  "lines": [
-   {
-    "level": "NCAA_D1",
-    "label": "2026",
-    "conference": "ACC",
-    "school": "Florida St.",
-    "n": 122.0,
-    "stats": {
-     "avg": 0.3625,
-     "obp": 0.582,
-     "slg": 0.9125,
-     "iso": 0.55,
-     "kPct": 24.5902,
-     "bbPct": 28.6885
-    },
-    "extra": {
-     "hr": 13,
-     "sb": 3
-    }
-   }
-  ],
-  "tracking": {},
-  "state": "FL"
- },
- {
   "id": "ncaa-9689123",
   "name": "Dax Whitney",
   "source": "ncaa",
@@ -448,43 +410,6 @@
   "state": "MS"
  },
  {
-  "id": "ncaa-9679044",
-  "name": "Hunter Dietz",
-  "source": "ncaa",
-  "draftYear": 2027,
-  "classYear": "JR",
-  "level": "NCAA_D1",
-  "kind": "pitcher",
-  "position": "SP",
-  "school": "Arkansas",
-  "conference": "SEC",
-  "age": 21.2,
-  "ageEstimated": true,
-  "heightIn": 78,
-  "lines": [
-   {
-    "level": "NCAA_D1",
-    "label": "2026",
-    "conference": "SEC",
-    "school": "Arkansas",
-    "n": 85.7,
-    "stats": {
-     "era": 3.572,
-     "fip": 4.0441,
-     "whip": 1.1907,
-     "kPct": 36.1878,
-     "bbPct": 8.5635
-    },
-    "extra": {
-     "so": 131,
-     "g": 16
-    }
-   }
-  ],
-  "tracking": {},
-  "state": "FL"
- },
- {
   "id": "ncaa-9693284",
   "name": "Caden McDonald",
   "source": "ncaa",
@@ -557,43 +482,6 @@
   ],
   "tracking": {},
   "state": "CA"
- },
- {
-  "id": "ncaa-9696179",
-  "name": "Tegan Kuhns",
-  "source": "ncaa",
-  "draftYear": 2027,
-  "classYear": "JR",
-  "level": "NCAA_D1",
-  "kind": "pitcher",
-  "position": "SP",
-  "school": "Tennessee",
-  "conference": "SEC",
-  "age": 21.2,
-  "ageEstimated": true,
-  "heightIn": 75,
-  "lines": [
-   {
-    "level": "NCAA_D1",
-    "label": "2026",
-    "conference": "SEC",
-    "school": "Tennessee",
-    "n": 81.0,
-    "stats": {
-     "era": 3.5556,
-     "fip": 4.3777,
-     "whip": 1.1852,
-     "kPct": 30.9942,
-     "bbPct": 4.6784
-    },
-    "extra": {
-     "so": 106,
-     "g": 15
-    }
-   }
-  ],
-  "tracking": {},
-  "state": "PA"
  },
  {
   "id": "ncaa-11227577",
@@ -896,44 +784,6 @@
   "state": "NJ"
  },
  {
-  "id": "ncaa-9695735",
-  "name": "Ty Head",
-  "source": "ncaa",
-  "draftYear": 2027,
-  "classYear": "JR",
-  "level": "NCAA_D1",
-  "kind": "hitter",
-  "position": "CF",
-  "school": "NC State",
-  "conference": "ACC",
-  "age": 21.2,
-  "ageEstimated": true,
-  "heightIn": 75,
-  "lines": [
-   {
-    "level": "NCAA_D1",
-    "label": "2026",
-    "conference": "ACC",
-    "school": "NC State",
-    "n": 256.0,
-    "stats": {
-     "avg": 0.291,
-     "obp": 0.4603,
-     "slg": 0.5556,
-     "iso": 0.2646,
-     "kPct": 8.9844,
-     "bbPct": 22.2656
-    },
-    "extra": {
-     "hr": 14,
-     "sb": 26
-    }
-   }
-  ],
-  "tracking": {},
-  "state": "FL"
- },
- {
   "id": "ncaa-9702452",
   "name": "Jackson Sanders",
   "source": "ncaa",
@@ -1120,81 +970,6 @@
   "state": "GA"
  },
  {
-  "id": "ncaa-9679949",
-  "name": "Brayden Bakes",
-  "source": "ncaa",
-  "draftYear": 2027,
-  "classYear": "JR",
-  "level": "NCAA_D1",
-  "kind": "hitter",
-  "position": "COF",
-  "school": "Illinois St.",
-  "conference": "MVC",
-  "age": 21.2,
-  "ageEstimated": true,
-  "heightIn": 69,
-  "lines": [
-   {
-    "level": "NCAA_D1",
-    "label": "2026",
-    "conference": "MVC",
-    "school": "Illinois St.",
-    "n": 276.0,
-    "stats": {
-     "avg": 0.3932,
-     "obp": 0.4819,
-     "slg": 0.7094,
-     "iso": 0.3162,
-     "kPct": 13.4058,
-     "bbPct": 13.7681
-    },
-    "extra": {
-     "hr": 16,
-     "sb": 7
-    }
-   }
-  ],
-  "tracking": {},
-  "state": "IL"
- },
- {
-  "id": "ncaa-9677631",
-  "name": "Gavin Eddy",
-  "source": "ncaa",
-  "draftYear": 2027,
-  "classYear": "JR",
-  "level": "NCAA_D1",
-  "kind": "pitcher",
-  "position": "SP",
-  "school": "California",
-  "conference": "ACC",
-  "age": 21.2,
-  "ageEstimated": true,
-  "heightIn": 77,
-  "lines": [
-   {
-    "level": "NCAA_D1",
-    "label": "2026",
-    "conference": "ACC",
-    "school": "California",
-    "n": 84.7,
-    "stats": {
-     "era": 2.8701,
-     "fip": 4.1007,
-     "whip": 1.0984,
-     "kPct": 26.8571,
-     "bbPct": 6.0
-    },
-    "extra": {
-     "so": 94,
-     "g": 14
-    }
-   }
-  ],
-  "tracking": {},
-  "state": "CA"
- },
- {
   "id": "ncaa-9702115",
   "name": "Will Baker",
   "source": "ncaa",
@@ -1230,44 +1005,6 @@
    }
   ],
   "tracking": {}
- },
- {
-  "id": "ncaa-11237792",
-  "name": "Rylan Lujo",
-  "source": "ncaa",
-  "draftYear": 2027,
-  "classYear": "JR",
-  "level": "NCAA_D1",
-  "kind": "hitter",
-  "position": "CF",
-  "school": "Georgia",
-  "conference": "SEC",
-  "age": 21.2,
-  "ageEstimated": true,
-  "heightIn": 74,
-  "lines": [
-   {
-    "level": "NCAA_D1",
-    "label": "2026",
-    "conference": "SEC",
-    "school": "Georgia",
-    "n": 255.0,
-    "stats": {
-     "avg": 0.3575,
-     "obp": 0.4275,
-     "slg": 0.629,
-     "iso": 0.2715,
-     "kPct": 8.6275,
-     "bbPct": 7.451
-    },
-    "extra": {
-     "hr": 14,
-     "sb": 13
-    }
-   }
-  ],
-  "tracking": {},
-  "state": "FL"
  },
  {
   "id": "ncaa-11248061",
@@ -1491,43 +1228,6 @@
    }
   ],
   "tracking": {}
- },
- {
-  "id": "ncaa-9700657",
-  "name": "Alex Petrovic",
-  "source": "ncaa",
-  "draftYear": 2027,
-  "classYear": "JR",
-  "level": "NCAA_D1",
-  "kind": "pitcher",
-  "position": "SP",
-  "school": "Auburn",
-  "conference": "SEC",
-  "age": 21.2,
-  "ageEstimated": true,
-  "heightIn": 76,
-  "lines": [
-   {
-    "level": "NCAA_D1",
-    "label": "2026",
-    "conference": "SEC",
-    "school": "Auburn",
-    "n": 92.7,
-    "stats": {
-     "era": 3.205,
-     "fip": 4.5348,
-     "whip": 1.0144,
-     "kPct": 24.7312,
-     "bbPct": 6.4516
-    },
-    "extra": {
-     "so": 92,
-     "g": 17
-    }
-   }
-  ],
-  "tracking": {},
-  "state": "TX"
  },
  {
   "id": "ncaa-9679565",
@@ -1754,43 +1454,6 @@
   ],
   "tracking": {},
   "state": "FL"
- },
- {
-  "id": "ncaa-11237783",
-  "name": "Kenny Ishikawa",
-  "source": "ncaa",
-  "draftYear": 2027,
-  "classYear": "JR",
-  "level": "NCAA_D1",
-  "kind": "hitter",
-  "position": "COF",
-  "school": "Georgia",
-  "conference": "SEC",
-  "age": 21.2,
-  "ageEstimated": true,
-  "heightIn": 71,
-  "lines": [
-   {
-    "level": "NCAA_D1",
-    "label": "2026",
-    "conference": "SEC",
-    "school": "Georgia",
-    "n": 160.0,
-    "stats": {
-     "avg": 0.336,
-     "obp": 0.4747,
-     "slg": 0.472,
-     "iso": 0.136,
-     "kPct": 6.875,
-     "bbPct": 17.5
-    },
-    "extra": {
-     "hr": 3,
-     "sb": 4
-    }
-   }
-  ],
-  "tracking": {}
  },
  {
   "id": "ncaa-11237769",
@@ -3028,44 +2691,6 @@
   "state": "NE"
  },
  {
-  "id": "ncaa-9688321",
-  "name": "Adam Agresti",
-  "source": "ncaa",
-  "draftYear": 2027,
-  "classYear": "JR",
-  "level": "NCAA_D1",
-  "kind": "hitter",
-  "position": "C",
-  "school": "St. John's (NY)",
-  "conference": "Big East",
-  "age": 21.2,
-  "ageEstimated": true,
-  "heightIn": 75,
-  "lines": [
-   {
-    "level": "NCAA_D1",
-    "label": "2026",
-    "conference": "Big East",
-    "school": "St. John's (NY)",
-    "n": 281.0,
-    "stats": {
-     "avg": 0.2968,
-     "obp": 0.4448,
-     "slg": 0.6393,
-     "iso": 0.3425,
-     "kPct": 13.1673,
-     "bbPct": 17.7936
-    },
-    "extra": {
-     "hr": 20,
-     "sb": 9
-    }
-   }
-  ],
-  "tracking": {},
-  "state": "NY"
- },
- {
   "id": "ncaa-9704304",
   "name": "Camden Sunstrom",
   "source": "ncaa",
@@ -3139,44 +2764,6 @@
   ],
   "tracking": {},
   "state": "IL"
- },
- {
-  "id": "ncaa-9689598",
-  "name": "Alex Hernandez",
-  "source": "ncaa",
-  "draftYear": 2027,
-  "classYear": "JR",
-  "level": "NCAA_D1",
-  "kind": "hitter",
-  "position": "COF",
-  "school": "Georgia Tech",
-  "conference": "ACC",
-  "age": 21.2,
-  "ageEstimated": true,
-  "heightIn": 74,
-  "lines": [
-   {
-    "level": "NCAA_D1",
-    "label": "2026",
-    "conference": "ACC",
-    "school": "Georgia Tech",
-    "n": 256.0,
-    "stats": {
-     "avg": 0.3429,
-     "obp": 0.457,
-     "slg": 0.5762,
-     "iso": 0.2333,
-     "kPct": 23.8281,
-     "bbPct": 16.0156
-    },
-    "extra": {
-     "hr": 13,
-     "sb": 2
-    }
-   }
-  ],
-  "tracking": {},
-  "state": "GA"
  },
  {
   "id": "ncaa-9697214",
@@ -3292,44 +2879,6 @@
   "state": "CA"
  },
  {
-  "id": "ncaa-9686494",
-  "name": "Dalton Wentz",
-  "source": "ncaa",
-  "draftYear": 2027,
-  "classYear": "JR",
-  "level": "NCAA_D1",
-  "kind": "hitter",
-  "position": "3B",
-  "school": "Wake Forest",
-  "conference": "ACC",
-  "age": 21.2,
-  "ageEstimated": true,
-  "heightIn": 74,
-  "lines": [
-   {
-    "level": "NCAA_D1",
-    "label": "2026",
-    "conference": "ACC",
-    "school": "Wake Forest",
-    "n": 278.0,
-    "stats": {
-     "avg": 0.306,
-     "obp": 0.4137,
-     "slg": 0.6293,
-     "iso": 0.3233,
-     "kPct": 22.6619,
-     "bbPct": 15.1079
-    },
-    "extra": {
-     "hr": 18,
-     "sb": 2
-    }
-   }
-  ],
-  "tracking": {},
-  "state": "VA"
- },
- {
   "id": "ncaa-11227106",
   "name": "Dane Harvey",
   "source": "ncaa",
@@ -3404,43 +2953,6 @@
   ],
   "tracking": {},
   "state": "IN"
- },
- {
-  "id": "ncaa-11224290",
-  "name": "Carson Cormier",
-  "source": "ncaa",
-  "draftYear": 2027,
-  "classYear": "JR",
-  "level": "NCAA_D1",
-  "kind": "pitcher",
-  "position": "SP",
-  "school": "Illinois St.",
-  "conference": "MVC",
-  "age": 21.2,
-  "ageEstimated": true,
-  "heightIn": 77,
-  "lines": [
-   {
-    "level": "NCAA_D1",
-    "label": "2026",
-    "conference": "MVC",
-    "school": "Illinois St.",
-    "n": 69.0,
-    "stats": {
-     "era": 4.1739,
-     "fip": 3.4136,
-     "whip": 1.3768,
-     "kPct": 25.0847,
-     "bbPct": 4.0678
-    },
-    "extra": {
-     "so": 74,
-     "g": 16
-    }
-   }
-  ],
-  "tracking": {},
-  "state": "MA"
  },
  {
   "id": "ncaa-11234768",
@@ -3551,44 +3063,6 @@
    }
   ],
   "tracking": {}
- },
- {
-  "id": "ncaa-9685619",
-  "name": "Sawyer Strosnider",
-  "source": "ncaa",
-  "draftYear": 2027,
-  "classYear": "JR",
-  "level": "NCAA_D1",
-  "kind": "hitter",
-  "position": "COF",
-  "school": "TCU",
-  "conference": "Big 12",
-  "age": 21.2,
-  "ageEstimated": true,
-  "heightIn": 74,
-  "lines": [
-   {
-    "level": "NCAA_D1",
-    "label": "2026",
-    "conference": "Big 12",
-    "school": "TCU",
-    "n": 234.0,
-    "stats": {
-     "avg": 0.2732,
-     "obp": 0.4145,
-     "slg": 0.5902,
-     "iso": 0.3169,
-     "kPct": 18.3761,
-     "bbPct": 18.3761
-    },
-    "extra": {
-     "hr": 13,
-     "sb": 12
-    }
-   }
-  ],
-  "tracking": {},
-  "state": "TX"
  },
  {
   "id": "ncaa-11210221",
@@ -3738,43 +3212,6 @@
   ],
   "tracking": {},
   "state": "TX"
- },
- {
-  "id": "ncaa-9693618",
-  "name": "Deven Sheerin",
-  "source": "ncaa",
-  "draftYear": 2027,
-  "classYear": "JR",
-  "level": "NCAA_D1",
-  "kind": "pitcher",
-  "position": "RP",
-  "school": "LSU",
-  "conference": "SEC",
-  "age": 21.2,
-  "ageEstimated": true,
-  "heightIn": 77,
-  "lines": [
-   {
-    "level": "NCAA_D1",
-    "label": "2026",
-    "conference": "SEC",
-    "school": "LSU",
-    "n": 37.7,
-    "stats": {
-     "era": 4.7788,
-     "fip": 5.3162,
-     "whip": 1.2743,
-     "kPct": 33.7209,
-     "bbPct": 10.4651
-    },
-    "extra": {
-     "so": 58,
-     "g": 20
-    }
-   }
-  ],
-  "tracking": {},
-  "state": "PA"
  },
  {
   "id": "ncaa-9696047",
@@ -5382,43 +4819,6 @@
   "state": "NJ"
  },
  {
-  "id": "ncaa-9682698",
-  "name": "Rintaro Sasaki",
-  "source": "ncaa",
-  "draftYear": 2027,
-  "classYear": "JR",
-  "level": "NCAA_D1",
-  "kind": "hitter",
-  "position": "1B",
-  "school": "Stanford",
-  "conference": "ACC",
-  "age": 21.2,
-  "ageEstimated": true,
-  "heightIn": 73,
-  "lines": [
-   {
-    "level": "NCAA_D1",
-    "label": "2026",
-    "conference": "ACC",
-    "school": "Stanford",
-    "n": 258.0,
-    "stats": {
-     "avg": 0.2621,
-     "obp": 0.4031,
-     "slg": 0.5485,
-     "iso": 0.2864,
-     "kPct": 19.3798,
-     "bbPct": 17.4419
-    },
-    "extra": {
-     "hr": 16,
-     "sb": 0
-    }
-   }
-  ],
-  "tracking": {}
- },
- {
   "id": "ncaa-9690200",
   "name": "Maddox McDougall",
   "source": "ncaa",
@@ -5898,43 +5298,6 @@
    }
   ],
   "tracking": {}
- },
- {
-  "id": "ncaa-9681488",
-  "name": "Carson Jasa",
-  "source": "ncaa",
-  "draftYear": 2027,
-  "classYear": "JR",
-  "level": "NCAA_D1",
-  "kind": "pitcher",
-  "position": "SP",
-  "school": "Nebraska",
-  "conference": "Big Ten",
-  "age": 21.2,
-  "ageEstimated": true,
-  "heightIn": 79,
-  "lines": [
-   {
-    "level": "NCAA_D1",
-    "label": "2026",
-    "conference": "Big Ten",
-    "school": "Nebraska",
-    "n": 87.7,
-    "stats": {
-     "era": 3.5932,
-     "fip": 4.2314,
-     "whip": 1.289,
-     "kPct": 30.5483,
-     "bbPct": 12.2715
-    },
-    "extra": {
-     "so": 117,
-     "g": 16
-    }
-   }
-  ],
-  "tracking": {},
-  "state": "CO"
  },
  {
   "id": "ncaa-9687600",
@@ -6537,43 +5900,6 @@
   "state": "CA"
  },
  {
-  "id": "ncaa-9677228",
-  "name": "Duncan Marsten",
-  "source": "ncaa",
-  "draftYear": 2027,
-  "classYear": "JR",
-  "level": "NCAA_D1",
-  "kind": "pitcher",
-  "position": "SP",
-  "school": "Wake Forest",
-  "conference": "ACC",
-  "age": 21.2,
-  "ageEstimated": true,
-  "heightIn": 75,
-  "lines": [
-   {
-    "level": "NCAA_D1",
-    "label": "2026",
-    "conference": "ACC",
-    "school": "Wake Forest",
-    "n": 57.0,
-    "stats": {
-     "era": 4.7368,
-     "fip": 5.2367,
-     "whip": 1.2281,
-     "kPct": 29.5547,
-     "bbPct": 10.9312
-    },
-    "extra": {
-     "so": 73,
-     "g": 14
-    }
-   }
-  ],
-  "tracking": {},
-  "state": "CA"
- },
- {
   "id": "ncaa-11223100",
   "name": "Nate Hawton-Henley",
   "source": "ncaa",
@@ -6685,43 +6011,6 @@
   ],
   "tracking": {},
   "state": "RI"
- },
- {
-  "id": "ncaa-9682299",
-  "name": "Garrett Lambert",
-  "source": "ncaa",
-  "draftYear": 2028,
-  "classYear": "SO",
-  "level": "NCAA_D1",
-  "kind": "pitcher",
-  "position": "SP",
-  "school": "Mercer",
-  "conference": "SoCon",
-  "age": 20.2,
-  "ageEstimated": true,
-  "heightIn": 74,
-  "lines": [
-   {
-    "level": "NCAA_D1",
-    "label": "2026",
-    "conference": "SoCon",
-    "school": "Mercer",
-    "n": 71.0,
-    "stats": {
-     "era": 4.3099,
-     "fip": 4.6345,
-     "whip": 1.2254,
-     "kPct": 28.754,
-     "bbPct": 9.2652
-    },
-    "extra": {
-     "so": 90,
-     "g": 15
-    }
-   }
-  ],
-  "tracking": {},
-  "state": "GA"
  },
  {
   "id": "ncaa-9684268",
@@ -7399,44 +6688,6 @@
   "state": "CA"
  },
  {
-  "id": "ncaa-11243226",
-  "name": "Macon Winslow",
-  "source": "ncaa",
-  "draftYear": 2027,
-  "classYear": "JR",
-  "level": "NCAA_D1",
-  "kind": "hitter",
-  "position": "C",
-  "school": "North Carolina",
-  "conference": "ACC",
-  "age": 21.2,
-  "ageEstimated": true,
-  "heightIn": 72,
-  "lines": [
-   {
-    "level": "NCAA_D1",
-    "label": "2026",
-    "conference": "ACC",
-    "school": "North Carolina",
-    "n": 305.0,
-    "stats": {
-     "avg": 0.2778,
-     "obp": 0.4158,
-     "slg": 0.4658,
-     "iso": 0.188,
-     "kPct": 15.082,
-     "bbPct": 15.4098
-    },
-    "extra": {
-     "hr": 10,
-     "sb": 0
-    }
-   }
-  ],
-  "tracking": {},
-  "state": "NC"
- },
- {
   "id": "ncaa-9699440",
   "name": "Cohen Gomez",
   "source": "ncaa",
@@ -7809,43 +7060,6 @@
   "state": "NC"
  },
  {
-  "id": "ncaa-11213037",
-  "name": "Cal Scolari",
-  "source": "ncaa",
-  "draftYear": 2027,
-  "classYear": "JR",
-  "level": "NCAA_D1",
-  "kind": "pitcher",
-  "position": "SP",
-  "school": "Oregon",
-  "conference": "Big Ten",
-  "age": 21.2,
-  "ageEstimated": true,
-  "heightIn": 76,
-  "lines": [
-   {
-    "level": "NCAA_D1",
-    "label": "2026",
-    "conference": "Big Ten",
-    "school": "Oregon",
-    "n": 57.0,
-    "stats": {
-     "era": 3.3158,
-     "fip": 4.8507,
-     "whip": 1.386,
-     "kPct": 34.6939,
-     "bbPct": 14.2857
-    },
-    "extra": {
-     "so": 85,
-     "g": 14
-    }
-   }
-  ],
-  "tracking": {},
-  "state": "NV"
- },
- {
   "id": "ncaa-9690766",
   "name": "Keenan Anzai",
   "source": "ncaa",
@@ -8145,41 +7359,118 @@
   "state": "FL"
  },
  {
-  "id": "ncaa-9692706",
-  "name": "Nathan Aceves",
+  "id": "ncaa-9699494",
+  "name": "Logan Fyffe",
   "source": "ncaa",
   "draftYear": 2027,
   "classYear": "JR",
   "level": "NCAA_D1",
-  "kind": "pitcher",
-  "position": "SP",
-  "school": "UC Santa Barbara",
-  "conference": "Big West",
+  "kind": "hitter",
+  "position": "SS",
+  "school": "Missouri St.",
+  "conference": "CUSA",
   "age": 21.2,
   "ageEstimated": true,
-  "heightIn": 75,
+  "heightIn": 72,
   "lines": [
    {
     "level": "NCAA_D1",
     "label": "2026",
-    "conference": "Big West",
-    "school": "UC Santa Barbara",
-    "n": 64.7,
+    "conference": "CUSA",
+    "school": "Missouri St.",
+    "n": 230.0,
     "stats": {
-     "era": 4.1753,
-     "fip": 4.4862,
-     "whip": 1.2526,
-     "kPct": 24.5552,
-     "bbPct": 9.6085
+     "avg": 0.3592,
+     "obp": 0.4174,
+     "slg": 0.5922,
+     "iso": 0.233,
+     "kPct": 10.0,
+     "bbPct": 4.7826
     },
     "extra": {
-     "so": 69,
-     "g": 15
+     "hr": 9,
+     "sb": 6
     }
    }
   ],
   "tracking": {},
-  "state": "CA"
+  "state": "OH"
+ },
+ {
+  "id": "ncaa-9701941",
+  "name": "Hunter Warren",
+  "source": "ncaa",
+  "draftYear": 2027,
+  "classYear": "JR",
+  "level": "NCAA_D1",
+  "kind": "hitter",
+  "position": "2B",
+  "school": "Wright St.",
+  "conference": "Horizon",
+  "age": 21.2,
+  "ageEstimated": true,
+  "heightIn": 72,
+  "lines": [
+   {
+    "level": "NCAA_D1",
+    "label": "2026",
+    "conference": "Horizon",
+    "school": "Wright St.",
+    "n": 268.0,
+    "stats": {
+     "avg": 0.3612,
+     "obp": 0.4366,
+     "slg": 0.5286,
+     "iso": 0.1674,
+     "kPct": 8.5821,
+     "bbPct": 10.0746
+    },
+    "extra": {
+     "hr": 8,
+     "sb": 15
+    }
+   }
+  ],
+  "tracking": {},
+  "state": "IL"
+ },
+ {
+  "id": "ncaa-9686746",
+  "name": "Brayden Huebner",
+  "source": "ncaa",
+  "draftYear": 2027,
+  "classYear": "JR",
+  "level": "NCAA_D1",
+  "kind": "hitter",
+  "position": "COF",
+  "school": "Ball St.",
+  "conference": "MAC",
+  "age": 21.2,
+  "ageEstimated": true,
+  "heightIn": 74,
+  "lines": [
+   {
+    "level": "NCAA_D1",
+    "label": "2026",
+    "conference": "MAC",
+    "school": "Ball St.",
+    "n": 214.0,
+    "stats": {
+     "avg": 0.326,
+     "obp": 0.4225,
+     "slg": 0.6354,
+     "iso": 0.3094,
+     "kPct": 21.028,
+     "bbPct": 12.1495
+    },
+    "extra": {
+     "hr": 12,
+     "sb": 14
+    }
+   }
+  ],
+  "tracking": {},
+  "state": "IN"
  },
  {
   "id": "ncaa-11219977",
@@ -8294,6 +7585,81 @@
   "state": "NY"
  },
  {
+  "id": "ncaa-9702546",
+  "name": "Nic Abraham",
+  "source": "ncaa",
+  "draftYear": 2027,
+  "classYear": "JR",
+  "level": "NCAA_D1",
+  "kind": "pitcher",
+  "position": "RP",
+  "school": "Tennessee",
+  "conference": "SEC",
+  "age": 21.2,
+  "ageEstimated": true,
+  "heightIn": 77,
+  "lines": [
+   {
+    "level": "NCAA_D1",
+    "label": "2026",
+    "conference": "SEC",
+    "school": "Tennessee",
+    "n": 34.7,
+    "stats": {
+     "era": 4.1538,
+     "fip": 5.4369,
+     "whip": 1.125,
+     "kPct": 13.6054,
+     "bbPct": 4.7619
+    },
+    "extra": {
+     "so": 20,
+     "g": 16
+    }
+   }
+  ],
+  "tracking": {},
+  "state": "CA"
+ },
+ {
+  "id": "ncaa-11235080",
+  "name": "Josiah Hall",
+  "source": "ncaa",
+  "draftYear": 2027,
+  "classYear": "JR",
+  "level": "NCAA_D1",
+  "kind": "hitter",
+  "position": "COF",
+  "school": "Southeast Mo. St.",
+  "conference": "OVC",
+  "age": 21.2,
+  "ageEstimated": true,
+  "heightIn": 74,
+  "lines": [
+   {
+    "level": "NCAA_D1",
+    "label": "2026",
+    "conference": "OVC",
+    "school": "Southeast Mo. St.",
+    "n": 265.0,
+    "stats": {
+     "avg": 0.3451,
+     "obp": 0.4377,
+     "slg": 0.5796,
+     "iso": 0.2345,
+     "kPct": 14.717,
+     "bbPct": 9.0566
+    },
+    "extra": {
+     "hr": 12,
+     "sb": 3
+    }
+   }
+  ],
+  "tracking": {},
+  "state": "MO"
+ },
+ {
   "id": "ncaa-11209133",
   "name": "Omar Serna Jr.",
   "source": "ncaa",
@@ -8328,6 +7694,44 @@
    }
   ],
   "tracking": {}
+ },
+ {
+  "id": "ncaa-11218171",
+  "name": "Ty Mainolfi",
+  "source": "ncaa",
+  "draftYear": 2027,
+  "classYear": "JR",
+  "level": "NCAA_D1",
+  "kind": "hitter",
+  "position": "2B",
+  "school": "Boston College",
+  "conference": "ACC",
+  "age": 21.2,
+  "ageEstimated": true,
+  "heightIn": 73,
+  "lines": [
+   {
+    "level": "NCAA_D1",
+    "label": "2026",
+    "conference": "ACC",
+    "school": "Boston College",
+    "n": 274.0,
+    "stats": {
+     "avg": 0.3233,
+     "obp": 0.4111,
+     "slg": 0.444,
+     "iso": 0.1207,
+     "kPct": 12.4088,
+     "bbPct": 11.3139
+    },
+    "extra": {
+     "hr": 2,
+     "sb": 19
+    }
+   }
+  ],
+  "tracking": {},
+  "state": "NY"
  },
  {
   "id": "ncaa-11222001",
@@ -8365,6 +7769,43 @@
    }
   ],
   "tracking": {}
+ },
+ {
+  "id": "ncaa-10239199",
+  "name": "Logan Prisco",
+  "source": "ncaa",
+  "draftYear": 2027,
+  "classYear": "JR",
+  "level": "NCAA_D1",
+  "kind": "pitcher",
+  "position": "RP",
+  "school": "South Carolina",
+  "conference": "SEC",
+  "age": 21.2,
+  "ageEstimated": true,
+  "heightIn": 76,
+  "lines": [
+   {
+    "level": "NCAA_D1",
+    "label": "2026",
+    "conference": "SEC",
+    "school": "South Carolina",
+    "n": 28.7,
+    "stats": {
+     "era": 3.4535,
+     "fip": 4.6728,
+     "whip": 1.5349,
+     "kPct": 26.1538,
+     "bbPct": 13.0769
+    },
+    "extra": {
+     "so": 34,
+     "g": 20
+    }
+   }
+  ],
+  "tracking": {},
+  "state": "NY"
  },
  {
   "id": "ncaa-11213313",
@@ -8480,6 +7921,195 @@
   "state": "CA"
  },
  {
+  "id": "ncaa-9680451",
+  "name": "Cooper Parks",
+  "source": "ncaa",
+  "draftYear": 2027,
+  "classYear": "JR",
+  "level": "NCAA_D1",
+  "kind": "pitcher",
+  "position": "RP",
+  "school": "South Carolina",
+  "conference": "SEC",
+  "age": 21.2,
+  "ageEstimated": true,
+  "heightIn": 74,
+  "lines": [
+   {
+    "level": "NCAA_D1",
+    "label": "2026",
+    "conference": "SEC",
+    "school": "South Carolina",
+    "n": 34.3,
+    "stats": {
+     "era": 2.3592,
+     "fip": 4.9532,
+     "whip": 1.1068,
+     "kPct": 17.5676,
+     "bbPct": 10.1351
+    },
+    "extra": {
+     "so": 26,
+     "g": 23
+    }
+   }
+  ],
+  "tracking": {},
+  "state": "SC"
+ },
+ {
+  "id": "ncaa-11218446",
+  "name": "Tyson Owens",
+  "source": "ncaa",
+  "draftYear": 2027,
+  "classYear": "JR",
+  "level": "NCAA_D1",
+  "kind": "hitter",
+  "position": "CF",
+  "school": "Kansas",
+  "conference": "Big 12",
+  "age": 21.2,
+  "ageEstimated": true,
+  "heightIn": 74,
+  "lines": [
+   {
+    "level": "NCAA_D1",
+    "label": "2026",
+    "conference": "Big 12",
+    "school": "Kansas",
+    "n": 254.0,
+    "stats": {
+     "avg": 0.2718,
+     "obp": 0.4048,
+     "slg": 0.5388,
+     "iso": 0.267,
+     "kPct": 22.4409,
+     "bbPct": 14.5669
+    },
+    "extra": {
+     "hr": 14,
+     "sb": 6
+    }
+   }
+  ],
+  "tracking": {},
+  "state": "NV"
+ },
+ {
+  "id": "ncaa-9680703",
+  "name": "Paul Jones II",
+  "source": "ncaa",
+  "draftYear": 2027,
+  "classYear": "JR",
+  "level": "NCAA_D1",
+  "kind": "hitter",
+  "position": "1B",
+  "school": "Maryland",
+  "conference": "Big Ten",
+  "age": 21.2,
+  "ageEstimated": true,
+  "heightIn": 72,
+  "lines": [
+   {
+    "level": "NCAA_D1",
+    "label": "2026",
+    "conference": "Big Ten",
+    "school": "Maryland",
+    "n": 240.0,
+    "stats": {
+     "avg": 0.3234,
+     "obp": 0.4142,
+     "slg": 0.5721,
+     "iso": 0.2488,
+     "kPct": 22.0833,
+     "bbPct": 10.8333
+    },
+    "extra": {
+     "hr": 12,
+     "sb": 3
+    }
+   }
+  ],
+  "tracking": {},
+  "state": "MN"
+ },
+ {
+  "id": "ncaa-9685033",
+  "name": "Trey Hawsey",
+  "source": "ncaa",
+  "draftYear": 2027,
+  "classYear": "JR",
+  "level": "NCAA_D1",
+  "kind": "hitter",
+  "position": "1B",
+  "school": "Louisiana Tech",
+  "conference": "CUSA",
+  "age": 21.2,
+  "ageEstimated": true,
+  "heightIn": 74,
+  "lines": [
+   {
+    "level": "NCAA_D1",
+    "label": "2026",
+    "conference": "CUSA",
+    "school": "Louisiana Tech",
+    "n": 267.0,
+    "stats": {
+     "avg": 0.329,
+     "obp": 0.412,
+     "slg": 0.5844,
+     "iso": 0.2554,
+     "kPct": 14.6067,
+     "bbPct": 9.3633
+    },
+    "extra": {
+     "hr": 15,
+     "sb": 0
+    }
+   }
+  ],
+  "tracking": {},
+  "state": "LA"
+ },
+ {
+  "id": "ncaa-11246434",
+  "name": "Jackson Smith",
+  "source": "ncaa",
+  "draftYear": 2027,
+  "classYear": "JR",
+  "level": "NCAA_D1",
+  "kind": "hitter",
+  "position": "2B",
+  "school": "Cincinnati",
+  "conference": "Big 12",
+  "age": 21.2,
+  "ageEstimated": true,
+  "heightIn": 72,
+  "lines": [
+   {
+    "level": "NCAA_D1",
+    "label": "2026",
+    "conference": "Big 12",
+    "school": "Cincinnati",
+    "n": 286.0,
+    "stats": {
+     "avg": 0.2968,
+     "obp": 0.4472,
+     "slg": 0.4566,
+     "iso": 0.1598,
+     "kPct": 19.5804,
+     "bbPct": 13.986
+    },
+    "extra": {
+     "hr": 5,
+     "sb": 21
+    }
+   }
+  ],
+  "tracking": {},
+  "state": "IL"
+ },
+ {
   "id": "ncaa-11213967",
   "name": "Wade Cooper",
   "source": "ncaa",
@@ -8515,6 +8145,82 @@
   ],
   "tracking": {},
   "state": "TX"
+ },
+ {
+  "id": "ncaa-9686338",
+  "name": "Landon Beaver",
+  "source": "ncaa",
+  "draftYear": 2027,
+  "classYear": "JR",
+  "level": "NCAA_D1",
+  "kind": "hitter",
+  "position": "COF",
+  "school": "UAB",
+  "conference": "American",
+  "age": 21.2,
+  "ageEstimated": true,
+  "heightIn": 74,
+  "lines": [
+   {
+    "level": "NCAA_D1",
+    "label": "2026",
+    "conference": "American",
+    "school": "UAB",
+    "n": 273.0,
+    "stats": {
+     "avg": 0.3099,
+     "obp": 0.4449,
+     "slg": 0.4836,
+     "iso": 0.1737,
+     "kPct": 15.3846,
+     "bbPct": 16.4835
+    },
+    "extra": {
+     "hr": 7,
+     "sb": 13
+    }
+   }
+  ],
+  "tracking": {},
+  "state": "AL"
+ },
+ {
+  "id": "ncaa-9680741",
+  "name": "Efrain Morales",
+  "source": "ncaa",
+  "draftYear": 2027,
+  "classYear": "JR",
+  "level": "NCAA_D1",
+  "kind": "hitter",
+  "position": "COF",
+  "school": "Old Dominion",
+  "conference": "Sun Belt",
+  "age": 21.2,
+  "ageEstimated": true,
+  "heightIn": 69,
+  "lines": [
+   {
+    "level": "NCAA_D1",
+    "label": "2026",
+    "conference": "Sun Belt",
+    "school": "Old Dominion",
+    "n": 175.0,
+    "stats": {
+     "avg": 0.3475,
+     "obp": 0.4686,
+     "slg": 0.4184,
+     "iso": 0.0709,
+     "kPct": 8.0,
+     "bbPct": 13.7143
+    },
+    "extra": {
+     "hr": 1,
+     "sb": 2
+    }
+   }
+  ],
+  "tracking": {},
+  "state": "NC"
  },
  {
   "id": "ncaa-11214091",
@@ -8553,6 +8259,191 @@
   ],
   "tracking": {},
   "state": "FL"
+ },
+ {
+  "id": "ncaa-9688996",
+  "name": "Aidan Donovan",
+  "source": "ncaa",
+  "draftYear": 2027,
+  "classYear": "JR",
+  "level": "NCAA_D1",
+  "kind": "pitcher",
+  "position": "SP",
+  "school": "Michigan St.",
+  "conference": "Big Ten",
+  "age": 21.2,
+  "ageEstimated": true,
+  "heightIn": 76,
+  "lines": [
+   {
+    "level": "NCAA_D1",
+    "label": "2026",
+    "conference": "Big Ten",
+    "school": "Michigan St.",
+    "n": 87.3,
+    "stats": {
+     "era": 3.7099,
+     "fip": 4.7351,
+     "whip": 1.2252,
+     "kPct": 16.8478,
+     "bbPct": 5.7065
+    },
+    "extra": {
+     "so": 62,
+     "g": 15
+    }
+   }
+  ],
+  "tracking": {},
+  "state": "MI"
+ },
+ {
+  "id": "ncaa-9681314",
+  "name": "Mateo Wells",
+  "source": "ncaa",
+  "draftYear": 2027,
+  "classYear": "JR",
+  "level": "NCAA_D1",
+  "kind": "pitcher",
+  "position": "RP",
+  "school": "High Point",
+  "conference": "Big South",
+  "age": 21.2,
+  "ageEstimated": true,
+  "heightIn": 77,
+  "lines": [
+   {
+    "level": "NCAA_D1",
+    "label": "2026",
+    "conference": "Big South",
+    "school": "High Point",
+    "n": 50.0,
+    "stats": {
+     "era": 4.32,
+     "fip": 5.2142,
+     "whip": 1.26,
+     "kPct": 27.4882,
+     "bbPct": 8.0569
+    },
+    "extra": {
+     "so": 58,
+     "g": 18
+    }
+   }
+  ],
+  "tracking": {},
+  "state": "IN"
+ },
+ {
+  "id": "ncaa-11211515",
+  "name": "Cooper Walls",
+  "source": "ncaa",
+  "draftYear": 2027,
+  "classYear": "JR",
+  "level": "NCAA_D1",
+  "kind": "pitcher",
+  "position": "RP",
+  "school": "Florida",
+  "conference": "SEC",
+  "age": 21.2,
+  "ageEstimated": true,
+  "heightIn": 77,
+  "lines": [
+   {
+    "level": "NCAA_D1",
+    "label": "2026",
+    "conference": "SEC",
+    "school": "Florida",
+    "n": 37.7,
+    "stats": {
+     "era": 7.1681,
+     "fip": 4.7586,
+     "whip": 1.7257,
+     "kPct": 20.3297,
+     "bbPct": 6.5934
+    },
+    "extra": {
+     "so": 37,
+     "g": 17
+    }
+   }
+  ],
+  "tracking": {},
+  "state": "CA"
+ },
+ {
+  "id": "ncaa-11229037",
+  "name": "Ben Dean",
+  "source": "ncaa",
+  "draftYear": 2027,
+  "classYear": "JR",
+  "level": "NCAA_D1",
+  "kind": "pitcher",
+  "position": "RP",
+  "school": "Duke",
+  "conference": "ACC",
+  "age": 21.2,
+  "ageEstimated": true,
+  "heightIn": 75,
+  "lines": [
+   {
+    "level": "NCAA_D1",
+    "label": "2026",
+    "conference": "ACC",
+    "school": "Duke",
+    "n": 34.7,
+    "stats": {
+     "era": 4.4135,
+     "fip": 5.9273,
+     "whip": 1.5,
+     "kPct": 37.037,
+     "bbPct": 14.8148
+    },
+    "extra": {
+     "so": 60,
+     "g": 18
+    }
+   }
+  ],
+  "tracking": {},
+  "state": "NH"
+ },
+ {
+  "id": "ncaa-9684896",
+  "name": "Mickey McClaskey",
+  "source": "ncaa",
+  "draftYear": 2027,
+  "classYear": "JR",
+  "level": "NCAA_D1",
+  "kind": "pitcher",
+  "position": "RP",
+  "school": "Gonzaga",
+  "conference": "WCC",
+  "age": 21.2,
+  "ageEstimated": true,
+  "heightIn": 75,
+  "lines": [
+   {
+    "level": "NCAA_D1",
+    "label": "2026",
+    "conference": "WCC",
+    "school": "Gonzaga",
+    "n": 34.7,
+    "stats": {
+     "era": 4.6731,
+     "fip": 4.6004,
+     "whip": 1.125,
+     "kPct": 27.2727,
+     "bbPct": 9.0909
+    },
+    "extra": {
+     "so": 39,
+     "g": 14
+    }
+   }
+  ],
+  "tracking": {},
+  "state": "OR"
  },
  {
   "id": "ncaa-10802670",
@@ -8665,6 +8556,43 @@
   ],
   "tracking": {},
   "state": "FL"
+ },
+ {
+  "id": "ncaa-9688079",
+  "name": "Andrew Johnson",
+  "source": "ncaa",
+  "draftYear": 2027,
+  "classYear": "JR",
+  "level": "NCAA_D1",
+  "kind": "pitcher",
+  "position": "SP",
+  "school": "Southern California",
+  "conference": "Big Ten",
+  "age": 21.2,
+  "ageEstimated": true,
+  "heightIn": 75,
+  "lines": [
+   {
+    "level": "NCAA_D1",
+    "label": "2026",
+    "conference": "Big Ten",
+    "school": "Southern California",
+    "n": 92.0,
+    "stats": {
+     "era": 3.2283,
+     "fip": 5.4933,
+     "whip": 1.2174,
+     "kPct": 21.7391,
+     "bbPct": 7.4169
+    },
+    "extra": {
+     "so": 85,
+     "g": 23
+    }
+   }
+  ],
+  "tracking": {},
+  "state": "CA"
  },
  {
   "id": "ncaa-11232599",
@@ -8816,6 +8744,41 @@
   "state": "GA"
  },
  {
+  "id": "ncaa-9691805",
+  "name": "Rhys Bowie",
+  "source": "ncaa",
+  "draftYear": 2027,
+  "classYear": "JR",
+  "level": "NCAA_D1",
+  "kind": "pitcher",
+  "position": "RP",
+  "school": "Wake Forest",
+  "conference": "ACC",
+  "age": 21.2,
+  "ageEstimated": true,
+  "lines": [
+   {
+    "level": "NCAA_D1",
+    "label": "2026",
+    "conference": "ACC",
+    "school": "Wake Forest",
+    "n": 39.7,
+    "stats": {
+     "era": 5.2185,
+     "fip": 4.8088,
+     "whip": 1.6387,
+     "kPct": 38.3333,
+     "bbPct": 17.7778
+    },
+    "extra": {
+     "so": 69,
+     "g": 23
+    }
+   }
+  ],
+  "tracking": {}
+ },
+ {
   "id": "ncaa-11243644",
   "name": "Clayton Namken",
   "source": "ncaa",
@@ -8852,6 +8815,43 @@
   ],
   "tracking": {},
   "state": "TX"
+ },
+ {
+  "id": "ncaa-11229483",
+  "name": "Michael Fliss",
+  "source": "ncaa",
+  "draftYear": 2028,
+  "classYear": "SO",
+  "level": "NCAA_D1",
+  "kind": "pitcher",
+  "position": "SP",
+  "school": "Toledo",
+  "conference": "MAC",
+  "age": 20.2,
+  "ageEstimated": true,
+  "heightIn": 78,
+  "lines": [
+   {
+    "level": "NCAA_D1",
+    "label": "2026",
+    "conference": "MAC",
+    "school": "Toledo",
+    "n": 64.7,
+    "stats": {
+     "era": 4.5928,
+     "fip": 4.3779,
+     "whip": 1.5,
+     "kPct": 28.0405,
+     "bbPct": 11.1486
+    },
+    "extra": {
+     "so": 83,
+     "g": 19
+    }
+   }
+  ],
+  "tracking": {},
+  "state": "IN"
  },
  {
   "id": "ncaa-10802663",

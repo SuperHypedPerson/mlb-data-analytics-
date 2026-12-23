@@ -59,10 +59,10 @@ Responses are cached in `data_pipeline/cache/` and requests are rate limited. If
 `data_pipeline/processors/draft_model.py` learns who gets picked from MLB's own draft lists, which include players who were passed over, joined to NCAA Division I box scores.
 
 - **Chance:** a ridge logistic regression on the season before the draft: stats, conference, playing time, position, height, age, class, summer leagues and earlier draft listings.
-- **Verdict:** 50% or better is likely, 20% to 50% is on the bubble, and below that is probably not. Players under 10% are left off the board.
+- **Verdict:** 50% or better is likely, 20% to 50% is on the bubble, and below that is probably not. College players under 10% are left off the board.
 - **Draft bar:** the line three in four drafted players beat, by position group and for Power 4 or other conferences.
 - **Check:** each past draft is predicted by a model that never saw it. For 2026, 130 of 221 players marked likely were picked, and 109 of 2,791 marked probably not.
-- **High school:** there is no free stats feed. Players picked for MLB's High School All-American Game get that group's draft rate (39 of 79).
+- **High school:** there is no free stats feed, so players are judged on scouting rank. See below.
 - **Not covered:** junior college, D2, D3 and NAIA players, and college players who barely played the year before. College seniors are left out until spring box scores show who came back.
 
 The free box scores have batting and pitching numbers from 2024 on, so only two drafts can be learned from. In June the pipeline switches to draft-year stats on its own.
@@ -71,7 +71,18 @@ The free box scores have batting and pitching numbers from 2024 on, so only two 
 python -m data_pipeline.export_to_app --only prospects
 ```
 
-High school names go to `src/data/generated/draft_prospects_hs.json`, which git ignores. A production build does include them.
+### High school players
+
+`data_pipeline/fetchers/prep_lists.py` reads public rankings and event rosters from `data_pipeline/drop_in/high_school/`, typed up as two CSVs (columns are in that file's docstring). They are merged by name with the showcase players in MLB's Stats API.
+
+- **Ranked players:** the chance comes from how often players near that rank on the same writer's fall list were picked in the 2025 and 2026 drafts. It needs the list for at least two past drafts.
+- **Everyone else:** they get the drafted rate of past showcase players the list left out (12 of 307). Most of those played in a Canadian showcase, so it may be low for players picked for bigger events.
+- **Check:** predicting each draft from the other, 48 of 70 marked likely were picked, 29 of 90 on the bubble and 15 of 319 marked probably not.
+- **Without the CSVs:** only players from MLB's High School All-American Game are kept, at that group's rate (39 of 79).
+
+Published tool grades and showcase stats are shown with credit and never feed a score. Do not add sources whose terms forbid copying: Perfect Game's and Prep Baseball Report's sites do.
+
+High school names go to `src/data/generated/draft_prospects_hs.json`. Git ignores that file and the CSVs, because most of the players are minors. A production build does include them.
 
 ## Import high school and showcase spreadsheets
 

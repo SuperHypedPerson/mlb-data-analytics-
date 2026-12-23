@@ -1,5 +1,5 @@
-import type { ReactNode } from 'react';
-import { DRAFT_MODEL, PIPELINE_STEPS, type StepStatus } from '../data/sources.ts';
+import { Fragment, type ReactNode } from 'react';
+import { DRAFT_MODEL, PIPELINE_STEPS, type HighSchoolModel, type StepStatus } from '../data/sources.ts';
 import { AMATEUR_SKILL_OFFSET, POSITION_PREMIUM } from '../models/archetypeEngine.ts';
 import { DEBUT_COUNTS } from '../models/riskEngine.ts';
 import { DISSENT_POINTS, useStore } from '../state/store.tsx';
@@ -12,6 +12,14 @@ const STEP_LABEL: Record<string, string> = { ncaa: 'NCAA D1 baselines', prospect
 const F = ({ children }: { children: ReactNode }) => <pre className="my-3 overflow-x-auto rounded-lg border border-line bg-surface p-3 font-mono text-[12.5px] leading-relaxed">{children}</pre>;
 const P = ({ children }: { children: ReactNode }) => <p className="my-2.5 max-w-prose text-sm leading-relaxed">{children}</p>;
 
+function HighSchoolOdds({ hs }: { hs: HighSchoolModel }) {
+  if (hs.basis === 'event') return <P><b>High school players</b> have no free stats feed. The board lists those picked for MLB's High School All-American Game and gives them all that group's draft rate, {hs.drafted} of {hs.n}.</P>;
+  return <>
+    <P><b>High school players</b> have no free stats feed, so they are judged on scouting rank. The board has {hs.onBoard} of them, merged from public rankings, event rosters and the showcases MLB scores. The top 100 get the rate at which players near that rank were picked in the {hs.drafts.join(' and ')} drafts. Everyone else gets the rate for past showcase players who were not ranked, {hs.unranked.drafted} of {hs.unranked.n}.</P>
+    <P>Another {hs.noPosition} names are on an event roster that gives no position, so they are left off. Sources: {hs.sources.map((s, i) => <Fragment key={s.label}>{i > 0 && ', '}<a className="text-accent underline" href={s.url} target="_blank" rel="noreferrer">{s.label}</a></Fragment>)}, and MLB.</P>
+  </>;
+}
+
 function Odds() {
   const m = DRAFT_MODEL;
   if (!m) return <P>Run the prospects step of the pipeline to build the draft model.</P>;
@@ -21,7 +29,8 @@ function Odds() {
     <P>It uses the stats from the season before the draft, conference, playing time, position, height, age, class, summer leagues and whether MLB had listed the player for an earlier draft. {m.eligible.toLocaleString()} players were eligible with enough playing time. The {m.onBoard} with at least a {Math.round(m.cutoffs.board * 100)}% chance made this board.</P>
     <P><b>The draft bar</b> is the line three in four drafted players beat, measured separately by position and for Power 4 and other conferences. Missing a bar does not rule a player out. The chance weighs everything together.</P>
     <P><b>How good is it?</b> Tested on the {t.draft} draft without seeing the results, {t.verdicts.likely.drafted} of {t.verdicts.likely.n} players marked likely were picked, and {t.verdicts.unlikely.drafted} of {t.verdicts.unlikely.n.toLocaleString()} marked probably not. The players it could score made up {t.drafted} of the {t.allPicks} picks. The rest came from high school, junior college, lower divisions, or had barely played the year before.</P>
-    <P><b>High school players</b> have no free stats feed. The board lists those picked for MLB's High School All-American Game and gives them all that group's draft rate, {m.highSchool.drafted} of {m.highSchool.n}. <b>Junior college and lower-division players</b> are not on the board, because there are no free stats to judge them by.</P>
+    <HighSchoolOdds hs={m.highSchool} />
+    <P><b>Junior college and lower-division players</b> are not on the board, because there are no free stats to judge them by.</P>
     <P>It cannot see velocity, exit velocity, injuries or signing demands. The first-10-rounds number matters because MLB has proposed a 12-round draft.</P>
   </>;
 }

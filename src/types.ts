@@ -43,8 +43,11 @@ export interface GradePair { p: number; f: number }
 export type Verdict = 'likely' | 'bubble' | 'unlikely';
 /** Written by data_pipeline/processors/draft_model.py. */
 export interface DraftOutlook {
-  /** `stats` is a prediction for this player. `event` is the draft rate of past players in the same showcase. */
-  basis: 'stats' | 'event';
+  /**
+   * `stats` predicts from a college stat line and `rank` from a high school scouting rank. `roster` and `event` are the
+   * draft rate of past showcase players: those left off the ranking, or those in the All-American Game.
+   */
+  basis: 'stats' | 'rank' | 'roster' | 'event';
   chance: number;
   topTen?: number;
   verdict: Verdict;
@@ -53,6 +56,16 @@ export interface DraftOutlook {
   why: { label: string; effect: number }[];
   /** Drafted before, but went back to school. */
   lastPick?: { year: number; round: string } | null;
+  /** High school only: place on the ranking behind the chance, and every public list the player is on. */
+  rank?: number;
+  lists?: { label: string; url?: string; rank?: number }[];
+  /** A publication's own 20 to 80 grades. Shown with credit and never used in a score. */
+  tools?: { by: string; url: string; grades: Record<string, number> };
+  /** Totals from showcases MLB scored. Usually one or two games. */
+  showcase?: {
+    hitting?: { pa: number; ab: number; h: number; hr: number; bb: number; so: number };
+    pitching?: { outs: number; h: number; er: number; bb: number; so: number };
+  };
 }
 
 export interface Prospect {

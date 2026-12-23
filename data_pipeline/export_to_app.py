@@ -19,7 +19,7 @@ import sys
 import pandas as pd
 
 from . import config
-from .fetchers import amateur_csv_loader, mlb_stats_api, ncaa_college, open_datasets, statcast_savant
+from .fetchers import amateur_csv_loader, mlb_stats_api, ncaa_college, open_datasets, prep_lists, statcast_savant
 from .http_client import HttpClient, SourceUnavailable
 from .processors import draft_model, team_needs_builder
 
@@ -27,6 +27,7 @@ log = logging.getLogger("diamondos")
 STEPS = ("ncaa", "prospects", "statcast", "teams", "draft", "milb", "amateur", "discovery")
 CLASS = {"Fr.": "FR", "So.": "SO", "Jr.": "JR", "Sr.": "SR"}
 POSITION = {"LF": "COF", "RF": "COF", "OF": "COF", "PH": "1B", "PR": "COF", "DH": "1B", "P": "1B"}
+PREP_POSITION = {"RHP": "SP", "LHP": "SP", "P": "SP", "TWP": "SP", "IF": "SS", "OF": "COF", "LF": "COF", "RF": "COF", "DH": "1B"}
 
 
 def write(name: str, data, indent: int | None = 1) -> None:
@@ -84,18 +85,28 @@ def step_prospects(client: HttpClient, args) -> dict:
     board = scored[scored["chance"] >= draft_model.POOL].sort_values("chance", ascending=False)
     write("draft_prospects.json", [_college_prospect(r, result["bars"], season, draft) for r in board.to_dict("records")], indent=None)
 
-    prep = draft_model.high_school(showcases, bios, src.lists, draft)
-    write("draft_prospects_hs.json", [_prep_prospect(p, prep, draft) for p in prep["players"]])
+    entries, lists = prep_lists.load()
+    prep = draft_model.prep_odds(entries, showcases, bios, src.lists, draft)
+    if prep:
+        players = [p for p in (_listed_prep(p, lists, draft) for p in prep["players"]) if p]
+        used = [e["source"] for p in prep["players"] for e in p["lists"]]
+        high_school = {"basis": "rank", "ranking": lists[prep["source"]]["label"], **{k: prep[k] for k in ("drafts", "bands", "unranked", "tests")},
+                       "sources": [{**v, "players": used.count(k)} for k, v in lists.items() if k in used], "noPosition": len(prep["players"]) - len(players)}
+    else:
+        event = draft_model.high_school(showcases, bios, src.lists, draft)
+        players = [_prep_prospect(b, event["rate"], "event", draft) for b in event["players"]]
+        high_school = {"basis": "event", **{k: v for k, v in event.items() if k != "players"}}
+    write("draft_prospects_hs.json", players)
 
     past = result["lookback"].head(200)
     write("draft_model.json", {
         "draft": draft, "season": season, "learnedFrom": result["past"], "eligible": len(scored), "onBoard": len(board),
         "cutoffs": {"likely": draft_model.LIKELY, "bubble": draft_model.BUBBLE, "board": draft_model.POOL},
-        "bars": result["bars"], "tests": result["tests"], "highSchool": {k: v for k, v in prep.items() if k != "players"} | {"onBoard": len(prep["players"])},
+        "bars": result["bars"], "tests": result["tests"], "highSchool": {**high_school, "onBoard": len(players)},
         "lookback": [{"name": _clean_name(r["name"]), "school": r["school"], "position": _position(r), "chance": round(r["chance"], 3),
                       "round": r["round"] if r["drafted"] else None} for r in past.to_dict("records")],
     })
-    return {"source": "MLB draft lists and showcase rosters, SportsDataverse NCAA box scores", "rows": len(scored), "exported": len(board) + len(prep["players"])}
+    return {"source": "MLB draft lists and showcase rosters, SportsDataverse NCAA box scores", "rows": len(scored), "exported": len(board) + len(players)}
 
 
 def _position(r: dict) -> str:
@@ -127,16 +138,43 @@ def _college_prospect(r: dict, bars: dict, season: int, draft: int) -> dict:
     return {k: v for k, v in p.items() if v is not None}
 
 
-def _prep_prospect(b: dict, prep: dict, draft: int) -> dict:
-    pitcher = b["position"] in ("P", "TWP")
+def _prep_prospect(b: dict, chance: float, basis: str, draft: int, **outlook) -> dict:
+    position = PREP_POSITION.get(b["position"], b["position"])
     p = {
-        "id": f"mlb-{b['mlb_id']}", "name": b["name"], "source": "prospects", "draftYear": draft, "classYear": "SR", "level": "HS_PREP",
-        "kind": "pitcher" if pitcher else "hitter", "position": "SP" if pitcher else POSITION.get(b["position"], b["position"] if b["position"] in ("C", "1B", "2B", "3B", "SS", "CF") else "COF"),
-        "school": "High school", "state": b["state"] or None, "bats": b["bats"], "throws": b["throws"], "age": round(draft_model.draft_age(b["birth_date"], draft), 1),
-        "heightIn": b["height_in"], "weightLbs": b["weight_lbs"], "lines": [], "tracking": {},
-        "draft": {"basis": "event", "chance": prep["rate"], "verdict": draft_model.verdict(prep["rate"]), "bars": [], "why": []},
+        "id": f"mlb-{b['mlb_id']}" if b.get("mlb_id") else f"hs-{draft_model.normalize_name(b['name']).replace(' ', '-')}",
+        "name": b["name"], "source": "prospects", "draftYear": draft, "classYear": "SR", "level": "HS_PREP",
+        "kind": "pitcher" if position == "SP" else "hitter", "position": position, "school": b.get("school") or "High school", "state": b["state"] or None,
+        "commitment": b.get("commitment"), "bats": b["bats"], "throws": b["throws"],
+        "age": round(draft_model.draft_age(b["birth_date"], draft), 1) if b.get("birth_date") else config.MODEL["referenceAges"]["HS"]["SR"],
+        "ageEstimated": None if b.get("birth_date") else True, "heightIn": b["height_in"], "weightLbs": b["weight_lbs"], "lines": [], "tracking": {},
+        "draft": {"basis": basis, "chance": round(chance, 3), "verdict": draft_model.verdict(chance), "bars": [], "why": [], **outlook},
     }
     return {k: v for k, v in p.items() if v is not None}
+
+
+def _listed_prep(p: dict, sources: dict, draft: int) -> dict | None:
+    """A merged high school player for the app. The first list to give a detail wins; None if nobody gives a position."""
+    pick = lambda field: next((e[field] for e in p["lists"] if e.get(field)), None) or (p["bio"] or {}).get(field)
+    details = {k: pick(k) for k in ("school", "state", "position", "height_in", "weight_lbs", "bats", "throws", "commitment", "birth_date", "mlb_id")}
+    if not details["position"]:
+        return None
+    lists = [{"label": sources[e["source"]]["label"], "url": sources[e["source"]]["url"], **({"rank": e["rank"]} if e["rank"] else {})} for e in p["lists"]]
+    if p["showcase"]:
+        lists.append({"label": "MLB High School All-American Game" if p["allAmerican"] else "Showcase scored by MLB"})
+    graded = next((e for e in p["lists"] if e["grades"]), None)
+    extra = {"rank": p["rank"], "lists": lists, "showcase": _showcase_line(p["showcase"]),
+             "tools": graded and {"by": sources[graded["source"]]["label"], "url": sources[graded["source"]]["url"], "grades": graded["grades"]}}
+    return _prep_prospect({"name": p["name"], **details}, p["chance"], "rank" if p["rank"] else "roster", draft, **{k: v for k, v in extra.items() if v})
+
+
+def _showcase_line(rows: list[dict]) -> dict:
+    total = lambda group, field: sum(r[group].get(field) or 0 for r in rows if group in r)
+    out = {}
+    if total("hitting", "plateAppearances"):
+        out["hitting"] = {k: total("hitting", f) for k, f in {"pa": "plateAppearances", "ab": "atBats", "h": "hits", "hr": "homeRuns", "bb": "baseOnBalls", "so": "strikeOuts"}.items()}
+    if total("pitching", "battersFaced"):
+        out["pitching"] = {k: total("pitching", f) for k, f in {"outs": "outs", "h": "hits", "er": "earnedRuns", "bb": "baseOnBalls", "so": "strikeOuts"}.items()}
+    return out
 
 
 def _clean_name(name: str) -> str:

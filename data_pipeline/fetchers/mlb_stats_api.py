@@ -181,13 +181,13 @@ COLLEGE_SPORT, HIGH_SCHOOL_SPORT = 22, 586
 
 
 def event_players(client: HttpClient, sport: int, year: int) -> list[dict]:
-    """One row per player and league (or showcase team) for the amateur events MLB scores itself."""
+    """One row per player and league (or showcase team) for the amateur events MLB scores itself, with the raw stat lines."""
     seen: dict[tuple, dict] = {}
     for group in ("hitting", "pitching"):
         data = _json(client, "stats", "weekly", stats="season", group=group, season=year, sportId=sport, playerPool="ALL", limit=5000)
         for s in (data.get("stats") or [{}])[0].get("splits", []):
             key = (s["player"]["id"], s.get("league", {}).get("name"), s.get("team", {}).get("name"))
-            seen[key] = {"mlb_id": key[0], "league": key[1], "team": key[2]}
+            seen.setdefault(key, {"mlb_id": key[0], "league": key[1], "team": key[2]})[group] = s.get("stat", {})
     return list(seen.values())
 
 

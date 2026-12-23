@@ -16,7 +16,15 @@ export function VerdictTag({ verdict }: { verdict: Verdict }) {
 }
 
 function BarChips({ d }: { d: DraftOutlook }) {
-  if (!d.bars.length) return <span className="text-xs text-ink-2">Picked for the All-American Game</span>;
+  if (!d.bars.length) {
+    const lists = d.lists?.length ?? 0;
+    return (
+      <span className="text-xs text-ink-2">
+        {d.basis === 'event' ? 'Picked for the All-American Game' : d.rank ? <><b className="text-ink">No. {d.rank}</b> high school prospect</> : 'Not in the high school top 100'}
+        {lists > 1 && `, on ${lists} lists`}
+      </span>
+    );
+  }
   return (
     <ul className="flex flex-wrap gap-1">
       {d.bars.map((b) => (
@@ -71,7 +79,7 @@ function Board({ m }: { m: DraftModel }) {
           <button key={v} type="button" aria-pressed={verdict === v} onClick={() => { setVerdict(verdict === v ? '' : v); setLimit(PAGE); }}
             className={`card p-3 text-left hover:bg-raised ${verdict === v ? 'outline-2 outline-accent' : ''}`}>
             <span className="flex items-center gap-2"><b className="text-2xl tabular-nums">{matching.filter((p) => p.draft.verdict === v).length}</b><VerdictTag verdict={v} /></span>
-            <span className="mt-0.5 block text-xs text-ink-2">{v === 'likely' ? `${percent(m.cutoffs.likely)} chance or better` : v === 'bubble' ? `${percent(m.cutoffs.bubble)} to ${percent(m.cutoffs.likely)}` : `${percent(m.cutoffs.board)} to ${percent(m.cutoffs.bubble)}`}</span>
+            <span className="mt-0.5 block text-xs text-ink-2">{v === 'likely' ? `${percent(m.cutoffs.likely)} chance or better` : v === 'bubble' ? `${percent(m.cutoffs.bubble)} to ${percent(m.cutoffs.likely)}` : `Under ${percent(m.cutoffs.bubble)}`}</span>
           </button>
         ))}
       </div>
@@ -92,7 +100,7 @@ function Board({ m }: { m: DraftModel }) {
           <thead className="border-b border-line bg-raised"><tr>
             <th className="th">Rank</th><th className="th">Player</th><th className="th">Pos</th>
             <th className="th"><span className="inline-flex items-center gap-0.5">Draft chance<HelpButton topic="odds" label="About draft chance" /></span></th>
-            <th className="th">Verdict</th><th className="th">Top 10 rounds</th><th className="th">{m.season} stats against the draft bar</th>
+            <th className="th">Verdict</th><th className="th">Top 10 rounds</th><th className="th">{m.season} stats against the draft bar, or scouting rank</th>
           </tr></thead>
           <tbody>{shown.slice(0, limit).map((p) => (
             <tr key={p.id} className="cursor-pointer border-b border-line last:border-0 hover:bg-raised" onClick={() => s.open(p.id)}>
@@ -132,6 +140,7 @@ function LookBack({ m }: { m: DraftModel }) {
           <tbody>{t.calibration.map((c) => <tr key={c.from} className="border-b border-line last:border-0"><td className="td pl-0">{percent(c.from)} to {percent(c.to)}</td><td className="td">{c.n.toLocaleString()}</td><td className="td">{percent(c.said)}</td><td className="td font-semibold">{percent(c.happened)}</td></tr>)}</tbody>
         </table>
       </Section>
+      <HighSchoolCheck m={m} />
       <div className="card overflow-x-auto">
         <table className="w-full min-w-[620px]">
           <thead className="border-b border-line bg-raised"><tr>{['Rank', 'Player', 'Pos', 'Predicted chance', 'What happened'].map((h) => <th key={h} className="th">{h}</th>)}</tr></thead>
@@ -148,12 +157,65 @@ function LookBack({ m }: { m: DraftModel }) {
   );
 }
 
+function HighSchoolCheck({ m }: { m: DraftModel }) {
+  const hs = m.highSchool;
+  if (hs.basis !== 'rank') return null;
+  const total = (v: Verdict, k: 'n' | 'drafted') => hs.tests.reduce((sum, t) => sum + t.verdicts[v][k], 0);
+  return (
+    <Section title="What a high school ranking has been worth" help="odds">
+      <p className="max-w-prose text-sm text-ink-2">How players on the same writer's fall ranking did in the {hs.drafts.join(' and ')} drafts. When each draft was predicted from the other one, {total('likely', 'drafted')} of {total('likely', 'n')} players marked likely were picked, {total('bubble', 'drafted')} of {total('bubble', 'n')} on the bubble, and {total('unlikely', 'drafted')} of {total('unlikely', 'n')} marked probably not.</p>
+      <table className="mt-3 w-full max-w-xl text-[13px]">
+        <thead><tr className="border-b border-line"><th className="th pl-0">Fall rank</th><th className="th">Players</th><th className="th">Drafted</th><th className="th">Share</th></tr></thead>
+        <tbody>
+          {hs.bands.map((b) => <tr key={b.from} className="border-b border-line"><td className="td pl-0">{b.from} to {b.to}</td><td className="td">{b.n}</td><td className="td">{b.drafted}</td><td className="td font-semibold">{percent(b.drafted / b.n)}</td></tr>)}
+          <tr><td className="td pl-0">Showcase only, not ranked</td><td className="td">{hs.unranked.n}</td><td className="td">{hs.unranked.drafted}</td><td className="td font-semibold">{percent(hs.unranked.drafted / hs.unranked.n)}</td></tr>
+        </tbody>
+      </table>
+    </Section>
+  );
+}
+
+function PrepEvidence({ d }: { d: DraftOutlook }) {
+  const hs = DRAFT_MODEL?.highSchool;
+  const band = hs?.basis === 'rank' ? hs.bands.find((b) => d.rank && d.rank >= b.from && d.rank <= b.to) : undefined;
+  const { hitting: h, pitching: p } = d.showcase ?? {};
+  return (
+    <div className="mt-3 space-y-4 text-sm">
+      <p className="max-w-prose text-ink-2">
+        {hs?.basis === 'event' && <>There is no free high school stats feed, so this is a group rate and not a read on this player. {hs.drafted} of {hs.n} past High School All-American Game players were drafted the next summer.</>}
+        {hs?.basis === 'rank' && d.rank && <>This comes from scouting rank, not stats. No. {d.rank} on the {hs.ranking}.{band && ` In the ${hs.drafts.join(' and ')} drafts, ${band.drafted} of ${band.n} players ranked ${band.from} to ${band.to} the fall before were picked.`}</>}
+        {hs?.basis === 'rank' && !d.rank && <>This is a group rate and not a read on this player. {hs.unranked.drafted} of {hs.unranked.n} past showcase players who missed the same ranking were drafted. Most of that group played in a Canadian showcase, so the number may be low for someone picked for bigger events.</>}
+      </p>
+      {!!d.lists?.length && (
+        <div>
+          <h4 className="mb-1 text-xs text-ink-2">Where this player is listed</h4>
+          <ul className="space-y-1 text-[13px]">{d.lists.map((l) => (
+            <li key={l.label}>{l.url ? <a className="text-accent underline" href={l.url} target="_blank" rel="noreferrer">{l.label}</a> : l.label}{l.rank && <b> No. {l.rank}</b>}</li>
+          ))}</ul>
+        </div>
+      )}
+      {d.tools && (
+        <div>
+          <h4 className="mb-1 text-xs text-ink-2">Scouting grades (20 to 80) by <a className="text-accent underline" href={d.tools.url} target="_blank" rel="noreferrer">{d.tools.by.replace(/ top \d+$/, '')}</a>. Not used in the chance.</h4>
+          <ul className="flex flex-wrap gap-1.5">{Object.entries(d.tools.grades).map(([k, v]) => <li key={k} className="rounded-md bg-raised px-2 py-1 text-[13px]"><span className="text-ink-2">{k}</span> <b>{v}</b></li>)}</ul>
+        </div>
+      )}
+      {(h || p) && (
+        <div>
+          <h4 className="mb-1 text-xs text-ink-2">{DRAFT_MODEL?.season} stats from showcases MLB scored. Too few to judge by.</h4>
+          {h && <p className="text-[13px]">Batting: {h.h} for {h.ab}, {h.hr} HR, {h.bb} BB, {h.so} SO in {h.pa} plate appearances</p>}
+          {p && <p className="text-[13px]">Pitching: {Math.floor(p.outs / 3)}.{p.outs % 3} innings, {p.h} H, {p.er} ER, {p.bb} BB, {p.so} SO</p>}
+        </div>
+      )}
+    </div>
+  );
+}
+
 /** Drawer section: the verdict, each stat against past picks, and what moved the number. */
 export function DraftOutlookSection({ p }: { p: Drafted }) {
   const d = p.draft;
   const cleared = d.bars.filter((b) => b.clears).length;
   const top = Math.max(...d.why.map((w) => Math.abs(w.effect)), 0.01);
-  const hs = DRAFT_MODEL?.highSchool;
   return (
     <Section title={`${p.draftYear} draft outlook`} help="odds" aside={<VerdictTag verdict={d.verdict} />}>
       <div className="flex flex-wrap items-baseline gap-x-6 gap-y-1">
@@ -161,9 +223,7 @@ export function DraftOutlookSection({ p }: { p: Drafted }) {
         {d.topTen != null && <p className="text-[13px] text-ink-2"><b className="text-ink">{chance(d.topTen)}</b> in the first 10 rounds</p>}
         {d.lastPick && <p className="text-[13px] text-ink-2">Picked in {d.lastPick.year} ({roundLabel(d.lastPick.round)}) and did not sign</p>}
       </div>
-      {d.basis === 'event' ? (
-        <p className="mt-3 max-w-prose text-sm text-ink-2">There is no free high school stats feed, so this is a group rate and not a read on this player. {hs?.drafted} of {hs?.n} past High School All-American Game players were drafted the next summer.</p>
-      ) : (
+      {d.basis !== 'stats' ? <PrepEvidence d={d} /> : (
         <div className="mt-4 grid gap-5 lg:grid-cols-2">
           <div className="overflow-x-auto">
             <table className="w-full text-[13px]">

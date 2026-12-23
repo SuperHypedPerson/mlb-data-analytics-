@@ -197,7 +197,7 @@ describe('draft odds', () => {
   it('gives every prospect a chance that matches the verdict and the board cut-off', () => {
     expect(COLLEGE.length).toBe(m.onBoard);
     for (const { name, draft: d } of PROSPECTS.prospects) {
-      expect(d!.chance, name).toBeGreaterThanOrEqual(m.cutoffs.board - 0.001);
+      if (d!.basis === 'stats') expect(d!.chance, name).toBeGreaterThanOrEqual(m.cutoffs.board - 0.001);
       expect(d!.topTen ?? 0, name).toBeLessThanOrEqual(d!.chance);
       const edge = Math.min(Math.abs(d!.chance - m.cutoffs.likely), Math.abs(d!.chance - m.cutoffs.bubble));
       if (edge > 0.001) expect(d!.verdict, name).toBe(d!.chance >= m.cutoffs.likely ? 'likely' : d!.chance >= m.cutoffs.bubble ? 'bubble' : 'unlikely');

@@ -18,7 +18,7 @@ const NAV: { view: View; label: string; Icon: typeof ListOrdered }[] = [
 
 const NOTE: Record<Source, string> = {
   demo: 'Every player on this board is fictional.',
-  prospects: DRAFT_MODEL ? `Real players eligible for the ${DRAFT_MODEL.draft} draft whose records resemble past picks. Chances are estimates from ${DRAFT_MODEL.season} stats, not scouting reports.` : '',
+  prospects: DRAFT_MODEL ? `Real players eligible for the ${DRAFT_MODEL.draft} draft. College chances come from ${DRAFT_MODEL.season} stats, and high school chances come from scouting rank.` : '',
   amateur: 'Players from your own CSV files.',
 };
 

@@ -463,14 +463,122 @@
   }
  ],
  "highSchool": {
+  "basis": "rank",
+  "ranking": "Three Quarter Slot top 100",
   "drafts": [
-   2022,
+   2025,
    2026
   ],
-  "n": 79,
-  "drafted": 39,
-  "rate": 0.494,
-  "onBoard": 39
+  "bands": [
+   {
+    "from": 1,
+    "to": 10,
+    "n": 20,
+    "drafted": 18
+   },
+   {
+    "from": 11,
+    "to": 25,
+    "n": 30,
+    "drafted": 20
+   },
+   {
+    "from": 26,
+    "to": 50,
+    "n": 50,
+    "drafted": 22
+   },
+   {
+    "from": 51,
+    "to": 75,
+    "n": 47,
+    "drafted": 16
+   },
+   {
+    "from": 76,
+    "to": 100,
+    "n": 25,
+    "drafted": 4
+   }
+  ],
+  "unranked": {
+   "n": 307,
+   "drafted": 12
+  },
+  "tests": [
+   {
+    "draft": 2025,
+    "expected": 43.3,
+    "drafted": 45,
+    "verdicts": {
+     "likely": {
+      "n": 32,
+      "drafted": 23
+     },
+     "bubble": {
+      "n": 43,
+      "drafted": 17
+     },
+     "unlikely": {
+      "n": 153,
+      "drafted": 5
+     }
+    }
+   },
+   {
+    "draft": 2026,
+    "expected": 49.2,
+    "drafted": 47,
+    "verdicts": {
+     "likely": {
+      "n": 38,
+      "drafted": 25
+     },
+     "bubble": {
+      "n": 47,
+      "drafted": 12
+     },
+     "unlikely": {
+      "n": 166,
+      "drafted": 10
+     }
+    }
+   }
+  ],
+  "sources": [
+   {
+    "label": "Three Quarter Slot top 100",
+    "url": "https://threequarterslot.com/2026/11/30/2027-top-100-high-school-draft-prospects/",
+    "date": "2026-11-30",
+    "players": 100
+   },
+   {
+    "label": "Just Baseball top 50",
+    "url": "https://www.justbaseball.com/mlb-draft/2027-mlb-draft-top-50-prep-prospects/",
+    "date": "2026-10-28",
+    "players": 50
+   },
+   {
+    "label": "Three Quarter Slot scouting report",
+    "url": "https://threequarterslot.com/2027-mlb-draft-prospects/",
+    "date": "2026-12-23",
+    "players": 29
+   },
+   {
+    "label": "Perfect Game All-American Classic roster (Sports Illustrated)",
+    "url": "https://www.si.com/high-school/baseball/perfect-game-announces-2026-dick-s-all-american-classic-rosters-featuring-nation-s-top-high-school-baseball-stars-01ky50ajv3zz",
+    "date": "2026-07-22",
+    "players": 60
+   },
+   {
+    "label": "East Coast Pro roster",
+    "url": "https://eastcoastpro.org/sponsoring-team-coach-registration/",
+    "date": "2026-12-23",
+    "players": 163
+   }
+  ],
+  "noPosition": 92,
+  "onBoard": 281
  },
  "lookback": [
   {

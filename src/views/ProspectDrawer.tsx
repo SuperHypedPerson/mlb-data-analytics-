@@ -46,7 +46,7 @@ export function ProspectDrawer({ row }: { row: BoardRow }) {
   const ask = askingPrice(c);
   const inCompare = s.compare.includes(p.id);
   const compareFull = !inCompare && s.compare.filter((id) => s.byId.has(id)).length >= 4;
-  const bio = [row.graded && `${ev.eta} ETA`, height(p.heightIn), p.weightLbs && `${p.weightLbs} lb`, p.bats && p.throws && `Bats ${p.bats}, throws ${p.throws}`, `${p.age.toFixed(1)} years old${p.ageEstimated ? ' (estimated from class)' : ''}`].filter(Boolean);
+  const bio = [row.graded && `${ev.eta} ETA`, p.commitment && `Committed to ${p.commitment}`, height(p.heightIn), p.weightLbs && `${p.weightLbs} lb`, p.bats && p.throws && `Bats ${p.bats}, throws ${p.throws}`, `${p.age.toFixed(1)} years old${p.ageEstimated ? ' (estimated from class)' : ''}`].filter(Boolean);
 
   return (
     <Modal drawer onClose={() => s.open(null)} title={
@@ -67,7 +67,7 @@ export function ProspectDrawer({ row }: { row: BoardRow }) {
             <RangeWhisker ev={ev} wide axis />
           </div>
           <div className="flex flex-col items-start gap-1.5"><Tag tone={RISK_TONE[ev.risk]}>{ev.risk} risk</Tag><span className="text-xs text-ink-2">Ranked {row.rank} of {s.rows.length}</span></div>
-          </> : <p className="flex-1 text-sm text-ink-2">Not graded. There are no public stats or tool grades for this player.</p>}
+          </> : <p className="flex-1 text-sm text-ink-2">Not graded. DiamondOS needs season stats or tracking data, and there are none public for this player.</p>}
           <button type="button" className="btn" disabled={compareFull} onClick={() => s.toggleCompare(p.id)}><GitCompareArrows size={15} />{inCompare ? 'Remove from compare' : compareFull ? 'Compare is full' : 'Add to compare'}</button>
           <p className="w-full border-t border-line pt-3 text-[13px] text-ink-2">{bio.join('  ·  ')}</p>
         </div>

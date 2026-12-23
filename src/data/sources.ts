@@ -12,15 +12,25 @@ export interface MetricVector { id: number; name: string; kind: 'hitter' | 'pitc
 
 export interface DraftTest {
   draft: number; trainedOn: number[]; players: number; drafted: number; allPicks: number; highSchoolPicks: number; boardCaught: number; boardSize: number;
-  verdicts: Record<Verdict, { n: number; drafted: number }>;
+  verdicts: Verdicts;
   top: { n: number; drafted: number }[];
   calibration: { from: number; to: number; n: number; said: number; happened: number }[];
 }
+type Verdicts = Record<Verdict, { n: number; drafted: number }>;
+export type HighSchoolModel = { drafts: number[]; onBoard: number } & (
+  | { basis: 'event'; n: number; drafted: number; rate: number | null }
+  | {
+    basis: 'rank'; ranking: string; noPosition: number;
+    bands: { from: number; to: number; n: number; drafted: number }[];
+    unranked: { n: number; drafted: number };
+    tests: { draft: number; expected: number; drafted: number; verdicts: Verdicts }[];
+    sources: { label: string; url: string; date: string; players: number }[];
+  });
 export interface DraftModel {
   draft: number; season: number; learnedFrom: number[]; eligible: number; onBoard: number;
   cutoffs: { likely: number; bubble: number; board: number };
   tests: DraftTest[];
-  highSchool: { drafts: number[]; n: number; drafted: number; rate: number | null; onBoard: number };
+  highSchool: HighSchoolModel;
   lookback: { name: string; school: string; position: string; chance: number; round: string | null }[];
 }
 export const DRAFT_MODEL = generated<DraftModel | null>('draft_model', null);

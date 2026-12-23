@@ -4,8 +4,9 @@ Each training row is one eligible NCAA Division I player, described only by what
 year's season (or, once that season is over, before the draft itself). The label is whether a club picked him.
 A ridge logistic regression keeps every prediction explainable: a player's chance is a sum of parts.
 
-High school players have no public stats feed, so stats cannot judge them. The one thing that has separated
-them is who was picked for MLB's High School All-American Game, so they get that event's historical draft rate.
+High school players have no public stats feed, so stats cannot judge them. A scouting list's fall ranking can:
+given the same list for past drafts, the chance is the drafted rate around that rank. Without lists, only MLB's
+High School All-American Game players are kept, at that event's historical draft rate.
 """
 from __future__ import annotations
 
@@ -30,6 +31,7 @@ STATS = {"hitter": ["kPct", "bbPct", "iso", "avg", "sbRate"], "pitcher": ["kPct"
 BARS = {"hitter": {"obp": 1, "iso": 1, "kPct": -1, "bbPct": 1}, "pitcher": {"kPct": 1, "bbPct": -1, "fip": -1, "whip": -1}}
 MIN_BAR_PLAYERS = 12
 ALL_AMERICAN_TEAMS = {"National", "American"}
+PREP_BANDS = [(1, 10), (11, 25), (26, 50), (51, 75), (76, 100), (101, 200)]
 CAPE = "CCBL"
 
 # What each input is called when the app explains a prediction.
@@ -291,8 +293,8 @@ def check_bars(row: dict, bars: dict) -> list[dict]:
 def high_school(events: dict[int, list[dict]], bios: dict[int, dict], lists: dict[int, list[dict]], draft: int) -> dict:
     """Draft rate of past High School All-American Game players, and the current ones it applies to."""
     def invited(year):
-        ids = {e["mlb_id"] for e in events.get(year, []) if e["team"] in ALL_AMERICAN_TEAMS}
-        return [bios[i] for i in ids if i in bios and 17.5 <= draft_age(bios[i]["birth_date"], year + 1) <= 19.5]
+        rows = [e for e in events.get(year, []) if e["team"] in ALL_AMERICAN_TEAMS]
+        return [bios[i] for i in _eligible_showcase(rows, bios, year + 1)]
 
     n = drafted = 0
     years = []
@@ -304,3 +306,83 @@ def high_school(events: dict[int, list[dict]], bios: dict[int, dict], lists: dic
             n, drafted = n + len(group), drafted + sum(p["mlb_id"] in picks for p in group)
     now = invited(draft - 1) if n else []
     return {"drafts": years, "n": n, "drafted": drafted, "rate": round(drafted / n, 3) if n else None, "players": sorted(now, key=lambda p: p["name"])}
+
+
+def _eligible_showcase(events: list[dict], bios: dict[int, dict], draft: int) -> dict[int, list[dict]]:
+    """MLB id -> showcase rows, for players of high school senior age on draft day."""
+    out = defaultdict(list)
+    for e in events:
+        b = bios.get(e["mlb_id"])
+        if b and 17.5 <= draft_age(b["birth_date"], draft) <= 19.5:
+            out[e["mlb_id"]].append(e)
+    return out
+
+
+def prep_class(entries: list[dict], events: list[dict], bios: dict[int, dict], draft: int) -> list[dict]:
+    """One row per high school player, merged by name from every list and MLB's showcases."""
+    players: dict[str, dict] = {}
+    for e in entries:
+        key = normalize_name(e.get("aka") or e["name"])
+        p = players.setdefault(key, {"key": key, "name": e["name"], "lists": [], "bio": None, "showcase": [], "allAmerican": False})
+        p["lists"].append(e)
+    for i, rows in _eligible_showcase(events, bios, draft).items():
+        key = next((k for k in sorted(name_keys(bios[i])) if k in players), normalize_name(bios[i]["name"]))
+        p = players.setdefault(key, {"key": key, "name": bios[i]["name"], "lists": [], "bio": None, "showcase": [], "allAmerican": False})
+        p["bio"], p["allAmerican"] = bios[i], any(r["team"] in ALL_AMERICAN_TEAMS for r in rows)
+        p["showcase"] += rows
+    return list(players.values())
+
+
+def _rank_curve(ranks) -> pd.DataFrame:
+    return pd.DataFrame({"rank": np.sqrt(np.asarray(ranks, dtype=float))})
+
+
+def prep_odds(entries: list[dict], events: dict[int, list[dict]], bios: dict[int, dict], lists: dict[int, list[dict]], draft: int) -> dict | None:
+    """Score this year's high school players from how the same ranking did before earlier drafts.
+
+    The ranking used is the one source that has ranks for the coming draft and at least two past ones. Players it
+    leaves out get the drafted rate of past showcase players it left out.
+    """
+    ranked = defaultdict(set)
+    for e in entries:
+        if e["rank"]:
+            ranked[e["source"]].add(e["draft"])
+    picked = {y for y in lists if y < draft and any(p["drafted"] for p in lists[y])}
+    usable = [s for s, years in ranked.items() if draft in years and len(years & picked) >= 2]
+    if not usable:
+        return None
+    source = max(usable, key=lambda s: len(ranked[s] & picked))
+    rank_of = lambda p: next((e["rank"] for e in p["lists"] if e["source"] == source and e["rank"]), None)
+
+    past = {}
+    for y in sorted(ranked[source] & picked):
+        picks = [p for p in lists[y] if p["drafted"]]
+        names, ids = set().union(*(name_keys(p) for p in picks)), {p["mlb_id"] for p in picks}
+        group = prep_class([e for e in entries if e["draft"] == y and e["source"] == source], events.get(y - 1, []), bios, y)
+        past[y] = pd.DataFrame([{"rank": rank_of(p), "drafted": p["bio"]["mlb_id"] in ids if p["bio"] else p["key"] in names} for p in group])
+
+    def fit(years):
+        f = pd.concat([past[y] for y in years], ignore_index=True)
+        on, off = f[f["rank"].notna()], f[f["rank"].isna()]
+        curve, base = Logistic.fit(_rank_curve(on["rank"]), on["drafted"], ridge=1), float(off["drafted"].mean()) if len(off) else 0.0
+
+        def score(ranks: pd.Series) -> np.ndarray:
+            return np.where(ranks.isna(), base, curve.predict(_rank_curve(ranks.fillna(1))))
+        return score, on, off
+
+    tests = []
+    for y in past:
+        chance = fit([z for z in past if z != y])[0](past[y]["rank"])
+        v = np.array([verdict(c) for c in chance])
+        tests.append({"draft": y, "expected": round(float(chance.sum()), 1), "drafted": int(past[y]["drafted"].sum()),
+                      "verdicts": {k: {"n": int((v == k).sum()), "drafted": int(past[y].loc[v == k, "drafted"].sum())} for k in ("likely", "bubble", "unlikely")}})
+    score, on, off = fit(past)
+    bands = [{"from": a, "to": b, "n": len(g), "drafted": int(g["drafted"].sum())} for a, b in PREP_BANDS if len(g := on[on["rank"].between(a, b)])]
+
+    now = prep_class([e for e in entries if e["draft"] == draft], events.get(draft - 1, []), bios, draft)
+    gone = {p["mlb_id"] for y in lists if y < draft for p in lists[y] if p["drafted"] and p["school_class"].startswith("HS")}
+    now = [p for p in now if not (p["bio"] and p["bio"]["mlb_id"] in gone)]
+    for p, c in zip(now, score(pd.Series([rank_of(p) for p in now], dtype=float))):
+        p["rank"], p["chance"] = rank_of(p), float(c)
+    now.sort(key=lambda p: (p["rank"] or 999, -len(p["lists"]) - p["allAmerican"], p["name"]))
+    return {"source": source, "drafts": list(past), "bands": bands, "unranked": {"n": len(off), "drafted": int(off["drafted"].sum())}, "tests": tests, "players": now}

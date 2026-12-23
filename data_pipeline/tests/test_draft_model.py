@@ -2,7 +2,7 @@ import numpy as np
 import pandas as pd
 import pytest
 
-from data_pipeline.fetchers import mlb_stats_api
+from data_pipeline.fetchers import mlb_stats_api, prep_lists
 from data_pipeline.processors import draft_model as dm
 
 
@@ -91,6 +91,46 @@ def test_high_school_rate_uses_only_the_all_american_game():
                        {2026: [person(1, "P1", drafted=True), person(3, "P3", drafted=True)]}, 2027)
     assert (r["n"], r["drafted"], r["rate"]) == (2, 1, 0.5)
     assert [p["mlb_id"] for p in r["players"]] == [4]  # the 16-year-old is a later class
+
+
+def entry(draft, name, rank=None, source="list", **kw):
+    return {"source": source, "draft": draft, "rank": rank, "name": name, "aka": None, "grades": {}, **kw}
+
+
+def letters(i):
+    return chr(97 + i // 26) + chr(97 + i % 26)
+
+
+def test_prep_odds_follow_rank_and_merge_sources():
+    past = [entry(y, f"Prep {letters(i)}{'xy'[y - 2025]}", i + 1) for y in (2025, 2026) for i in range(100)]
+    lists = {y: [person(y * 1000 + i, f"Prep {letters(i)}{'xy'[y - 2025]}", drafted=i < 30) for i in range(100)] for y in (2025, 2026)}
+    now = [entry(2027, "Ace One", 1), entry(2027, "Ace One", 9, "other"), entry(2027, "Nick Name", 90, aka="Legal Name"), entry(2027, "Only Listed", source="other")]
+    bios = {i: person(i, n, birth_date=b) for i, n, b in [(1, "Legal Name", "2008-09-01"), (2, "Show Case", "2008-09-01"), (3, "Too Young", "2011-01-01"), (4, "Past Kid", "2007-09-01")]}
+    row = lambda i, team: {"mlb_id": i, "league": "SG", "team": team}
+    r = dm.prep_odds(past + now, {2026: [row(1, "National"), row(2, "Red"), row(3, "Red")], 2025: [row(4, "Red")]}, bios, lists, 2027)
+    by = {p["name"]: p for p in r["players"]}
+    assert set(by) == {"Ace One", "Nick Name", "Only Listed", "Show Case"}
+    assert by["Ace One"]["chance"] > 0.8 > 0.2 > by["Nick Name"]["chance"]
+    assert len(by["Ace One"]["lists"]) == 2 and by["Nick Name"]["allAmerican"]
+    assert by["Only Listed"]["chance"] == by["Show Case"]["chance"] == 0  # the one unranked past player went undrafted
+    assert r["bands"][0] == {"from": 1, "to": 10, "n": 20, "drafted": 20} and r["unranked"] == {"n": 1, "drafted": 0}
+
+
+def test_prep_odds_need_the_same_ranking_for_two_past_drafts():
+    lists = {y: [person(y, "Prep Star", drafted=True)] for y in (2025, 2026)}
+    assert dm.prep_odds([entry(2026, "Prep Star", 1), entry(2027, "Next Star", 1)], {}, {}, lists, 2027) is None
+    assert dm.prep_odds([], {}, {}, lists, 2027) is None
+
+
+def test_prep_lists_load(tmp_path):
+    assert prep_lists.load(tmp_path) == ([], {})
+    (tmp_path / "sources.csv").write_text("source,label,url,date\na,A list,https://example.com,2026-01-01\n")
+    (tmp_path / "lists.csv").write_text("source,draft,rank,name,aka,position,grades\na,2027,3,José Example,,SS,Hit=55 Run=60\n")
+    rows, sources = prep_lists.load(tmp_path)
+    assert rows[0]["rank"] == 3 and rows[0]["aka"] is None and rows[0]["grades"] == {"Hit": 55, "Run": 60} and sources["a"]["label"] == "A list"
+    (tmp_path / "lists.csv").write_text("source,draft,name,grades\nb,2027,X,\n")
+    with pytest.raises(ValueError, match="line 2"):
+        prep_lists.load(tmp_path)
 
 
 def test_prospect_list_keeps_undrafted_players(monkeypatch):

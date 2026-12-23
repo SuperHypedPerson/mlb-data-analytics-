@@ -6,15 +6,15 @@
   "league": "American League",
   "division": "American League West",
   "needs": {
-   "C": 48,
-   "1B": 68,
-   "2B": 51,
-   "3B": 33,
-   "SS": 43,
-   "CF": 47,
-   "COF": 54,
-   "SP": 90,
-   "RP": 73
+   "C": 38,
+   "1B": 37,
+   "2B": 55,
+   "3B": 38,
+   "SS": 55,
+   "CF": 50,
+   "COF": 35,
+   "SP": 67,
+   "RP": 79
   }
  },
  {
@@ -24,15 +24,15 @@
   "league": "National League",
   "division": "National League East",
   "needs": {
-   "C": 30,
-   "1B": 50,
-   "2B": 53,
-   "3B": 58,
-   "SS": 89,
-   "CF": 32,
-   "COF": 58,
-   "SP": 43,
-   "RP": 31
+   "C": 36,
+   "1B": 53,
+   "2B": 49,
+   "3B": 59,
+   "SS": 75,
+   "CF": 34,
+   "COF": 63,
+   "SP": 45,
+   "RP": 38
   }
  },
  {
@@ -42,15 +42,15 @@
   "league": "National League",
   "division": "National League West",
   "needs": {
-   "C": 21,
-   "1B": 68,
-   "2B": 45,
-   "3B": 47,
+   "C": 27,
+   "1B": 76,
+   "2B": 51,
+   "3B": 49,
    "SS": 40,
-   "CF": 45,
-   "COF": 37,
-   "SP": 59,
-   "RP": 37
+   "CF": 44,
+   "COF": 35,
+   "SP": 67,
+   "RP": 19
   }
  },
  {
@@ -60,15 +60,15 @@
   "league": "American League",
   "division": "American League East",
   "needs": {
-   "C": 59,
-   "1B": 29,
-   "2B": 63,
+   "C": 45,
+   "1B": 34,
+   "2B": 54,
    "3B": 36,
-   "SS": 43,
-   "CF": 65,
-   "COF": 75,
-   "SP": 53,
-   "RP": 51
+   "SS": 54,
+   "CF": 57,
+   "COF": 64,
+   "SP": 47,
+   "RP": 55
   }
  },
  {
@@ -78,15 +78,15 @@
   "league": "American League",
   "division": "American League East",
   "needs": {
-   "C": 47,
-   "1B": 40,
-   "2B": 53,
-   "3B": 47,
-   "SS": 63,
-   "CF": 42,
-   "COF": 59,
-   "SP": 35,
-   "RP": 38
+   "C": 51,
+   "1B": 48,
+   "2B": 42,
+   "3B": 39,
+   "SS": 66,
+   "CF": 49,
+   "COF": 40,
+   "SP": 39,
+   "RP": 39
   }
  },
  {
@@ -97,14 +97,14 @@
   "division": "National League Central",
   "needs": {
    "C": 48,
-   "1B": 49,
+   "1B": 58,
    "2B": 51,
-   "3B": 43,
+   "3B": 40,
    "SS": 58,
-   "CF": 12,
-   "COF": 40,
-   "SP": 65,
-   "RP": 54
+   "CF": 13,
+   "COF": 38,
+   "SP": 74,
+   "RP": 52
   }
  },
  {
@@ -114,15 +114,15 @@
   "league": "National League",
   "division": "National League Central",
   "needs": {
-   "C": 57,
-   "1B": 45,
-   "2B": 63,
-   "3B": 86,
-   "SS": 17,
-   "CF": 57,
-   "COF": 50,
-   "SP": 72,
-   "RP": 56
+   "C": 60,
+   "1B": 46,
+   "2B": 62,
+   "3B": 84,
+   "SS": 5,
+   "CF": 54,
+   "COF": 75,
+   "SP": 57,
+   "RP": 74
   }
  },
  {
@@ -132,15 +132,15 @@
   "league": "American League",
   "division": "American League Central",
   "needs": {
-   "C": 60,
-   "1B": 52,
-   "2B": 40,
-   "3B": 61,
-   "SS": 45,
-   "CF": 72,
-   "COF": 45,
-   "SP": 39,
-   "RP": 36
+   "C": 80,
+   "1B": 51,
+   "2B": 38,
+   "3B": 65,
+   "SS": 50,
+   "CF": 80,
+   "COF": 38,
+   "SP": 35,
+   "RP": 34
   }
  },
  {
@@ -150,15 +150,15 @@
   "league": "National League",
   "division": "National League West",
   "needs": {
-   "C": 35,
-   "1B": 29,
-   "2B": 36,
-   "3B": 37,
-   "SS": 57,
-   "CF": 28,
-   "COF": 46,
-   "SP": 92,
-   "RP": 74
+   "C": 33,
+   "1B": 27,
+   "2B": 46,
+   "3B": 36,
+   "SS": 65,
+   "CF": 31,
+   "COF": 52,
+   "SP": 86,
+   "RP": 64
   }
  },
  {
@@ -168,15 +168,15 @@
   "league": "American League",
   "division": "American League Central",
   "needs": {
-   "C": 65,
-   "1B": 46,
-   "2B": 30,
-   "3B": 30,
-   "SS": 51,
-   "CF": 48,
-   "COF": 43,
-   "SP": 58,
-   "RP": 44
+   "C": 59,
+   "1B": 51,
+   "2B": 32,
+   "3B": 34,
+   "SS": 50,
+   "CF": 45,
+   "COF": 44,
+   "SP": 59,
+   "RP": 32
   }
  },
  {
@@ -186,15 +186,15 @@
   "league": "American League",
   "division": "American League Central",
   "needs": {
-   "C": 38,
-   "1B": 36,
-   "2B": 38,
-   "3B": 62,
-   "SS": 38,
-   "CF": 32,
-   "COF": 51,
-   "SP": 50,
-   "RP": 45
+   "C": 44,
+   "1B": 40,
+   "2B": 32,
+   "3B": 48,
+   "SS": 43,
+   "CF": 37,
+   "COF": 68,
+   "SP": 46,
+   "RP": 52
   }
  },
  {
@@ -204,15 +204,15 @@
   "league": "American League",
   "division": "American League West",
   "needs": {
-   "C": 55,
-   "1B": 30,
-   "2B": 60,
-   "3B": 35,
-   "SS": 39,
-   "CF": 66,
+   "C": 41,
+   "1B": 34,
+   "2B": 61,
+   "3B": 33,
+   "SS": 42,
+   "CF": 60,
    "COF": 71,
-   "SP": 47,
-   "RP": 42
+   "SP": 58,
+   "RP": 45
   }
  },
  {
@@ -222,15 +222,15 @@
   "league": "American League",
   "division": "American League Central",
   "needs": {
-   "C": 27,
-   "1B": 65,
-   "2B": 42,
-   "3B": 51,
-   "SS": 34,
-   "CF": 77,
-   "COF": 46,
-   "SP": 58,
-   "RP": 73
+   "C": 46,
+   "1B": 55,
+   "2B": 46,
+   "3B": 57,
+   "SS": 41,
+   "CF": 72,
+   "COF": 45,
+   "SP": 63,
+   "RP": 74
   }
  },
  {
@@ -241,13 +241,13 @@
   "division": "American League West",
   "needs": {
    "C": 95,
-   "1B": 59,
-   "2B": 67,
-   "3B": 55,
-   "SS": 35,
-   "CF": 47,
-   "COF": 65,
-   "SP": 45,
+   "1B": 47,
+   "2B": 50,
+   "3B": 63,
+   "SS": 43,
+   "CF": 50,
+   "COF": 72,
+   "SP": 50,
    "RP": 49
   }
  },
@@ -258,15 +258,15 @@
   "league": "National League",
   "division": "National League West",
   "needs": {
-   "C": 42,
-   "1B": 56,
-   "2B": 55,
-   "3B": 47,
-   "SS": 47,
-   "CF": 31,
-   "COF": 60,
-   "SP": 27,
-   "RP": 47
+   "C": 45,
+   "1B": 63,
+   "2B": 47,
+   "3B": 36,
+   "SS": 53,
+   "CF": 36,
+   "COF": 61,
+   "SP": 28,
+   "RP": 45
   }
  },
  {
@@ -276,15 +276,15 @@
   "league": "National League",
   "division": "National League East",
   "needs": {
-   "C": 50,
-   "1B": 51,
-   "2B": 42,
-   "3B": 39,
-   "SS": 36,
-   "CF": 50,
-   "COF": 38,
+   "C": 47,
+   "1B": 58,
+   "2B": 40,
+   "3B": 37,
+   "SS": 29,
+   "CF": 53,
+   "COF": 36,
    "SP": 43,
-   "RP": 57
+   "RP": 50
   }
  },
  {
@@ -294,15 +294,15 @@
   "league": "National League",
   "division": "National League Central",
   "needs": {
-   "C": 43,
-   "1B": 45,
-   "2B": 21,
-   "3B": 57,
-   "SS": 43,
-   "CF": 44,
-   "COF": 45,
-   "SP": 30,
-   "RP": 33
+   "C": 42,
+   "1B": 53,
+   "2B": 34,
+   "3B": 59,
+   "SS": 47,
+   "CF": 47,
+   "COF": 40,
+   "SP": 27,
+   "RP": 37
   }
  },
  {
@@ -312,15 +312,15 @@
   "league": "American League",
   "division": "American League Central",
   "needs": {
-   "C": 49,
-   "1B": 62,
-   "2B": 32,
+   "C": 39,
+   "1B": 73,
+   "2B": 37,
    "3B": 43,
-   "SS": 51,
-   "CF": 51,
-   "COF": 65,
-   "SP": 52,
-   "RP": 56
+   "SS": 49,
+   "CF": 42,
+   "COF": 72,
+   "SP": 51,
+   "RP": 51
   }
  },
  {
@@ -330,15 +330,15 @@
   "league": "National League",
   "division": "National League East",
   "needs": {
-   "C": 44,
-   "1B": 73,
-   "2B": 77,
-   "3B": 50,
-   "SS": 51,
-   "CF": 46,
-   "COF": 18,
-   "SP": 41,
-   "RP": 75
+   "C": 48,
+   "1B": 76,
+   "2B": 72,
+   "3B": 51,
+   "SS": 52,
+   "CF": 49,
+   "COF": 13,
+   "SP": 37,
+   "RP": 69
   }
  },
  {
@@ -348,15 +348,15 @@
   "league": "American League",
   "division": "American League East",
   "needs": {
-   "C": 61,
-   "1B": 35,
-   "2B": 45,
-   "3B": 61,
-   "SS": 54,
-   "CF": 70,
-   "COF": 47,
-   "SP": 30,
-   "RP": 41
+   "C": 60,
+   "1B": 40,
+   "2B": 72,
+   "3B": 71,
+   "SS": 44,
+   "CF": 47,
+   "COF": 57,
+   "SP": 28,
+   "RP": 40
   }
  },
  {
@@ -366,14 +366,14 @@
   "league": "National League",
   "division": "National League East",
   "needs": {
-   "C": 86,
-   "1B": 37,
-   "2B": 39,
-   "3B": 54,
-   "SS": 62,
-   "CF": 53,
-   "COF": 57,
-   "SP": 43,
+   "C": 81,
+   "1B": 42,
+   "2B": 48,
+   "3B": 75,
+   "SS": 64,
+   "CF": 63,
+   "COF": 79,
+   "SP": 44,
    "RP": 60
   }
  },
@@ -384,15 +384,15 @@
   "league": "National League",
   "division": "National League Central",
   "needs": {
-   "C": 47,
-   "1B": 57,
-   "2B": 29,
-   "3B": 42,
-   "SS": 50,
-   "CF": 48,
-   "COF": 45,
-   "SP": 39,
-   "RP": 46
+   "C": 35,
+   "1B": 66,
+   "2B": 72,
+   "3B": 45,
+   "SS": 46,
+   "CF": 52,
+   "COF": 38,
+   "SP": 45,
+   "RP": 47
   }
  },
  {
@@ -402,15 +402,15 @@
   "league": "National League",
   "division": "National League West",
   "needs": {
-   "C": 49,
-   "1B": 48,
-   "2B": 74,
-   "3B": 58,
-   "SS": 62,
-   "CF": 40,
-   "COF": 36,
-   "SP": 49,
-   "RP": 38
+   "C": 51,
+   "1B": 52,
+   "2B": 68,
+   "3B": 62,
+   "SS": 65,
+   "CF": 38,
+   "COF": 50,
+   "SP": 41,
+   "RP": 41
   }
  },
  {
@@ -420,15 +420,15 @@
   "league": "American League",
   "division": "American League West",
   "needs": {
-   "C": 53,
-   "1B": 59,
-   "2B": 42,
-   "3B": 76,
-   "SS": 54,
-   "CF": 50,
-   "COF": 28,
-   "SP": 45,
-   "RP": 56
+   "C": 57,
+   "1B": 62,
+   "2B": 40,
+   "3B": 54,
+   "SS": 60,
+   "CF": 57,
+   "COF": 24,
+   "SP": 42,
+   "RP": 54
   }
  },
  {
@@ -438,15 +438,15 @@
   "league": "National League",
   "division": "National League West",
   "needs": {
-   "C": 58,
-   "1B": 70,
-   "2B": 67,
-   "3B": 74,
-   "SS": 70,
-   "CF": 55,
-   "COF": 75,
-   "SP": 41,
-   "RP": 53
+   "C": 50,
+   "1B": 27,
+   "2B": 82,
+   "3B": 59,
+   "SS": 53,
+   "CF": 60,
+   "COF": 46,
+   "SP": 61,
+   "RP": 44
   }
  },
  {
@@ -456,15 +456,15 @@
   "league": "National League",
   "division": "National League Central",
   "needs": {
-   "C": 51,
-   "1B": 42,
-   "2B": 42,
-   "3B": 69,
-   "SS": 54,
-   "CF": 67,
-   "COF": 47,
-   "SP": 47,
-   "RP": 50
+   "C": 55,
+   "1B": 43,
+   "2B": 39,
+   "3B": 57,
+   "SS": 63,
+   "CF": 71,
+   "COF": 39,
+   "SP": 53,
+   "RP": 64
   }
  },
  {
@@ -474,15 +474,15 @@
   "league": "American League",
   "division": "American League East",
   "needs": {
-   "C": 36,
-   "1B": 46,
+   "C": 30,
+   "1B": 41,
    "2B": 54,
-   "3B": 19,
-   "SS": 70,
-   "CF": 74,
-   "COF": 47,
-   "SP": 42,
-   "RP": 57
+   "3B": 17,
+   "SS": 71,
+   "CF": 66,
+   "COF": 52,
+   "SP": 62,
+   "RP": 53
   }
  },
  {
@@ -492,15 +492,15 @@
   "league": "American League",
   "division": "American League West",
   "needs": {
-   "C": 61,
-   "1B": 63,
-   "2B": 46,
-   "3B": 38,
-   "SS": 46,
-   "CF": 67,
-   "COF": 54,
-   "SP": 61,
-   "RP": 50
+   "C": 55,
+   "1B": 64,
+   "2B": 29,
+   "3B": 41,
+   "SS": 45,
+   "CF": 75,
+   "COF": 56,
+   "SP": 65,
+   "RP": 60
   }
  },
  {
@@ -510,15 +510,15 @@
   "league": "American League",
   "division": "American League East",
   "needs": {
-   "C": 38,
-   "1B": 64,
-   "2B": 62,
-   "3B": 45,
-   "SS": 58,
-   "CF": 55,
+   "C": 45,
+   "1B": 68,
+   "2B": 54,
+   "3B": 49,
+   "SS": 56,
+   "CF": 30,
    "COF": 70,
-   "SP": 55,
-   "RP": 29
+   "SP": 25,
+   "RP": 28
   }
  },
  {
@@ -528,15 +528,15 @@
   "league": "National League",
   "division": "National League East",
   "needs": {
-   "C": 38,
-   "1B": 47,
-   "2B": 80,
-   "3B": 48,
-   "SS": 26,
-   "CF": 53,
-   "COF": 30,
-   "SP": 43,
-   "RP": 51
+   "C": 45,
+   "1B": 35,
+   "2B": 60,
+   "3B": 53,
+   "SS": 17,
+   "CF": 57,
+   "COF": 29,
+   "SP": 50,
+   "RP": 49
   }
  }
 ]

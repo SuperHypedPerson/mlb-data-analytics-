@@ -29,7 +29,8 @@ Settings, grades, notes and picks are saved in the browser's local storage only.
 | --- | --- |
 | Demo board, 59 players | **Fictional.** Players are invented so that no real, often underage, person gets made-up grades or medical notes. The colleges are real. |
 | Real NCAA D1, 240 players | Real 2026 box scores. No tracking data or tool grades. Ages are estimated from class year. |
-| MLB baselines, comps, club needs | Real 2026 data from SportsDataverse mirrors. |
+| Club needs, minor league baselines, draft history | Real data from MLB's Stats API. |
+| MLB tracking baselines and pro twins | Real 2026 pitches from a SportsDataverse mirror. Baseball Savant refuses the pipeline's requests, so sprint speed, bat speed and pop time keep built-in estimates. |
 | Historical comp tool grades | Editorial estimates. |
 | Slot values | 2026 values standing in for 2027, which are not published. |
 | Draft order | Baseball America's projection of 21 December 2026. Compensation and competitive balance picks are left out. |

@@ -12,3 +12,5 @@ data_pipeline/drop_in/*
 !data_pipeline/drop_in/.gitkeep
 # Drop-in amateur data can name minors, so it stays on your machine.
 src/data/generated/amateur_prospects.json
+# Named players with birth dates, some of them minors. The pipeline rebuilds it.
+src/data/generated/draft_history.json

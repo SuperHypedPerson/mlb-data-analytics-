@@ -23,7 +23,7 @@ def build_needs(players: list[dict], picks: list[dict] | None = None) -> dict[st
 
     Hitters are judged on playing-time-weighted OPS and pitchers on innings-weighted ERA, each against
     the same position on the other 29 clubs. An older incumbent raises the need. When draft history is
-    available, a position the club has already spent high picks on is marked down.
+    available, a position is marked down where the club has spent more high picks than most, and up where fewer.
     """
     df = pd.DataFrame(players)
     df["group"] = df.apply(position_group, axis=1)
@@ -45,8 +45,11 @@ def build_needs(players: list[dict], picks: list[dict] | None = None) -> dict[st
             pos = p["position"] or ""
             key = "SP" if pos in ("P", "SP", "RP", "RHP", "LHP") else _POS.get(pos, pos)
             invested[p["team_abbr"], key] = invested.get((p["team_abbr"], key), 0) + 1
+    teams = sorted(df["team"].unique())
+    spent = {(t, g): min(3, invested.get((t, g), 0)) for t in teams for g in GROUPS}
+    typical = {g: sum(spent[t, g] for t in teams) / len(teams) for g in GROUPS}  # keeps 50 as the average club
     out: dict[str, dict] = {}
-    for team in sorted(df["team"].unique()):
+    for team in teams:
         have = q[q["team"] == team].set_index("group")
         out[team] = {}
         for group in GROUPS:
@@ -55,6 +58,6 @@ def build_needs(players: list[dict], picks: list[dict] | None = None) -> dict[st
                 need = 50 - 14 * (0 if pd.isna(r["qz"]) else r["qz"]) + 5 * (0 if pd.isna(r["az"]) else r["az"])
             else:
                 need = 70  # nobody on the roster is listed there
-            need -= 5 * min(3, invested.get((team, group), 0))
+            need -= 5 * (spent[team, group] - typical[group])
             out[team][group] = int(round(max(5, min(95, need))))
     return out

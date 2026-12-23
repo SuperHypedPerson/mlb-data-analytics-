@@ -1,7 +1,7 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { SHIPPED_BASELINES as base, mergeBaselines } from '../src/data/baselines.ts';
-import { BASELINES, PROSPECTS, TEAMS } from '../src/data/sources.ts';
+import { BASELINES, DRAFT_MODEL, PROSPECTS, TEAMS } from '../src/data/sources.ts';
 import { DRAFT_ORDER, NEED_GROUPS, picksFor, slotValue } from '../src/data/teams.ts';
 import { ARCHETYPES, archetypeFit, COMPONENTS, componentsFor, DEFAULT_WEIGHTS, evaluate, gradeAll, POSITIONS, WEIGHT_PRESETS } from '../src/models/archetypeEngine.ts';
 import { comparePlayers, cosine } from '../src/models/compsEngine.ts';
@@ -12,6 +12,7 @@ import { applySettings, buildRows } from '../src/state/store.tsx';
 import type { Prospect, StatLine } from '../src/types.ts';
 
 const demo = PROSPECTS.demo;
+const COLLEGE = PROSPECTS.prospects.filter((p) => p.level === 'NCAA_D1');
 const ev = (p: Prospect, c = cfg, w = DEFAULT_WEIGHTS) => evaluate(p, BASELINES, c, w);
 const byName = (n: string) => demo.find((p) => p.name === n)!;
 const board: Candidate[] = demo.filter((p) => p.draftYear === 2027).map((p) => ({ p, ev: ev(p) })).sort((a, b) => b.ev.fv - a.ev.fv).map((c, i) => ({ ...c, rank: i + 1 }));
@@ -48,7 +49,7 @@ describe('translation engine', () => {
   });
   it('handles missing stats and stays finite for every player we ship', () => {
     expect(translateLine(bat('JUCO', { stats: {} }), 'hitter', {}, base, cfg)).toBeNull();
-    for (const p of [...demo, ...PROSPECTS.ncaa]) {
+    for (const p of [...demo, ...PROSPECTS.prospects]) {
       const e = ev(p);
       for (const x of [e.fv, e.present, e.low, e.high, e.sd, e.riskAdjustedFv]) expect(Number.isFinite(x), p.name).toBe(true);
       expect(e.present).toBeLessThanOrEqual(e.fv);
@@ -61,7 +62,7 @@ describe('translation engine', () => {
   });
   it('matches the Python pipeline', () => {
     const path = new URL('./fixtures/translation_parity.json', import.meta.url);
-    const cases = [...demo.filter((_, i) => i % 6 === 0), ...PROSPECTS.ncaa.slice(0, 4)].map((p) => {
+    const cases = [...demo.filter((_, i) => i % 6 === 0), ...COLLEGE.slice(0, 4)].map((p) => {
       const t = translateProspect(p, base, cfg);
       return { prospect: { id: p.id, kind: p.kind, lines: p.lines, tracking: p.tracking }, rawScore: t.rawScore, d1eScore: t.d1eScore };
     });
@@ -98,7 +99,7 @@ describe('grades, weights and archetypes', () => {
       expect(ev(byName(name)).fits[0].archetype.id, name).toBe(id);
   });
   it('does not guess a fit without tool data', () => {
-    const p = PROSPECTS.ncaa[0];
+    const p = COLLEGE[0];
     expect(ARCHETYPES.every((a) => archetypeFit(p, gradeAll(p, BASELINES), a) === null)).toBe(true);
   });
 });
@@ -189,4 +190,32 @@ describe('demo data', () => {
     expect(buildRows(demo, cfg, { weights: DEFAULT_WEIGHTS, lens: 'analytics', riskAdjusted: false, myGrades: {} }).some((r) => r.dissent)).toBe(true);
     expect(competitionMultiplier({ level: 'HS_PREP', label: '', n: 1, stats: {}, state: 'TX' }, cfg)).toBeGreaterThan(0.62);
   });
+});
+
+describe('draft odds', () => {
+  const m = DRAFT_MODEL!;
+  it('gives every prospect a chance that matches the verdict and the board cut-off', () => {
+    expect(COLLEGE.length).toBe(m.onBoard);
+    for (const { name, draft: d } of PROSPECTS.prospects) {
+      if (d!.basis === 'stats') expect(d!.chance, name).toBeGreaterThanOrEqual(m.cutoffs.board - 0.001);
+      expect(d!.topTen ?? 0, name).toBeLessThanOrEqual(d!.chance);
+      const edge = Math.min(Math.abs(d!.chance - m.cutoffs.likely), Math.abs(d!.chance - m.cutoffs.bubble));
+      if (edge > 0.001) expect(d!.verdict, name).toBe(d!.chance >= m.cutoffs.likely ? 'likely' : d!.chance >= m.cutoffs.bubble ? 'bubble' : 'unlikely');
+    }
+  });
+  it('is only ever tested on drafts it did not learn from', () => {
+    for (const t of m.tests) {
+      expect(t.trainedOn).not.toContain(t.draft);
+      expect(t.verdicts.likely.n + t.verdicts.bubble.n + t.verdicts.unlikely.n).toBe(t.players);
+      expect(t.verdicts.likely.drafted / t.verdicts.likely.n).toBeGreaterThan(t.verdicts.bubble.drafted / t.verdicts.bubble.n);
+    }
+  });
+});
+
+it('leaves a player with no stats or tools ungraded', () => {
+  const p: Prospect = { ...COLLEGE[0], id: 'x', lines: [], tracking: {} };
+  for (const lens of ['analytics', 'consensus', 'mine'] as const) {
+    const [r] = buildRows([p], cfg, { weights: DEFAULT_WEIGHTS, lens, riskAdjusted: false, myGrades: {} });
+    expect([r.graded, r.score, r.spread]).toEqual([false, null, 0]);
+  }
 });

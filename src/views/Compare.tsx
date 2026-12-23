@@ -2,7 +2,7 @@ import { X } from 'lucide-react';
 import type { ReactNode } from 'react';
 import { CompareRadar, SERIES } from '../components/charts.tsx';
 import { GradeBadge, LevelPill, levelsOf, RangeWhisker, RISK_TONE, Section, Tag, TranslationShift } from '../components/ui.tsx';
-import { height, metric, METRICS, money, schoolLine, stat, STAT_LABEL } from '../format.ts';
+import { chance, height, metric, METRICS, money, schoolLine, stat, STAT_LABEL } from '../format.ts';
 import { ARCHETYPES, COMPONENTS } from '../models/archetypeEngine.ts';
 import { DEFAULT_TRANSLATION } from '../models/translationEngine.ts';
 import { askingPrice, signability } from '../models/warRoom.ts';
@@ -22,7 +22,7 @@ export function Compare() {
     </select>
   );
   if (rows.length < 2) {
-    const prep = s.rows.find((r) => r.p.level === 'HS_PREP' && r.p.kind === 'hitter');
+    const prep = s.rows.find((r) => r.graded && r.p.level === 'HS_PREP' && r.p.kind === 'hitter');
     const college = s.rows.find((r) => r.p.level === 'NCAA_D1' && r.p.position === prep?.p.position) ?? s.rows.find((r) => r.p.level === 'NCAA_D1' && r.p.kind === 'hitter');
     return (
       <Section title="Compare prospects">
@@ -64,12 +64,13 @@ export function Compare() {
                 <div className="flex flex-wrap gap-1">{levelsOf(r.p).map((l) => <LevelPill key={l} level={l} />)}</div>
               </div>))}
           </div>
-          <Line label="Present / future" cells={rows.map((r) => <span className="flex items-center gap-1.5"><GradeBadge grade={r.ev.present} label="Present" /><GradeBadge grade={r.ev.fv} label="Future" /><span className="text-xs text-ink-3">{r.ev.fv.toFixed(1)}</span></span>)} />
-          <Line label="Risk-adjusted FV" cells={rows.map((r) => <b>{r.ev.riskAdjustedFv.toFixed(1)}</b>)} />
-          <Line label="Range" cells={rows.map((r) => <RangeWhisker ev={r.ev} wide />)} />
+          <Line label="Present / future" cells={rows.map((r) => (r.graded ? <span className="flex items-center gap-1.5"><GradeBadge grade={r.ev.present} label="Present" /><GradeBadge grade={r.ev.fv} label="Future" /><span className="text-xs text-ink-3">{r.ev.fv.toFixed(1)}</span></span> : null))} />
+          <Line label="Risk-adjusted FV" cells={rows.map((r) => (r.graded ? <b>{r.ev.riskAdjustedFv.toFixed(1)}</b> : null))} />
+          <Line label="Range" cells={rows.map((r) => (r.graded ? <RangeWhisker ev={r.ev} wide /> : null))} />
           <Line label="Raw to D1E" cells={rows.map((r) => <TranslationShift raw={r.ev.translation.rawScore} d1e={r.ev.translation.d1eScore} wide />)} />
-          <Line label="Risk and ETA" cells={rows.map((r) => <span><Tag tone={RISK_TONE[r.ev.risk]}>{r.ev.risk}</Tag> {r.ev.eta}</span>)} />
+          <Line label="Risk and ETA" cells={rows.map((r) => (r.graded ? <span><Tag tone={RISK_TONE[r.ev.risk]}>{r.ev.risk}</Tag> {r.ev.eta}</span> : null))} />
           <Line label="Age, draft year" cells={rows.map((r) => `${r.p.age.toFixed(1)}${r.p.ageEstimated ? ' est.' : ''}, ${r.p.draftYear}`)} />
+          {rows.some((r) => r.p.draft) && <Line label="Draft chance" cells={rows.map((r) => (r.p.draft ? <b>{chance(r.p.draft.chance)}</b> : null))} />}
           <Line label="Frame" cells={rows.map((r) => [height(r.p.heightIn), r.p.weightLbs && `${r.p.weightLbs} lb`].filter(Boolean).join(', ') || null)} />
           <Line label="Price" cells={rows.map((r) => { const c = { p: r.p, ev: r.ev, rank: r.rank }; return r.p.askMultiplier ? `${money(askingPrice(c))}, ${signability(c).toLowerCase()}` : null; })} />
         </div>

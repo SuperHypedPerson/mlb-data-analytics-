@@ -9,6 +9,7 @@ import { comparePlayers, cosine } from '../models/compsEngine.ts';
 import { demographic, varianceLabel } from '../models/riskEngine.ts';
 import { zScore, type TranslatedLine } from '../models/translationEngine.ts';
 import { askingPrice, industryPick, leverage, signability } from '../models/warRoom.ts';
+import { DraftOutlookSection } from './DraftOdds.tsx';
 import { LENS_LABEL, useStore, type BoardRow, type Lens } from '../state/store.tsx';
 import type { Prospect } from '../types.ts';
 
@@ -45,7 +46,7 @@ export function ProspectDrawer({ row }: { row: BoardRow }) {
   const ask = askingPrice(c);
   const inCompare = s.compare.includes(p.id);
   const compareFull = !inCompare && s.compare.filter((id) => s.byId.has(id)).length >= 4;
-  const bio = [`${ev.eta} ETA`, height(p.heightIn), p.weightLbs && `${p.weightLbs} lb`, p.bats && p.throws && `Bats ${p.bats}, throws ${p.throws}`, `${p.age.toFixed(1)} years old${p.ageEstimated ? ' (estimated from class)' : ''}`].filter(Boolean);
+  const bio = [row.graded && `${ev.eta} ETA`, p.commitment && `Committed to ${p.commitment}`, height(p.heightIn), p.weightLbs && `${p.weightLbs} lb`, p.bats && p.throws && `Bats ${p.bats}, throws ${p.throws}`, `${p.age.toFixed(1)} years old${p.ageEstimated ? ' (estimated from class)' : ''}`].filter(Boolean);
 
   return (
     <Modal drawer onClose={() => s.open(null)} title={
@@ -58,6 +59,7 @@ export function ProspectDrawer({ row }: { row: BoardRow }) {
     }>
       <div className="space-y-4">
         <div className="card flex flex-wrap items-center gap-x-7 gap-y-4 p-4">
+          {row.graded ? <>
           <div className="flex items-center gap-2.5"><GradeBadge grade={ev.present} size="lg" label="Present" /><span className="text-[13px] text-ink-2">Present</span></div>
           <div className="flex items-center gap-2.5"><GradeBadge grade={ev.fv} size="lg" label="Future value" /><span className="text-[13px] text-ink-2">Future value<br /><b className="text-ink">{ev.fv.toFixed(1)}</b>, risk-adjusted <b className="text-ink">{ev.riskAdjustedFv.toFixed(1)}</b></span></div>
           <div className="min-w-56 flex-1">
@@ -65,9 +67,12 @@ export function ProspectDrawer({ row }: { row: BoardRow }) {
             <RangeWhisker ev={ev} wide axis />
           </div>
           <div className="flex flex-col items-start gap-1.5"><Tag tone={RISK_TONE[ev.risk]}>{ev.risk} risk</Tag><span className="text-xs text-ink-2">Ranked {row.rank} of {s.rows.length}</span></div>
+          </> : <p className="flex-1 text-sm text-ink-2">Not graded. DiamondOS needs season stats or tracking data, and there are none public for this player.</p>}
           <button type="button" className="btn" disabled={compareFull} onClick={() => s.toggleCompare(p.id)}><GitCompareArrows size={15} />{inCompare ? 'Remove from compare' : compareFull ? 'Compare is full' : 'Add to compare'}</button>
           <p className="w-full border-t border-line pt-3 text-[13px] text-ink-2">{bio.join('  ·  ')}</p>
         </div>
+
+        {p.draft && <DraftOutlookSection p={{ ...p, draft: p.draft }} />}
 
         <div className="grid gap-4 lg:grid-cols-2">
           <Section title="Tool grades" help="fv">
@@ -122,7 +127,7 @@ export function ProspectDrawer({ row }: { row: BoardRow }) {
           ) : <p className="text-sm text-ink-2">No stat lines on file.</p>}
         </Section>
 
-        <Section title="Why this score">
+        {row.graded && <Section title="Why this score">
           <dl className="grid gap-3 text-[13px] sm:grid-cols-2 lg:grid-cols-4">
             <div><dt className="text-ink-2">Weighted tools</dt><dd className="font-semibold">{ev.parts.tools == null ? 'No tool data' : `${ev.parts.tools.toFixed(1)} x ${Math.round(ev.parts.toolShare * 100)}%`}</dd></div>
             <div><dt className="text-ink-2">Performance, pro scale</dt><dd className="font-semibold">{ev.parts.performance == null ? 'No stats' : `${ev.parts.performance.toFixed(1)} x ${Math.round((1 - ev.parts.toolShare) * 100)}%`}</dd></div>
@@ -130,7 +135,7 @@ export function ProspectDrawer({ row }: { row: BoardRow }) {
             <div><dt className="text-ink-2">Position premium</dt><dd className="font-semibold">{ev.parts.premium >= 0 ? '+' : ''}{ev.parts.premium.toFixed(1)}</dd></div>
           </dl>
           <p className="mt-3 text-[13px] text-ink-2">{Math.round(ev.debutRate * 100)}% of signed players with this talent grade and background ({demographic(p).replace('College', 'college')}) reached the majors in the 1996 to 2011 drafts.</p>
-        </Section>
+        </Section>}
 
         {p.arsenal && (
           <Section title="Pitch arsenal">

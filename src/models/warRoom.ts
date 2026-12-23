@@ -30,7 +30,7 @@ export function signability(c: Candidate, slot = slotValue(industryPick(c))): Si
 export function leverage(p: Prospect): string {
   if (isPrep(p)) return p.commitment ? `Can turn down pro money for ${p.commitment}` : 'High school player with college options';
   if (p.level === 'JUCO') return p.commitment ? `Can transfer to ${p.commitment}` : 'Can transfer to a four-year school';
-  if (p.classYear === 'SR') return 'Senior with no eligibility left, so little leverage';
+  if (p.classYear === 'SR') return 'Senior, so little leverage';
   return 'Junior who can return to school';
 }
 

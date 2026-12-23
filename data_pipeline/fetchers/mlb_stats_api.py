@@ -133,6 +133,64 @@ def draft_history(client: HttpClient, years: list[int]) -> list[dict]:
     return out
 
 
+STATES = dict(zip(
+    ("Alabama,Alaska,Arizona,Arkansas,California,Colorado,Connecticut,Delaware,Florida,Georgia,Hawaii,Idaho,Illinois,Indiana,Iowa,Kansas,Kentucky,"
+     "Louisiana,Maine,Maryland,Massachusetts,Michigan,Minnesota,Mississippi,Missouri,Montana,Nebraska,Nevada,New Hampshire,New Jersey,New Mexico,"
+     "New York,North Carolina,North Dakota,Ohio,Oklahoma,Oregon,Pennsylvania,Rhode Island,South Carolina,South Dakota,Tennessee,Texas,Utah,Vermont,"
+     "Virginia,Washington,West Virginia,Wisconsin,Wyoming").split(","),
+    ("AL AK AZ AR CA CO CT DE FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV "
+     "WI WY").split()))
+
+
+def _bio(person: dict) -> dict:
+    """Name variants, birth date and size. Some amateur records carry only an id."""
+    return {
+        "mlb_id": person["id"], "name": person.get("fullName"),
+        "alt_name": f"{person.get('firstName', '')} {person.get('lastName', '')}".strip() or None,
+        "birth_date": person.get("birthDate"), "state": STATES.get(person.get("birthStateProvince"), person.get("birthStateProvince")) or "",
+        "height_in": parse_height(person.get("height")), "weight_lbs": person.get("weight"),
+        "position": person.get("primaryPosition", {}).get("abbreviation"),
+        "bats": person.get("batSide", {}).get("code"), "throws": person.get("pitchHand", {}).get("code"),
+    }
+
+
+def prospect_list(client: HttpClient, year: int) -> list[dict]:
+    """Everyone MLB put on its list for one draft, picked or not. This is what makes "not drafted" knowable."""
+    out: dict[int, dict] = {}
+    for p in _json(client, f"draft/prospects/{year}", "weekly").get("prospects", []):
+        school, home = p.get("school") or {}, (p.get("home") or {}).get("state")
+        row = {**_bio(p["person"]), "school": school.get("name") or "", "school_class": school.get("schoolClass") or "",
+               "rank": p.get("rank"), "drafted": bool(p.get("pickNumber")), "round": p.get("pickRound"), "pick": p.get("pickNumber")}
+        if home:
+            row["state"] = STATES.get(home, home)
+        if row["mlb_id"] not in out or row["drafted"]:  # a few players are listed twice
+            out[row["mlb_id"]] = row
+    return list(out.values())
+
+
+def people(client: HttpClient, ids) -> dict[int, dict]:
+    """Bio plus `signed`, which is true when the player's current team belongs to an MLB organization."""
+    ids, out = sorted(set(ids)), {}
+    for i in range(0, len(ids), 150):
+        for p in _json(client, "people", "weekly", personIds=",".join(map(str, ids[i:i + 150])), hydrate="currentTeam").get("people", []):
+            out[p["id"]] = {**_bio(p), "signed": "parentOrgId" in (p.get("currentTeam") or {})}
+    return out
+
+
+COLLEGE_SPORT, HIGH_SCHOOL_SPORT = 22, 586
+
+
+def event_players(client: HttpClient, sport: int, year: int) -> list[dict]:
+    """One row per player and league (or showcase team) for the amateur events MLB scores itself, with the raw stat lines."""
+    seen: dict[tuple, dict] = {}
+    for group in ("hitting", "pitching"):
+        data = _json(client, "stats", "weekly", stats="season", group=group, season=year, sportId=sport, playerPool="ALL", limit=5000)
+        for s in (data.get("stats") or [{}])[0].get("splits", []):
+            key = (s["player"]["id"], s.get("league", {}).get("name"), s.get("team", {}).get("name"))
+            seen.setdefault(key, {"mlb_id": key[0], "league": key[1], "team": key[2]})[group] = s.get("stat", {})
+    return list(seen.values())
+
+
 def milb_baselines(client: HttpClient, season: int = config.MLB_SEASON) -> dict:
     """Mean and SD of qualified hitters and pitchers at MLB and each full-season minor league level."""
     out = {}

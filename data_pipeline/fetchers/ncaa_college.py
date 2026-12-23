@@ -95,7 +95,7 @@ def season_lines(stats: pd.DataFrame, rosters: pd.DataFrame, lookup: pd.DataFram
     p["fip"] = core + 9 * p["er"].sum() / p["ip"].sum() - league_core  # constant set so league FIP = league ERA
 
     schools = lookup.drop_duplicates("team_name").set_index("team_name")[["conference", "division", "season_team_id"]]
-    names = schools.reset_index().set_index("season_team_id")["team_name"]
+    names = schools.reset_index().dropna(subset=["season_team_id"]).set_index("season_team_id")["team_name"]
     ros = rosters.assign(school=rosters["team_id"].astype(str).map(names), key=rosters["player_name"].map(normalize_name))
     ros = ros.dropna(subset=["school"]).drop_duplicates(ids).set_index(ids)[["player_class", "height", "hometown", "high_school", "player_id"]]
     out = []
@@ -118,6 +118,21 @@ def tier_baselines(hitters: pd.DataFrame, pitchers: pd.DataFrame) -> dict:
                 for s in config.MODEL["stats"][kind]
             }
     return out
+
+
+def first_seasons(client: HttpClient, years) -> dict[tuple[str, str], int]:
+    """(name key, home state) -> first year on an NCAA roster, which separates redshirts from true freshmen."""
+    first: dict[tuple[str, str], int] = {}
+    for year in sorted(years, reverse=True):
+        r = pd.read_parquet(io.BytesIO(client.get(f"{RELEASES}/ncaa_baseball_rosters/ncaa_baseball_rosters_{year}.parquet", ttl=config.CACHE_TTL["weekly"])))
+        first.update(dict.fromkeys(zip(r["player_name"].map(normalize_name), home_state(r["hometown"])), year))
+    return first
+
+
+def home_state(hometown: pd.Series) -> pd.Series:
+    """'Damascus, MD' -> 'MD'."""
+    text = hometown.fillna("").astype(str)
+    return text.str.rsplit(",", n=1).str[-1].str.strip().str.upper().where(text.str.contains(","), "")
 
 
 def fetch(client: HttpClient, season: int = config.NCAA_SEASON):

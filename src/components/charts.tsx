@@ -7,7 +7,7 @@ const axisTick = { fill: 'var(--ink-2)', fontSize: 12 };
 
 export function ToolRadar({ grades, position }: { grades: Grades; position: Position }) {
   const data = componentsFor(position).flatMap((c) => (grades[c] ? [{ tool: COMPONENTS[c].label, Present: Math.round(grades[c].p), Future: Math.round(grades[c].f) }] : []));
-  if (data.length < 3) return <p className="py-10 text-center text-sm text-ink-3">No tool grades yet. This player has box-score stats only.</p>;
+  if (data.length < 3) return <p className="py-10 text-center text-sm text-ink-3">No tool grades from tracking data yet.</p>;
   return (
     <ResponsiveContainer width="100%" height={300}>
       <RadarChart data={data} outerRadius="76%">

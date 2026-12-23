@@ -27,7 +27,7 @@ export function WarRoom() {
   const s = useStore();
   const [abbr, setAbbr] = useState<string | null>(null);
   const [division, setDivision] = useState('');
-  const board = useMemo<Candidate[]>(() => s.rows.filter((r) => r.p.draftYear === DRAFT_YEAR).map((r, i) => ({ p: r.p, ev: r.ev, rank: i + 1 })), [s.rows]);
+  const board = useMemo<Candidate[]>(() => s.rows.filter((r) => r.graded && r.p.draftYear === DRAFT_YEAR).map((r, i) => ({ p: r.p, ev: r.ev, rank: i + 1 })), [s.rows]);
   const mock = useMemo(() => mockFirstRound(TEAMS, DRAFT_ORDER.slice(0, 30), board, s.riskAdjusted), [board, s.riskAdjusted]);
   const team = TEAMS.find((t) => t.abbr === abbr);
   if (team) return <TeamRoom key={team.abbr} team={team} board={board} onBack={() => setAbbr(null)} />;

@@ -1,5 +1,5 @@
-import type { ReactNode } from 'react';
-import { PIPELINE_STEPS, type StepStatus } from '../data/sources.ts';
+import { Fragment, type ReactNode } from 'react';
+import { DRAFT_MODEL, PIPELINE_STEPS, type HighSchoolModel, type StepStatus } from '../data/sources.ts';
 import { AMATEUR_SKILL_OFFSET, POSITION_PREMIUM } from '../models/archetypeEngine.ts';
 import { DEBUT_COUNTS } from '../models/riskEngine.ts';
 import { DISSENT_POINTS, useStore } from '../state/store.tsx';
@@ -7,15 +7,39 @@ import type { TierKey } from '../types.ts';
 import { Modal } from './Modal.tsx';
 import { GradeBadge, Tag } from './ui.tsx';
 
-const TOPICS: Record<string, string> = { fv: 'Grades and FV', translation: 'Translation', risk: 'Risk and range', fit: 'Archetype fit', comps: 'Comps', warroom: 'War room', data: 'Data sources' };
-const STEP_LABEL: Record<string, string> = { ncaa: 'NCAA D1 stats', statcast: 'MLB tracking baselines', teams: 'MLB rosters and needs', draft: 'Draft history', milb: 'MiLB baselines', amateur: 'Amateur CSV imports', discovery: 'Open dataset check' };
+const TOPICS: Record<string, string> = { odds: 'Draft odds', fv: 'Grades and FV', translation: 'Translation', risk: 'Risk and range', fit: 'Archetype fit', comps: 'Comps', warroom: 'War room', data: 'Data sources' };
+const STEP_LABEL: Record<string, string> = { ncaa: 'NCAA D1 baselines', prospects: 'Draft prospects and odds', statcast: 'MLB tracking baselines', teams: 'MLB rosters and needs', draft: 'Draft history', milb: 'MiLB baselines', amateur: 'Amateur CSV imports', discovery: 'Open dataset check' };
 const F = ({ children }: { children: ReactNode }) => <pre className="my-3 overflow-x-auto rounded-lg border border-line bg-surface p-3 font-mono text-[12.5px] leading-relaxed">{children}</pre>;
 const P = ({ children }: { children: ReactNode }) => <p className="my-2.5 max-w-prose text-sm leading-relaxed">{children}</p>;
+
+function HighSchoolOdds({ hs }: { hs: HighSchoolModel }) {
+  if (hs.basis === 'event') return <P><b>High school players</b> have no free stats feed. The board lists those picked for MLB's High School All-American Game and gives them all that group's draft rate, {hs.drafted} of {hs.n}.</P>;
+  return <>
+    <P><b>High school players</b> have no free stats feed, so they are judged on scouting rank. The board has {hs.onBoard} of them, merged from public rankings, event rosters and the showcases MLB scores. The top 100 get the rate at which players near that rank were picked in the {hs.drafts.join(' and ')} drafts. Everyone else gets the rate for past showcase players who were not ranked, {hs.unranked.drafted} of {hs.unranked.n}.</P>
+    <P>Another {hs.noPosition} names are on an event roster that gives no position, so they are left off. Sources: {hs.sources.map((s, i) => <Fragment key={s.label}>{i > 0 && ', '}<a className="text-accent underline" href={s.url} target="_blank" rel="noreferrer">{s.label}</a></Fragment>)}, and MLB.</P>
+  </>;
+}
+
+function Odds() {
+  const m = DRAFT_MODEL;
+  if (!m) return <P>Run the prospects step of the pipeline to build the draft model.</P>;
+  const t = m.tests.at(-1)!;
+  return <>
+    <P>The model looks at every eligible Division I player before the {m.learnedFrom.join(' and ')} drafts, and at who was picked. It then asks how much each player eligible for {m.draft} looks like the ones who were.</P>
+    <P>It uses the stats from the season before the draft, conference, playing time, position, height, age, class, summer leagues and whether MLB had listed the player for an earlier draft. {m.eligible.toLocaleString()} players were eligible with enough playing time. The {m.onBoard} with at least a {Math.round(m.cutoffs.board * 100)}% chance made this board.</P>
+    <P><b>The draft bar</b> is the line three in four drafted players beat, measured separately by position and for Power 4 and other conferences. Missing a bar does not rule a player out. The chance weighs everything together.</P>
+    <P><b>How good is it?</b> Tested on the {t.draft} draft without seeing the results, {t.verdicts.likely.drafted} of {t.verdicts.likely.n} players marked likely were picked, and {t.verdicts.unlikely.drafted} of {t.verdicts.unlikely.n.toLocaleString()} marked probably not. The players it could score made up {t.drafted} of the {t.allPicks} picks. The rest came from high school, junior college, lower divisions, or had barely played the year before.</P>
+    <HighSchoolOdds hs={m.highSchool} />
+    <P><b>Junior college and lower-division players</b> are not on the board, because there are no free stats to judge them by.</P>
+    <P>It cannot see velocity, exit velocity, injuries or signing demands. The first-10-rounds number matters because MLB has proposed a 12-round draft.</P>
+  </>;
+}
 
 export function HowItWorks() {
   const { helpTopic, help, cfg } = useStore();
   const topic = helpTopic && TOPICS[helpTopic] ? helpTopic : 'fv';
   const body: Record<string, ReactNode> = {
+    odds: <Odds />,
     fv: <>
       <P>Every tool gets a present and a future grade on the 20-80 scale. 50 is an average big leaguer and each 10 points is one standard deviation.</P>
       <div className="flex flex-wrap gap-3 text-[13px]">{([[75, '70-80 elite'], [60, '60-65 plus'], [50, '50-55 average to above'], [40, '40-45 below average'], [30, '20-35 poor']] as const).map(([g, t]) => <span key={g} className="flex items-center gap-1.5"><GradeBadge grade={g} size="sm" />{t}</span>)}</div>
@@ -69,7 +93,7 @@ slot  = 2026 published value for the same overall pick`}</F>
       <P>The 2027 order is a projection. There has been no lottery, and the labor talks could change the draft rules. Compensation and competitive-balance picks are not included, so pools are lower than the final ones will be.</P>
     </>,
     data: <>
-      <P>The demo board is fictional: 59 invented players at real colleges and invented high schools. Real NCAA D1 players come from public 2026 box scores. They have no tracking data, so they are graded on translated stats with a wide range.</P>
+      <P>The demo board is fictional: 59 invented players at real colleges and invented high schools. The draft prospects are real, from public box scores and MLB's own draft lists. They have no tracking data, so FV is graded on translated stats with a wide range.</P>
       <table className="w-full text-[13px]"><thead><tr className="border-b border-line">{['Pipeline step', 'Status', 'Source', 'Last good run'].map((h) => <th key={h} className="th first:pl-0">{h}</th>)}</tr></thead>
         <tbody>{Object.entries(PIPELINE_STEPS).map(([k, v]: [string, StepStatus]) => <tr key={k} className="border-b border-line last:border-0"><td className="td pl-0">{STEP_LABEL[k] ?? k}</td><td className="td"><Tag tone={v.status === 'ok' ? 'good' : 'warn'}>{v.status === 'ok' ? 'Loaded' : v.status === 'stale' ? 'Older copy' : 'Not loaded'}</Tag></td><td className="td">{v.status === 'skipped' ? (v.reason ?? '') : v.source}</td><td className="td whitespace-nowrap">{v.at && v.status !== 'skipped' ? new Date(v.at).toLocaleDateString() : '-'}</td></tr>)}</tbody></table>
       <P>Refresh it with <code className="rounded bg-raised px-1">python -m data_pipeline.export_to_app</code>. High school and showcase spreadsheets go in <code className="rounded bg-raised px-1">data_pipeline/drop_in/</code>.</P>

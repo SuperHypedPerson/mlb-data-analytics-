@@ -5,7 +5,7 @@ import { riskAdjust } from '../models/riskEngine.ts';
 import { DEFAULT_TRANSLATION, type TranslationConfig } from '../models/translationEngine.ts';
 import type { Prospect, Source, TierKey } from '../types.ts';
 
-export type View = 'board' | 'lab' | 'warroom' | 'compare';
+export type View = 'board' | 'odds' | 'lab' | 'warroom' | 'compare';
 export type Lens = 'analytics' | 'scout' | 'crosschecker' | 'mine' | 'consensus';
 export const LENS_LABEL: Record<Lens, string> = {
   analytics: 'Analytics model', scout: 'Eye-test scout', crosschecker: 'Area crosschecker', mine: 'My grades', consensus: 'Consensus average',
@@ -37,7 +37,7 @@ export interface Persisted {
 
 const KEY = 'diamondos:v1';
 const DEFAULTS: Persisted = {
-  theme: 'light', source: 'demo', lens: 'analytics', riskAdjusted: false, weights: DEFAULT_WEIGHTS, presets: [],
+  theme: 'light', source: PROSPECTS.prospects.length ? 'prospects' : 'demo', lens: 'analytics', riskAdjusted: false, weights: DEFAULT_WEIGHTS, presets: [],
   translation: { multipliers: {}, statWeights: {} }, compare: [], myGrades: {}, notes: {}, draft: {},
 };
 
@@ -45,7 +45,7 @@ function load(): Persisted {
   try {
     const saved = JSON.parse(localStorage.getItem(KEY) ?? '{}') as Partial<Persisted>;
     const s = { ...DEFAULTS, ...saved };
-    if (!PROSPECTS[s.source]?.length) s.source = 'demo';
+    if (!PROSPECTS[s.source]?.length) s.source = DEFAULTS.source; // that pool is empty or no longer exists
     return s;
   } catch {
     return DEFAULTS; // private browsing or a corrupt save
@@ -66,6 +66,8 @@ export function applySettings(t: TranslationSettings): TranslationConfig {
 export interface BoardRow {
   p: Prospect;
   ev: Evaluation;
+  /** False when there are no stats, tools or scout grades, so FV would mean nothing. */
+  graded: boolean;
   /** Score under the chosen lens, risk-adjusted when that is on. Null if that evaluator has no grade. */
   score: number | null;
   rank: number;
@@ -98,23 +100,25 @@ export function useStore(): Store {
 export function buildRows(prospects: Prospect[], cfg: TranslationConfig, s: Pick<Persisted, 'weights' | 'lens' | 'riskAdjusted' | 'myGrades'>): BoardRow[] {
   const rows = prospects.map((p): BoardRow => {
     const ev = evaluate(p, BASELINES, cfg, s.weights);
-    const views: BoardRow['views'] = { analytics: ev.fv, ...p.perspectives };
+    const graded = p.lines.length > 0 || Object.keys(p.tracking).length > 0 || !!p.scoutGrades;
+    const views: BoardRow['views'] = { ...(graded && { analytics: ev.fv }), ...p.perspectives };
     if (s.myGrades[p.id] != null) views.mine = s.myGrades[p.id];
     const all = Object.values(views);
-    const spread = Math.max(...all) - Math.min(...all);
-    const grade = s.lens === 'consensus' ? all.reduce((a, b) => a + b, 0) / all.length : (views[s.lens] ?? null);
+    const spread = all.length ? Math.max(...all) - Math.min(...all) : 0;
+    const grade = s.lens === 'consensus' && all.length ? all.reduce((a, b) => a + b, 0) / all.length : s.lens === 'consensus' ? null : (views[s.lens] ?? null);
     const score = grade != null && s.riskAdjusted ? riskAdjust(p, grade) : grade;
-    return { p, ev, score, rank: 0, views, spread, dissent: spread >= DISSENT_POINTS };
+    return { p, ev, graded, score, rank: 0, views, spread, dissent: spread >= DISSENT_POINTS };
   });
   rows.sort((a, b) => (b.score ?? -1) - (a.score ?? -1) || b.ev.fv - a.ev.fv);
   rows.forEach((r, i) => { r.rank = i + 1; });
   return rows;
 }
 
-const VIEWS: View[] = ['board', 'lab', 'warroom', 'compare'];
+const DEFAULT_VIEW: View = PROSPECTS.prospects.length ? 'odds' : 'board';
+const VIEWS: View[] = ['board', 'odds', 'lab', 'warroom', 'compare'];
 function readHash(): { view: View; openId: string | null } {
   const [view, id] = location.hash.slice(1).split('/');
-  return { view: VIEWS.includes(view as View) ? (view as View) : 'board', openId: id || null };
+  return { view: VIEWS.includes(view as View) ? (view as View) : DEFAULT_VIEW, openId: id || null };
 }
 
 export function StoreProvider({ children }: { children: ReactNode }) {

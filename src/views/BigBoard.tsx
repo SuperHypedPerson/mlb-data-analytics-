@@ -41,9 +41,9 @@ export function BigBoard() {
         case 'rank': return r.rank;
         case 'name': return r.p.name;
         case 'position': return POSITIONS.indexOf(r.p.position);
-        case 'present': return r.ev.present;
+        case 'present': return r.graded ? r.ev.present : -1;
         case 'fv': return r.score ?? -1;
-        case 'upside': return r.ev.high;
+        case 'upside': return r.graded ? r.ev.high : -1;
         case 'd1e': return r.ev.translation.d1eScore ?? -1;
         case 'fit': return fitOf(r)?.fit ?? -1;
         case 'risk': return r.ev.sd;
@@ -58,7 +58,7 @@ export function BigBoard() {
         (!f.level || levelsOf(r.p).includes(f.level as Level)) &&
         (!f.position || (f.position === 'hitter' || f.position === 'pitcher' ? r.p.kind === f.position : r.p.position === f.position)) &&
         (!f.archetype || (fitOf(r)?.fit ?? 0) >= 50) &&
-        (!f.risk || r.ev.risk === f.risk) &&
+        (!f.risk || (r.graded && r.ev.risk === f.risk)) &&
         (!f.sign || signability(candidate(r)) === f.sign) &&
         (!f.review || r.dissent))
       .sort((a, b) => {
@@ -162,15 +162,15 @@ export function BigBoard() {
                     </div>
                   </td>
                   <td className="td font-semibold">{r.p.position}{r.p.kind === 'pitcher' && r.p.throws === 'L' ? <span className="ml-1 text-xs font-normal text-ink-3">LH</span> : null}</td>
-                  <td className="td"><GradeBadge grade={r.ev.present} size="sm" label="Present" /></td>
+                  <td className="td">{r.graded ? <GradeBadge grade={r.ev.present} size="sm" label="Present" /> : <span className="text-ink-3">-</span>}</td>
                   <td className="td">
                     {r.score == null ? <span className="text-xs text-ink-3">No grade</span> : <span className="flex items-center gap-1.5"><GradeBadge grade={r.score} label="Future value" /><span className="text-xs text-ink-3">{r.score.toFixed(1)}</span></span>}
                     {r.dissent && <div className="mt-1"><DissentTag spread={r.spread} /></div>}
                   </td>
-                  <td className="td"><RangeWhisker ev={r.ev} /></td>
+                  <td className="td">{r.graded ? <RangeWhisker ev={r.ev} /> : <span className="text-ink-3">-</span>}</td>
                   <td className="td"><TranslationShift raw={r.ev.translation.rawScore} d1e={r.ev.translation.d1eScore} /></td>
                   <td className="td whitespace-nowrap">{fit ? <><span className="text-[13px]">{fit.archetype.short}</span> <b className="text-[13px]">{Math.round(fit.fit)}%</b></> : <span className="text-xs text-ink-3">Needs tool data</span>}</td>
-                  <td className="td"><Tag tone={RISK_TONE[r.ev.risk]}>{r.ev.risk}</Tag></td>
+                  <td className="td">{r.graded ? <Tag tone={RISK_TONE[r.ev.risk]}>{r.ev.risk}</Tag> : <span className="text-ink-3">-</span>}</td>
                   <td className="td">{r.ev.eta}</td>
                   <td className="td whitespace-nowrap">{r.p.askMultiplier ? <><span className="text-[13px]">{money(askingPrice(c))}</span><br /><Tag tone={SIGN_TONE[signability(c)]}>{signability(c)}</Tag></> : <span className="text-xs text-ink-3">Not set</span>}</td>
                   <td className="td text-center" onClick={(e) => e.stopPropagation()}>

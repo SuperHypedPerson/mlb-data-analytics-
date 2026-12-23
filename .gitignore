@@ -14,3 +14,5 @@ data_pipeline/drop_in/*
 src/data/generated/amateur_prospects.json
 # Named players with birth dates, some of them minors. The pipeline rebuilds it.
 src/data/generated/draft_history.json
+# High school players, most of them minors. The pipeline rebuilds it.
+src/data/generated/draft_prospects_hs.json

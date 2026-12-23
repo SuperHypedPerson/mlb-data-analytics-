@@ -1,9 +1,23 @@
-import type { Level, Prospect } from './types.ts';
+import type { Level, Prospect, Verdict } from './types.ts';
 
 export const money = (x: number) => {
   const a = Math.abs(x), sign = x < 0 ? '-' : '';
   return a >= 1e6 ? `${sign}$${(a / 1e6).toFixed(2)}M` : `${sign}$${Math.round(a / 1e3)}K`;
 };
+export const percent = (x: number) => `${Math.round(x * 100)}%`;
+export const VERDICT: Record<Verdict, { label: string; tone: 'good' | 'warn' | 'plain' }> = {
+  likely: { label: 'Likely drafted', tone: 'good' }, bubble: { label: 'On the bubble', tone: 'warn' }, unlikely: { label: 'Probably not', tone: 'plain' },
+};
+/** The model never earns a flat 100%. */
+export const chance = (x: number) => (x > 0.99 ? '99%+' : percent(x));
+/** MLB codes its extra picks: 'CB-A' is a competitive balance round, '2C' a compensation pick after round 2. */
+export function roundLabel(round: string): string {
+  if (/^\d+$/.test(round)) return `Round ${round}`;
+  if (round.startsWith('CB-')) return `Competitive Balance ${round.slice(3)}`;
+  if (/^\dC$/.test(round)) return `Compensation pick, round ${round[0]}`;
+  if (round.startsWith('SUP-')) return `Supplemental pick, round ${round.slice(4)}`;
+  return round === 'PPI' ? 'Prospect promotion pick' : `Extra pick (${round})`;
+}
 export const height = (inches?: number) => (inches ? `${Math.floor(inches / 12)}'${inches % 12}"` : null);
 export const LEVEL_LABEL: Record<Level, string> = {
   NCAA_D1: 'NCAA D1', NCAA_D2: 'NCAA D2', NCAA_D3: 'NCAA D3', JUCO: 'JUCO', HS_PREP: 'HS PREP', CAPE_COD: 'CAPE COD', SHOWCASE: 'SHOWCASE',

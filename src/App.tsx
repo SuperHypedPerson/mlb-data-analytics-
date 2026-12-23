@@ -1,22 +1,24 @@
-import { BookOpen, FlaskConical, GitCompareArrows, ListOrdered, Moon, ShieldHalf, Sun } from 'lucide-react';
+import { BookOpen, FlaskConical, GitCompareArrows, Target, ListOrdered, Moon, ShieldHalf, Sun } from 'lucide-react';
 import { HowItWorks } from './components/HowItWorks.tsx';
-import { PROSPECTS, SOURCE_LABEL } from './data/sources.ts';
+import { DRAFT_MODEL, PROSPECTS, SOURCE_LABEL } from './data/sources.ts';
 import { useStore, type View } from './state/store.tsx';
 import type { Source } from './types.ts';
 import { BigBoard } from './views/BigBoard.tsx';
 import { Compare } from './views/Compare.tsx';
+import { DraftOdds } from './views/DraftOdds.tsx';
 import { ProspectDrawer } from './views/ProspectDrawer.tsx';
 import { ScoutingLab } from './views/ScoutingLab.tsx';
 import { WarRoom } from './views/WarRoom.tsx';
 
 const NAV: { view: View; label: string; Icon: typeof ListOrdered }[] = [
+  { view: 'odds', label: 'Draft Odds', Icon: Target },
   { view: 'board', label: 'Big Board', Icon: ListOrdered }, { view: 'lab', label: 'Scouting Lab', Icon: FlaskConical },
   { view: 'warroom', label: 'War Room', Icon: ShieldHalf }, { view: 'compare', label: 'Compare', Icon: GitCompareArrows },
 ];
 
 const NOTE: Record<Source, string> = {
   demo: 'Every player on this board is fictional.',
-  ncaa: 'Real 2026 box scores, no tracking data. Ages are estimated from class, and some players may have turned pro since.',
+  prospects: DRAFT_MODEL ? `Real players eligible for the ${DRAFT_MODEL.draft} draft whose records resemble past picks. Chances are estimates from ${DRAFT_MODEL.season} stats, not scouting reports.` : '',
   amateur: 'Players from your own CSV files.',
 };
 
@@ -50,6 +52,7 @@ export function App() {
       <main className="mx-auto max-w-[1480px] px-4 py-4">
         <p className="mb-3 text-[13px] text-ink-2">{NOTE[s.source]}</p>
         {s.view === 'board' && <BigBoard key={s.source} />}
+        {s.view === 'odds' && <DraftOdds />}
         {s.view === 'lab' && <ScoutingLab />}
         {s.view === 'warroom' && <WarRoom />}
         {s.view === 'compare' && <Compare />}

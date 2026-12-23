@@ -500,37 +500,36 @@
  },
  {
   "prospect": {
-   "id": "ncaa-9681127",
-   "kind": "hitter",
+   "id": "ncaa-9701016",
+   "kind": "pitcher",
    "lines": [
     {
      "level": "NCAA_D1",
      "label": "2026",
-     "conference": "Big 12",
-     "school": "Arizona St.",
-     "n": 291,
+     "conference": "ACC",
+     "school": "Wake Forest",
+     "n": 73.3,
      "stats": {
-      "avg": 0.4,
-      "obp": 0.5086,
-      "slg": 0.8596,
-      "iso": 0.4596,
-      "kPct": 9.2784,
-      "bbPct": 15.1203
+      "era": 2.8227,
+      "fip": 3.9679,
+      "whip": 1.05,
+      "kPct": 38.9262,
+      "bbPct": 11.0738
      },
      "extra": {
-      "hr": 28,
-      "sb": 11
+      "so": 116,
+      "g": 15
      }
     }
    ],
    "tracking": {}
   },
-  "rawScore": 73.6391620804628,
-  "d1eScore": 69.59827967354607
+  "rawScore": 63.10442112561051,
+  "d1eScore": 61.37830202159967
  },
  {
   "prospect": {
-   "id": "ncaa-11227627",
+   "id": "ncaa-9696482",
    "kind": "pitcher",
    "lines": [
     {
@@ -538,54 +537,53 @@
      "label": "2026",
      "conference": "SEC",
      "school": "Texas",
-     "n": 52.3,
+     "n": 95,
      "stats": {
-      "era": 1.7197,
-      "fip": 3.0886,
-      "whip": 0.7261,
-      "kPct": 38.8889,
-      "bbPct": 6.5657
+      "era": 2.0842,
+      "fip": 3.0542,
+      "whip": 1,
+      "kPct": 34.1772,
+      "bbPct": 7.0886
      },
      "extra": {
-      "so": 77,
-      "g": 23
+      "so": 135,
+      "g": 17
      }
     }
    ],
    "tracking": {}
   },
-  "rawScore": 70.69025185531355,
-  "d1eScore": 67.57875441356461
+  "rawScore": 66.68579567722897,
+  "d1eScore": 65.91045990306138
  },
  {
   "prospect": {
-   "id": "ncaa-9699227",
-   "kind": "hitter",
+   "id": "ncaa-11210213",
+   "kind": "pitcher",
    "lines": [
     {
      "level": "NCAA_D1",
      "label": "2026",
-     "conference": "ACC",
-     "school": "Florida St.",
-     "n": 122,
+     "conference": "SEC",
+     "school": "Mississippi St.",
+     "n": 97.7,
      "stats": {
-      "avg": 0.3625,
-      "obp": 0.582,
-      "slg": 0.9125,
-      "iso": 0.55,
-      "kPct": 24.5902,
-      "bbPct": 28.6885
+      "era": 3.5017,
+      "fip": 4.3054,
+      "whip": 1.0751,
+      "kPct": 33.5,
+      "bbPct": 5
      },
      "extra": {
-      "hr": 13,
-      "sb": 3
+      "so": 134,
+      "g": 17
      }
     }
    ],
    "tracking": {}
   },
-  "rawScore": 74.6215056485018,
-  "d1eScore": 67.00452576438033
+  "rawScore": 64.05279582620688,
+  "d1eScore": 63.68241483780312
  },
  {
   "prospect": {

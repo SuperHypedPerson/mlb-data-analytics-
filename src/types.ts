@@ -2,7 +2,7 @@ export type Level = 'NCAA_D1' | 'NCAA_D2' | 'NCAA_D3' | 'JUCO' | 'HS_PREP' | 'CA
 export type Kind = 'hitter' | 'pitcher';
 export type Position = 'C' | '1B' | '2B' | '3B' | 'SS' | 'CF' | 'COF' | 'SP' | 'RP' | 'SWG';
 export type ClassYear = 'FR' | 'SO' | 'JR' | 'SR';
-export type Source = 'demo' | 'ncaa' | 'amateur';
+export type Source = 'demo' | 'prospects' | 'amateur';
 export type TierKey = 'P4' | 'CAPE' | 'MID' | 'JUCO_ELITE' | 'JUCO' | 'D2' | 'D3' | 'SHOWCASE' | 'HS';
 
 export type HitterComponent =
@@ -40,6 +40,21 @@ export interface Pitch {
 
 export interface GradePair { p: number; f: number }
 
+export type Verdict = 'likely' | 'bubble' | 'unlikely';
+/** Written by data_pipeline/processors/draft_model.py. */
+export interface DraftOutlook {
+  /** `stats` is a prediction for this player. `event` is the draft rate of past players in the same showcase. */
+  basis: 'stats' | 'event';
+  chance: number;
+  topTen?: number;
+  verdict: Verdict;
+  group?: string;
+  bars: { stat: string; value: number; bar: number; typical: number; clears: boolean }[];
+  why: { label: string; effect: number }[];
+  /** Drafted before, but went back to school. */
+  lastPick?: { year: number; round: string } | null;
+}
+
 export interface Prospect {
   id: string;
   name: string;
@@ -70,6 +85,7 @@ export interface Prospect {
   /** Expected bonus as a multiple of the slot at industryRank. */
   askMultiplier?: number;
   medical?: { effort: number; veloDelta?: number; pitchCounts?: number[]; injuries: { year: number; what: string; severity: 1 | 2 | 3 }[] };
+  draft?: DraftOutlook;
   makeup?: string;
   report?: string;
 }

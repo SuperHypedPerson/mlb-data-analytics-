@@ -38,6 +38,11 @@ NCAA_SEASON = _today.year if _today.month >= 6 else _today.year - 1
 MLB_SEASON = _today.year if _today.month >= 7 else _today.year - 1
 NEXT_DRAFT_YEAR = _today.year if _today.month <= 7 else _today.year + 1
 
+# The free NCAA box scores carry batting and pitching numbers from 2024 on. Rosters and MLB's draft lists go back further.
+FIRST_STATS_SEASON = 2024
+FIRST_ROSTER_SEASON = 2021
+FIRST_DRAFT_LIST = 2019
+
 CONFERENCES: dict[str, dict] = MODEL["conferences"]
 DEFAULT_D1_TIER = "MID"
 
